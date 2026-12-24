@@ -3,35 +3,67 @@
   "number": 3,
   "title": "Fa'il, Maf'ul, Mashdar",
   "subtitle": "Mengenali pelaku, objek, dan kata benda turunan dalam kalimat",
-  "estimatedMinutes": 30,
+  "estimatedMinutes": 35,
   "prerequisites": ["m2"],
   "theory": [
     {
       "id": "m3-t1",
       "heading": "Fa'il (Pelaku Pekerjaan)",
-      "body": "Fa'il adalah pihak yang melakukan kata kerja. Dalam kalimat berita Arab, fa'il biasanya muncul tepat setelah fi'il dan pada isim tunggal berakhiran dhammah (ـُ).",
+      "body": "Fa'il adalah pihak yang melakukan kata kerja. Dalam kalimat berita Arab, fa'il biasanya muncul tepat setelah fi'il dan pada isim tunggal berakhiran dhammah (ـُ). Jika pelakunya jamak maskulin beraturan, tandanya adalah akhiran ـُونَ (seperti الْمُشَارِكُونَ).",
       "examples": [
         { "ar": "أَعْلَنَ الْوَزِيرُ", "ar_no_harakat": "أعلن الوزير", "id": "Menteri (fa'il) mengumumkan" },
-        { "ar": "اِجْتَمَعَ الْمَجْلِسُ", "ar_no_harakat": "اجتمع المجلس", "id": "Dewan (fa'il) bersidang" }
+        { "ar": "اِجْتَمَعَ الْمَجْلِسُ", "ar_no_harakat": "اجتمع المجلس", "id": "Dewan (fa'il) bersidang" },
+        { "ar": "نَاقَشَ الْمُشَارِكُونَ", "ar_no_harakat": "ناقش المشاركون", "id": "Para peserta (fa'il jamak) membahas" }
       ]
     },
     {
       "id": "m3-t2",
       "heading": "Maf'ul Bih (Objek Sasaran)",
-      "body": "Maf'ul bih adalah sesuatu yang dikenai pekerjaan. Biasanya muncul setelah fa'il dan pada isim tunggal berakhiran fathah (ـَ atau tanwin fathah ـًا).",
+      "body": "Maf'ul bih adalah sesuatu yang dikenai pekerjaan. Biasanya muncul setelah fa'il dan pada isim tunggal berakhiran fathah (ـَ atau tanwin fathah ـًا). Pada jamak maskulin beraturan, tandanya adalah ـِينَ (seperti الْمُوَاطِنِينَ).",
       "examples": [
         { "ar": "أَعْلَنَ الْوَزِيرُ الْخُطَّةَ", "ar_no_harakat": "أعلن الوزير الخطة", "id": "Menteri mengumumkan rencana (maf'ul)" },
-        { "ar": "عَرَضَتِ الْوَزِيرَةُ تَقْرِيرًا", "ar_no_harakat": "عرضت الوزيرة تقريرا", "id": "Menteri memaparkan laporan (maf'ul)" }
+        { "ar": "عَرَضَتِ الْوَزِيرَةُ تَقْرِيرًا", "ar_no_harakat": "عرضت الوزيرة تقريرا", "id": "Menteri memaparkan laporan (maf'ul)" },
+        { "ar": "يُسَاعِدُ الْمُوَاطِنِينَ", "ar_no_harakat": "يساعد المواطنين", "id": "membantu para warga (maf'ul jamak)" }
       ]
     },
     {
       "id": "m3-t3",
+      "heading": "Idhafah (Frasa Gabungan) sebagai Fa'il atau Maf'ul",
+      "body": "Di teks berita, pelaku atau objek sering berbentuk dua isim yang digabung (idhafah), misalnya مَجْلِسُ الْوُزَرَاءِ (Dewan Menteri) atau وَزِيرُ النَّقْلِ (Menteri Perhubungan). Kata pertama mengikuti posisi kalimat (dhammah jika fa'il, fathah jika maf'ul), sedangkan kata kedua selalu kasrah (ـِ).",
+      "examples": [
+        { "ar": "اِجْتَمَعَ مَجْلِسُ الْوُزَرَاءِ", "ar_no_harakat": "اجتمع مجلس الوزراء", "id": "Dewan Menteri (idhafah sebagai fa'il) bersidang" },
+        { "ar": "قَالَ رَئِيسُ الْحُكُومَةِ", "ar_no_harakat": "قال رئيس الحكومة", "id": "Kepala pemerintahan (idhafah sebagai fa'il) berkata" },
+        { "ar": "تَطْوِيرُ شَبَكَةِ النَّقْلِ", "ar_no_harakat": "تطوير شبكة النقل", "id": "pengembangan jaringan transportasi" }
+      ]
+    },
+    {
+      "id": "m3-t4",
       "heading": "Mashdar (Nama Kegiatan / Kata Benda Turunan)",
       "body": "Mashdar adalah isim yang menyatakan nama kegiatan tanpa terikat waktu. Dalam berita Arab, mashdar sangat sering muncul setelah huruf لِـ (untuk) atau menjadi objek, misalnya تَطْوِيرٌ (pengembangan), تَحْسِينٌ (perbaikan), dan اِجْتِمَاعٌ (pertemuan).",
       "examples": [
         { "ar": "تَطْوِيرُ النَّقْلِ", "ar_no_harakat": "تطوير النقل", "id": "pengembangan (mashdar) transportasi" },
         { "ar": "تَدْرِيبُ الْمُعَلِّمِينَ", "ar_no_harakat": "تدريب المعلمين", "id": "pelatihan (mashdar) guru" },
         { "ar": "تَقْلِيلُ الِازْدِحَامِ", "ar_no_harakat": "تقليل الازدحام", "id": "pengurangan (mashdar) kemacetan" }
+      ]
+    },
+    {
+      "id": "m3-t5",
+      "heading": "Empat Pola Mashdar Paling Sering di Berita",
+      "body": "Kenali 4 pola mashdar yang sangat produktif di berita Arab agar mudah menebak arti kata baru: (1) تَفْعِيل seperti تَطْوِير، تَحْسِين، تَجْدِيد، تَعْمِيم; (2) إِفْعَال seperti إِعْلَان، إِضَافَة، إِشْرَاك; (3) اِفْتِعَال seperti اِجْتِمَاع، اِزْدِحَام; (4) مُفَاعَلَة seperti مُتَابَعَة، مُنَاقَشَة.",
+      "examples": [
+        { "ar": "تَجْدِيدٌ / تَعْمِيمٌ", "ar_no_harakat": "تجديد / تعميم", "id": "pola تَفْعِيل (pembaruan / penerapan luas)" },
+        { "ar": "إِضَافَةٌ / إِشْرَاكٌ", "ar_no_harakat": "إضافة / إشراك", "id": "pola إِفْعَال (penambahan / pelibatan)" },
+        { "ar": "اِجْتِمَاعٌ / اِزْدِحَامٌ", "ar_no_harakat": "اجتماع / ازدحام", "id": "pola اِفْتِعَال (pertemuan / kemacetan)" },
+        { "ar": "مُتَابَعَةٌ", "ar_no_harakat": "متابعة", "id": "pola مُفَاعَلَة (pemantauan)" }
+      ]
+    },
+    {
+      "id": "m3-t6",
+      "heading": "Membedakan Mashdar dan Fi'il pada Teks Gundul",
+      "body": "Pada teks berita tanpa harakat, mashdar bisa dikenali karena ia adalah isim: bisa diberi ال (seperti التَّنْفِيذ / الصِّيَانَة), bisa didahului harf jar (seperti بِتَجْدِيد / لِمُتَابَعَة), dan bisa menjadi awal frasa idhafah (seperti تَمْوِيل الْمَشَارِيع).",
+      "examples": [
+        { "ar": "لِمُتَابَعَةِ التَّنْفِيذِ", "ar_no_harakat": "لمتابعة التنفيذ", "id": "didahului لِـ → mashdar (untuk memantau pelaksanaan)" },
+        { "ar": "بِتَجْدِيدِ الْمَحَطَّاتِ", "ar_no_harakat": "بتجديد المحطات", "id": "didahului بِـ → mashdar (dengan merenovasi halte)" }
       ]
     }
   ],
@@ -109,6 +141,54 @@
       ],
       "answer": { "ar": "تَقْلِيلَ", "ar_no_harakat": "تقليل" },
       "explanation": "تَقْلِيلَ (pengurangan) adalah mashdar pola تَفْعِيل dari fi'il قَلَّلَ."
+    },
+    {
+      "id": "m3-e7",
+      "type": "click-in-sentence",
+      "question": "Klik kata yang berperan sebagai Fa'il (pelaku jamak) dalam kalimat berikut:",
+      "tokens": [
+        { "ar": "نَاقَشَ", "ar_no_harakat": "ناقش" },
+        { "ar": "الْمُشَارِكُونَ", "ar_no_harakat": "المشاركون" },
+        { "ar": "التَّمْوِيلَ", "ar_no_harakat": "التمويل" }
+      ],
+      "answer": { "ar": "الْمُشَارِكُونَ", "ar_no_harakat": "المشاركون" },
+      "explanation": "الْمُشَارِكُونَ (para peserta) berakhiran ـُونَ sebagai tanda marfu' jamak → fa'il."
+    },
+    {
+      "id": "m3-e8",
+      "type": "click-in-sentence",
+      "question": "Klik kata yang berperan sebagai Maf'ul Bih (objek jamak) dalam kalimat berikut:",
+      "tokens": [
+        { "ar": "يُسَاعِدُ", "ar_no_harakat": "يساعد" },
+        { "ar": "الْمَشْرُوعُ", "ar_no_harakat": "المشروع" },
+        { "ar": "الْمُوَاطِنِينَ", "ar_no_harakat": "المواطنين" }
+      ],
+      "answer": { "ar": "الْمُوَاطِنِينَ", "ar_no_harakat": "المواطنين" },
+      "explanation": "الْمُوَاطِنِينَ (para warga) berakhiran ـِينَ sebagai tanda manshub jamak → maf'ul bih."
+    },
+    {
+      "id": "m3-e9",
+      "type": "click-in-sentence",
+      "question": "Klik kata yang merupakan Mashdar (pola تَفْعِيل) dalam kalimat berikut:",
+      "tokens": [
+        { "ar": "سَيَتِمُّ", "ar_no_harakat": "سيتم" },
+        { "ar": "تَوْسِيعُ", "ar_no_harakat": "توسيع" },
+        { "ar": "الْمَسَارَاتِ", "ar_no_harakat": "المسارات" }
+      ],
+      "answer": { "ar": "تَوْسِيعُ", "ar_no_harakat": "توسيع" },
+      "explanation": "تَوْسِيعُ (perluasan) adalah mashdar pola تَفْعِيل dari fi'il وَسَّعَ."
+    },
+    {
+      "id": "m3-e10",
+      "type": "click-in-sentence",
+      "question": "Klik kata yang merupakan Fa'il utama pada frasa idhafah berikut:",
+      "tokens": [
+        { "ar": "قَالَ", "ar_no_harakat": "قال" },
+        { "ar": "رَئِيسُ", "ar_no_harakat": "رئيس" },
+        { "ar": "الْحُكُومَةِ", "ar_no_harakat": "الحكومة" }
+      ],
+      "answer": { "ar": "رَئِيسُ", "ar_no_harakat": "رئيس" },
+      "explanation": "Dalam frasa idhafah رَئِيسُ الْحُكُومَةِ, kata pertama (رَئِيسُ) berakhiran dhammah sebagai fa'il."
     }
   ],
   "quiz": {
@@ -199,6 +279,46 @@
         "options": ["Mashdar", "Fi'il Madhi", "Fi'il Mudhari'", "Harf"],
         "answer": "Mashdar",
         "explanation": "تَدْرِيبٌ (pelatihan) adalah mashdar dari fi'il دَرَّبَ."
+      },
+      {
+        "id": "m3-q11",
+        "question": "Pada frasa idhafah مَجْلِسُ الْوُزَرَاءِ, kata kedua (الْوُزَرَاءِ) selalu berharakat akhir...",
+        "options": ["Kasrah (ـِ)", "Dhammah (ـُ)", "Fathah (ـَ)", "Sukun (ـْ)"],
+        "answer": "Kasrah (ـِ)",
+        "explanation": "Mudhaf ilaih (kata kedua pada idhafah) selalu majrur / berakhiran kasrah."
+      },
+      {
+        "id": "m3-q12",
+        "question": "Akhiran ـُونَ pada kata الْمُشَارِكُونَ menandakan posisi...",
+        "options": ["Fa'il (marfu' jamak)", "Maf'ul bih (manshub jamak)", "Harf jar", "Fi'il madhi"],
+        "answer": "Fa'il (marfu' jamak)",
+        "explanation": "Jamak mudzakkar salim berakhiran ـُونَ saat menjadi fa'il (marfu')."
+      },
+      {
+        "id": "m3-q13",
+        "question": "Manakah yang termasuk mashdar pola مُفَاعَلَة?",
+        "options": [
+          { "ar": "مُتَابَعَةٌ", "ar_no_harakat": "متابعة" },
+          { "ar": "تَابَعَ", "ar_no_harakat": "تابع" },
+          { "ar": "يُتَابِعُ", "ar_no_harakat": "يتابع" },
+          { "ar": "تَابِعْ", "ar_no_harakat": "تابع" }
+        ],
+        "answer": { "ar": "مُتَابَعَةٌ", "ar_no_harakat": "متابعة" },
+        "explanation": "مُتَابَعَةٌ (pemantauan) adalah mashdar pola مُفَاعَلَة dari تَابَعَ."
+      },
+      {
+        "id": "m3-q14",
+        "question": "Dalam kalimat يُسَاعِدُ النَّقْلُ الْمُوَاطِنِينَ, kata الْمُوَاطِنِينَ berperan sebagai...",
+        "options": ["Maf'ul Bih", "Fa'il", "Fi'il", "Harf"],
+        "answer": "Maf'ul Bih",
+        "explanation": "الْمُوَاطِنِينَ berakhiran ـِينَ dan menjadi objek yang dibantu → maf'ul bih."
+      },
+      {
+        "id": "m3-q15",
+        "question": "Apa arti mashdar تَعْمِيمٌ pada kalimat سَيَتِمُّ تَعْمِيمُ النَّمُوذَجِ?",
+        "options": ["Penerapan secara menyeluruh", "Telah menerapkan", "Penghentian proyek", "Pembatalan jadwal"],
+        "answer": "Penerapan secara menyeluruh",
+        "explanation": "تَعْمِيمٌ adalah mashdar dari عَمَّمَ yang berarti menyebarluaskan/menerapkan secara merata."
       }
     ]
   }

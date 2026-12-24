@@ -75,6 +75,11 @@ export default function Glossary() {
         </div>
       </div>
 
+      <p className="text-xs font-medium text-[#66667a] dark:text-[#9898aa]">
+        Menampilkan {filtered.length} dari {entries.length} kosakata (diambil dari 10
+        paragraf contoh berita dan kurikulum).
+      </p>
+
       {/* Results */}
       {filtered.length === 0 ? (
         <div className="card-fcc p-8 text-center text-sm text-[#4a4a60] dark:text-[#b0b0be]">

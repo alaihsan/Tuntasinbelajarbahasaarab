@@ -13,7 +13,7 @@ export default function Dashboard() {
     <div className="mx-auto max-w-4xl space-y-8 px-4 py-8 sm:py-10">
       <div className="space-y-3">
         <h1 className="text-2xl font-extrabold text-[#0a0a23] dark:text-white sm:text-3xl">
-          Kurikulum ArabCodeCamp
+          Kurikulum freearabcamp
         </h1>
         <p className="text-sm text-[#4a4a60] dark:text-[#b0b0be]">
           Selesaikan setiap modul secara berurutan. Lulus kuis penguasaan (skor ≥ 70%)

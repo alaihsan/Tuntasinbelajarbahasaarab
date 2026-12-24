@@ -100,7 +100,7 @@ export function ExerciseRenderer({
 
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  });
+  }, [exercise, selectedOption, textInput, status, onNext]);
 
   const canSubmit =
     exercise.type === 'text-input' ? textInput.trim().length > 0 : selectedOption.length > 0;
