@@ -3,24 +3,49 @@
   "number": 6,
   "title": "Proyek Akhir: Baca Berita",
   "subtitle": "Latihan membaca dan meringkas contoh berita 10 paragraf berbahasa Arab",
-  "estimatedMinutes": 35,
+  "estimatedMinutes": 40,
   "prerequisites": ["m5"],
   "theory": [
     {
       "id": "m6-t1",
-      "heading": "Strategi Membaca Berita 10 Paragraf",
-      "body": "Jangan menerjemahkan kata per kata secara kaku. Mulai dari judul untuk menangkap topik utama, lalu pada setiap paragraf cari dulu fi'il (kata kerja), fa'il (pelaku), dan penanda kutipan seperti قَالَ إِنَّ atau أَوْضَحَ أَنَّ.",
+      "heading": "1. Anatomi Berita Arab 10 Paragraf",
+      "body": "Berita berbahasa Arab umumnya disusun mengikuti piramida terbalik: Judul (ringkasan paling padat, sering memakai pola Jumlah Ismiyyah + Fi'il Mudhari'), Paragraf 1 (Lead: siapa, apa, kapan, di mana), Paragraf 2–7 (rincian kutipan pejabat, anggaran, tanggapan daerah, dan catatan pengamat), lalu Paragraf 8–10 (keputusan tim teknis, jadwal tahap awal, dan penutup).",
       "examples": [
-        { "ar": "اِجْتَمَعَ مَجْلِسُ الْوُزَرَاءِ صَبَاحَ الْيَوْمِ", "ar_no_harakat": "اجتمع مجلس الوزراء صباح اليوم", "id": "Fokus 1: Siapa melakukan apa?" },
-        { "ar": "لِبَحْثِ عَدَدٍ مِنَ الْقَضَايَا الْخَدَمِيَّةِ", "ar_no_harakat": "لبحث عدد من القضايا الخدمية", "id": "Fokus 2: Apa tujuannya? (لِـ + mashdar)" }
+        { "ar": "مَجْلِسُ الْوُزَرَاءِ يُنَاقِشُ خُطَّةً جَدِيدَةً", "ar_no_harakat": "مجلس الوزراء يناقش خطة جديدة", "id": "Judul: Subjek + Fi'il Mudhari'" },
+        { "ar": "اِجْتَمَعَ مَجْلِسُ الْوُزَرَاءِ صَبَاحَ الْيَوْمِ", "ar_no_harakat": "اجتمع مجلس الوزراء صباح اليوم", "id": "Paragraf 1 (Lead): Fi'il Madhi + Fa'il" }
       ]
     },
     {
       "id": "m6-t2",
-      "heading": "Catatan Contoh Teks Berita",
-      "body": "Teks berita 10 paragraf pada proyek akhir ini adalah contoh teks latihan fiktif yang disusun khusus untuk melatih pemahaman pola kalimat berita Arab, bukan laporan peristiwa nyata. Gunakan tombol Harakat: OFF saat Anda ingin menguji kemampuan membaca teks gundul.",
+      "heading": "2. Strategi Membedah Tiap Paragraf",
+      "body": "Jangan menerjemahkan kata per kata secara kaku. Pada setiap paragraf, cari dulu 3 jangkar utama: (1) Fi'il utama dan pelakunya, (2) Penanda kutipan atau tujuan (إِنَّ / أَنَّ / لِـ), dan (3) Kata benda kunci (seperti النَّقْل، الْمَدَارِس، الْمِيزَانِيَّة، اللَّجْنَة).",
       "examples": [
-        { "ar": "نَصٌّ تَدْرِيبِيٌّ افْتِرَاضِيٌّ", "ar_no_harakat": "نص تدريبي افتراضي", "id": "teks latihan fiktif" }
+        { "ar": "لِبَحْثِ عَدَدٍ مِنَ الْقَضَايَا الْخَدَمِيَّةِ", "ar_no_harakat": "لبحث عدد من القضايا الخدمية", "id": "Jangkar tujuan (لِـ + mashdar)" },
+        { "ar": "أَكَّدَ وَزِيرُ الْمَالِيَّةِ أَنَّ الْمِيزَانِيَّةَ سَتُوزَّعُ", "ar_no_harakat": "أكد وزير المالية أن الميزانية ستوزع", "id": "Jangkar kutipan (أَكَّدَ + أَنَّ) + pasif" }
+      ]
+    },
+    {
+      "id": "m6-t3",
+      "heading": "3. Teknik Membaca Teks Gundul Tanpa Panik",
+      "body": "Saat Anda mematikan tombol Harakat (Harakat: OFF), gunakan seluruh bekal dari Modul 1–5: akhiran ة menandakan isim, awalan سَـ / يـ / تـ menandakan fi'il mudhari', pola تَفْعِيل / إِفْعَال menandakan mashdar, dan سَيَتِمُّ + mashdar langsung bermakna pasif.",
+      "examples": [
+        { "ar": "سَيَتِمُّ تَعْمِيمُ النَّمُوذَجِ عَلَى بَقِيَّةِ الْمُحَافَظَاتِ", "ar_no_harakat": "سيتم تعميم النموذج على بقية المحافظات", "id": "Jelas bermakna pasif bahkan tanpa harakat" }
+      ]
+    },
+    {
+      "id": "m6-t4",
+      "heading": "4. Hal yang Sering Keliru Saat Menerjemahkan",
+      "body": "Hindari dua kekeliruan umum: (1) membiarkan urutan kata kerja di depan subjek saat menerjemahkan ke bahasa Indonesia, dan (2) melewatkan penanda kontras seperti غَيْرَ أَنَّ ('meski demikian') sehingga makna paragraf menjadi terbalik.",
+      "examples": [
+        { "ar": "غَيْرَ أَنَّهُمْ نَبَّهُوا إِلَى الصِّيَانَةِ الْمُسْتَمِرَّةِ", "ar_no_harakat": "غير أنهم نبهوا إلى الصيانة المستمرة", "id": "Meski demikian, mereka mengingatkan perlunya perawatan rutin" }
+      ]
+    },
+    {
+      "id": "m6-t5",
+      "heading": "5. Catatan Contoh Teks Berita Latihan",
+      "body": "Teks berita 10 paragraf pada proyek akhir ini adalah contoh teks latihan fiktif yang disusun khusus untuk melatih pemahaman pola kalimat berita Arab, bukan laporan peristiwa nyata. Anda juga dapat memanfaatkan fitur putar audio otomatis untuk menyimak bacaan sambil mengikuti teks.",
+      "examples": [
+        { "ar": "نَصٌّ تَدْرِيبِيٌّ افْتِرَاضِيٌّ", "ar_no_harakat": "نص تدريبي افتراضي", "id": "teks latihan fiktif (bukan informasi nyata)" }
       ]
     }
   ],
@@ -66,6 +91,48 @@
       ],
       "answer": "Menyatakan tujuan: untuk memantau pelaksanaan",
       "explanation": "Pola لِـ + mashdar (مُتَابَعَةِ) menyatakan tujuan pembentukan tim teknis tersebut."
+    },
+    {
+      "id": "m6-e4",
+      "type": "multiple-choice",
+      "question": "Apa yang diminta oleh perwakilan dewan daerah pada paragraf 6 berikut?",
+      "sentence": { "ar": "طَالَبَ مُمَثِّلُو الْمَجَالِسِ الْمَحَلِّيَّةِ بِإِشْرَاكِ سُكَّانِ الْمَنَاطِقِ فِي تَحْدِيدِ الْأَوْلَوِيَّاتِ", "ar_no_harakat": "طالب ممثلو المجالس المحلية بإشراك سكان المناطق في تحديد الأولويات" },
+      "options": [
+        "Pelibatan warga setempat dalam menentukan prioritas",
+        "Penutupan jalan di kawasan permukiman",
+        "Pemindahan kantor pusat pemerintah",
+        "Pengurangan jumlah sekolah negeri"
+      ],
+      "answer": "Pelibatan warga setempat dalam menentukan prioritas",
+      "explanation": "إِشْرَاكِ سُكَّانِ الْمَنَاطِقِ = pelibatan penduduk daerah; تَحْدِيدِ الْأَوْلَوِيَّاتِ = penentuan prioritas."
+    },
+    {
+      "id": "m6-e5",
+      "type": "multiple-choice",
+      "question": "Menurut pengamat tata kota pada paragraf 7, keberhasilan proyek bergantung pada apa?",
+      "sentence": { "ar": "غَيْرَ أَنَّهُمْ نَبَّهُوا إِلَى أَنَّ نَجَاحَ الْمَشْرُوعِ يَعْتَمِدُ عَلَى الصِّيَانَةِ الْمُسْتَمِرَّةِ وَانْتِظَامِ الْمَوَاعِيدِ", "ar_no_harakat": "غير أنهم نبهوا إلى أن نجاح المشروع يعتمد على الصيانة المستمرة وانتظام المواعيد" },
+      "options": [
+        "Perawatan rutin dan ketepatan jadwal layanan",
+        "Penambahan jumlah halte lama",
+        "Pembangunan gedung pemerintahan baru",
+        "Pengurangan rute bus listrik"
+      ],
+      "answer": "Perawatan rutin dan ketepatan jadwal layanan",
+      "explanation": "الصِّيَانَةِ الْمُسْتَمِرَّةِ = perawatan rutin; انْتِظَامِ الْمَوَاعِيدِ = ketepatan jadwal."
+    },
+    {
+      "id": "m6-e6",
+      "type": "multiple-choice",
+      "question": "Apa rencana tahap pertama pada paragraf 9 berikut?",
+      "sentence": { "ar": "وَمِنَ الْمُقَرَّرِ أَنْ تَبْدَأَ الْمَرْحَلَةُ الْأُولَى فِي مَطْلَعِ الشَّهْرِ الْقَادِمِ بِتَجْرِبَةِ خَطَّيْنِ جَدِيدَيْنِ لِلْحَافِلَاتِ", "ar_no_harakat": "ومن المقرر أن تبدأ المرحلة الأولى في مطلع الشهر القادم بتجربة خطين جديدين للحافلات" },
+      "options": [
+        "Uji coba dua jalur bus baru pada awal bulan depan",
+        "Evaluasi tahunan semua perpustakaan kota",
+        "Pembubaran tim teknis gabungan",
+        "Pemilihan perwakilan dewan daerah"
+      ],
+      "answer": "Uji coba dua jalur bus baru pada awal bulan depan",
+      "explanation": "مَطْلَعِ الشَّهْرِ الْقَادِمِ = awal bulan depan; تَجْرِبَةِ خَطَّيْنِ جَدِيدَيْنِ لِلْحَافِلَاتِ = uji coba dua jalur bus baru."
     }
   ],
   "quiz": {

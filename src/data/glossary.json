@@ -6,9 +6,9 @@
     "meaning": "pemerintah",
     "category": "Isim",
     "example": {
-      "ar": "أَعْلَنَتِ الْحُكُومَةُ قَرَارًا جَدِيدًا",
-      "ar_no_harakat": "أعلنت الحكومة قرارا جديدا",
-      "id": "Pemerintah mengumumkan keputusan baru."
+      "ar": "اِجْتَمَعَ مَجْلِسُ الْوُزَرَاءِ فِي مَقَرِّ الْحُكُومَةِ",
+      "ar_no_harakat": "اجتمع مجلس الوزراء في مقر الحكومة",
+      "id": "Dewan Menteri bersidang di kantor pemerintahan."
     }
   },
   {
@@ -18,9 +18,9 @@
     "meaning": "dewan / majelis",
     "category": "Isim",
     "example": {
-      "ar": "اِجْتَمَعَ مَجْلِسُ الْوُزَرَاءِ",
-      "ar_no_harakat": "اجتمع مجلس الوزراء",
-      "id": "Dewan Menteri telah bersidang."
+      "ar": "قَرَّرَ الْمَجْلِسُ تَشْكِيلَ لَجْنَةٍ فَنِّيَّةٍ",
+      "ar_no_harakat": "قرر المجلس تشكيل لجنة فنية",
+      "id": "Dewan memutuskan membentuk tim teknis."
     }
   },
   {
@@ -28,121 +28,589 @@
     "ar": "الْوُزَرَاءُ",
     "ar_no_harakat": "الوزراء",
     "meaning": "para menteri",
-    "category": "Isim"
+    "category": "Isim",
+    "example": {
+      "ar": "مَجْلِسُ الْوُزَرَاءِ يُنَاقِشُ خُطَّةً جَدِيدَةً",
+      "ar_no_harakat": "مجلس الوزراء يناقش خطة جديدة",
+      "id": "Dewan Menteri membahas rencana baru."
+    }
   },
   {
     "id": "g4",
-    "ar": "الْأَزْمَةُ",
-    "ar_no_harakat": "الأزمة",
-    "meaning": "krisis",
+    "ar": "خُطَّةٌ",
+    "ar_no_harakat": "خطة",
+    "meaning": "rencana",
     "category": "Isim",
     "example": {
-      "ar": "بَحَثَ الْمَجْلِسُ الْأَزْمَةَ الِاقْتِصَادِيَّةَ",
-      "ar_no_harakat": "بحث المجلس الأزمة الاقتصادية",
-      "id": "Dewan membahas krisis ekonomi."
+      "ar": "أَوْضَحَ أَنَّ الْخُطَّةَ تَسْتَهْدِفُ تَقْلِيلَ الِازْدِحَامِ",
+      "ar_no_harakat": "أوضح أن الخطة تستهدف تقليل الازدحام",
+      "id": "Ia menjelaskan bahwa rencana ini ditujukan untuk mengurangi kemacetan."
     }
   },
   {
     "id": "g5",
+    "ar": "النَّقْلُ الْعَامُّ",
+    "ar_no_harakat": "النقل العام",
+    "meaning": "transportasi umum",
+    "category": "Frasa Berita",
+    "example": {
+      "ar": "رَكَّزَ الِاجْتِمَاعُ عَلَى تَحْسِينِ شَبَكَةِ النَّقْلِ الْعَامِّ",
+      "ar_no_harakat": "ركز الاجتماع على تحسين شبكة النقل العام",
+      "id": "Pertemuan memusatkan perhatian pada perbaikan jaringan transportasi umum."
+    }
+  },
+  {
+    "id": "g6",
+    "ar": "مَقَرٌّ",
+    "ar_no_harakat": "مقر",
+    "meaning": "kantor pusat / markas",
+    "category": "Isim",
+    "example": {
+      "ar": "عُقِدَ اللِّقَاءُ فِي مَقَرِّ الْحُكُومَةِ",
+      "ar_no_harakat": "عقد اللقاء في مقر الحكومة",
+      "id": "Pertemuan digelar di kantor pemerintahan."
+    }
+  },
+  {
+    "id": "g7",
+    "ar": "قَضَايَا",
+    "ar_no_harakat": "قضايا",
+    "meaning": "persoalan / urusan (jamak dari قَضِيَّةٌ)",
+    "category": "Isim",
+    "example": {
+      "ar": "لِبَحْثِ عَدَدٍ مِنَ الْقَضَايَا الْخَدَمِيَّةِ الْمُهِمَّةِ",
+      "ar_no_harakat": "لبحث عدد من القضايا الخدمية المهمة",
+      "id": "Untuk membahas sejumlah urusan layanan publik yang penting."
+    }
+  },
+  {
+    "id": "g8",
+    "ar": "شَبَكَةٌ",
+    "ar_no_harakat": "شبكة",
+    "meaning": "jaringan",
+    "category": "Isim"
+  },
+  {
+    "id": "g9",
+    "ar": "جَوْدَةٌ",
+    "ar_no_harakat": "جودة",
+    "meaning": "mutu / kualitas",
+    "category": "Isim",
+    "example": {
+      "ar": "رَفْعُ جَوْدَةِ التَّعْلِيمِ فِي الْمُدُنِ وَالْقُرَى",
+      "ar_no_harakat": "رفع جودة التعليم في المدن والقرى",
+      "id": "Peningkatan mutu pendidikan di kota dan desa."
+    }
+  },
+  {
+    "id": "g10",
+    "ar": "التَّعْلِيمُ",
+    "ar_no_harakat": "التعليم",
+    "meaning": "pendidikan",
+    "category": "Isim"
+  },
+  {
+    "id": "g11",
+    "ar": "الْمُدُنُ وَالْقُرَى",
+    "ar_no_harakat": "المدن والقرى",
+    "meaning": "kota-kota dan desa-desa",
+    "category": "Frasa Berita"
+  },
+  {
+    "id": "g12",
+    "ar": "بَيَانٌ",
+    "ar_no_harakat": "بيان",
+    "meaning": "pernyataan / keterangan resmi",
+    "category": "Isim",
+    "example": {
+      "ar": "قَالَ رَئِيسُ الْحُكُومَةِ فِي بَيَانٍ مُقْتَضَبٍ",
+      "ar_no_harakat": "قال رئيس الحكومة في بيان مقتضب",
+      "id": "Kepala pemerintahan menyampaikan dalam keterangan singkat."
+    }
+  },
+  {
+    "id": "g13",
+    "ar": "الْجَلْسَةُ",
+    "ar_no_harakat": "الجلسة",
+    "meaning": "sidang / rapat resmi",
+    "category": "Isim",
+    "example": {
+      "ar": "وَفِي خِتَامِ الْجَلْسَةِ دَعَا الْمَجْلِسُ الْمُؤَسَّسَاتِ",
+      "ar_no_harakat": "وفي ختام الجلسة دعا المجلس المؤسسات",
+      "id": "Di akhir sidang, dewan meminta berbagai instansi."
+    }
+  },
+  {
+    "id": "g14",
+    "ar": "الْمَوَاصَلَاتُ",
+    "ar_no_harakat": "المواصلات",
+    "meaning": "angkutan / perhubungan",
+    "category": "Isim"
+  },
+  {
+    "id": "g15",
+    "ar": "الْمُوَاطِنُونَ",
+    "ar_no_harakat": "المواطنون",
+    "meaning": "para warga negara",
+    "category": "Isim",
+    "example": {
+      "ar": "تَطْوِيرُ الْمَوَاصَلَاتِ يُسَاعِدُ الْمُوَاطِنِينَ",
+      "ar_no_harakat": "تطوير المواصلات يساعد المواطنين",
+      "id": "Pembenahan angkutan membantu para warga."
+    }
+  },
+  {
+    "id": "g16",
+    "ar": "الِازْدِحَامُ الْمُرُورِيُّ",
+    "ar_no_harakat": "الازدحام المروري",
+    "meaning": "kemacetan lalu lintas",
+    "category": "Frasa Berita",
+    "example": {
+      "ar": "تَقْلِيلُ الِازْدِحَامِ الْمُرُورِيِّ فِي سَاعَاتِ الذُّرْوَةِ",
+      "ar_no_harakat": "تقليل الازدحام المروري في ساعات الذروة",
+      "id": "Mengurangi kemacetan lalu lintas pada jam sibuk."
+    }
+  },
+  {
+    "id": "g17",
+    "ar": "سَاعَاتُ الذُّرْوَةِ",
+    "ar_no_harakat": "ساعات الذروة",
+    "meaning": "jam sibuk / jam puncak",
+    "category": "Frasa Berita"
+  },
+  {
+    "id": "g18",
+    "ar": "الْمَحَطَّاتُ",
+    "ar_no_harakat": "المحطات",
+    "meaning": "halte / stasiun (jamak dari مَحَطَّةٌ)",
+    "category": "Isim",
+    "example": {
+      "ar": "سَتَبْدَأُ الْوِزَارَةُ بِتَجْدِيدِ الْمَحَطَّاتِ الْقَدِيمَةِ",
+      "ar_no_harakat": "ستبدأ الوزارة بتجديد المحطات القديمة",
+      "id": "Kementerian akan mulai merenovasi halte-halte lama."
+    }
+  },
+  {
+    "id": "g19",
+    "ar": "حَافِلَاتٌ",
+    "ar_no_harakat": "حافلات",
+    "meaning": "bus-bus (jamak dari حَافِلَةٌ)",
+    "category": "Isim",
+    "example": {
+      "ar": "إِضَافَةُ حَافِلَاتٍ حَدِيثَةٍ تَعْمَلُ بِالْكَهْرَبَاءِ",
+      "ar_no_harakat": "إضافة حافلات حديثة تعمل بالكهرباء",
+      "id": "Penambahan bus baru bertenaga listrik."
+    }
+  },
+  {
+    "id": "g20",
+    "ar": "الْكَهْرَبَاءُ",
+    "ar_no_harakat": "الكهرباء",
+    "meaning": "listrik",
+    "category": "Isim"
+  },
+  {
+    "id": "g21",
+    "ar": "الْمَسَارَاتُ",
+    "ar_no_harakat": "المسارات",
+    "meaning": "rute / jalur (jamak dari مَسَارٌ)",
+    "category": "Isim"
+  },
+  {
+    "id": "g22",
+    "ar": "الْأَحْيَاءُ السَّكَنِيَّةُ",
+    "ar_no_harakat": "الأحياء السكنية",
+    "meaning": "kawasan permukiman",
+    "category": "Frasa Berita"
+  },
+  {
+    "id": "g23",
+    "ar": "تَقْرِيرٌ",
+    "ar_no_harakat": "تقرير",
+    "meaning": "laporan",
+    "category": "Isim",
+    "example": {
+      "ar": "عَرَضَتْ وَزِيرَةُ التَّرْبِيَةِ تَقْرِيرًا حَوْلَ الْمَدَارِسِ",
+      "ar_no_harakat": "عرضت وزيرة التربية تقريرا حول المدارس",
+      "id": "Menteri Pendidikan memaparkan laporan mengenai sekolah."
+    }
+  },
+  {
+    "id": "g24",
+    "ar": "الْمَدَارِسُ الْحُكُومِيَّةُ",
+    "ar_no_harakat": "المدارس الحكومية",
+    "meaning": "sekolah-sekolah negeri",
+    "category": "Frasa Berita"
+  },
+  {
+    "id": "g25",
+    "ar": "الْمُعَلِّمُونَ",
+    "ar_no_harakat": "المعلمون",
+    "meaning": "para guru / pengajar",
+    "category": "Isim"
+  },
+  {
+    "id": "g26",
+    "ar": "الْمَكْتَبَاتُ",
+    "ar_no_harakat": "المكتبات",
+    "meaning": "perpustakaan-perpustakaan",
+    "category": "Isim"
+  },
+  {
+    "id": "g27",
+    "ar": "الْمِيزَانِيَّةُ",
+    "ar_no_harakat": "الميزانية",
+    "meaning": "anggaran belanja",
+    "category": "Isim",
+    "example": {
+      "ar": "أَكَّدَ وَزِيرُ الْمَالِيَّةِ أَنَّ الْمِيزَانِيَّةَ سَتُوزَّعُ تَدْرِيجِيًّا",
+      "ar_no_harakat": "أكد وزير المالية أن الميزانية ستوزع تدريجيا",
+      "id": "Menteri Keuangan memastikan anggaran akan disalurkan bertahap."
+    }
+  },
+  {
+    "id": "g28",
+    "ar": "الْأَعْبَاءُ",
+    "ar_no_harakat": "الأعباء",
+    "meaning": "beban / tanggungan (jamak dari عِبْءٌ)",
+    "category": "Isim"
+  },
+  {
+    "id": "g29",
+    "ar": "الْأُسَرُ",
+    "ar_no_harakat": "الأسر",
+    "meaning": "keluarga / rumah tangga (jamak dari أُسْرَةٌ)",
+    "category": "Isim"
+  },
+  {
+    "id": "g30",
+    "ar": "الْمَجَالِسُ الْمَحَلِّيَّةُ",
+    "ar_no_harakat": "المجالس المحلية",
+    "meaning": "dewan daerah / dewan setempat",
+    "category": "Frasa Berita"
+  },
+  {
+    "id": "g31",
+    "ar": "الْأَوْلَوِيَّاتُ",
+    "ar_no_harakat": "الأولويات",
+    "meaning": "prioritas-prioritas",
+    "category": "Isim"
+  },
+  {
+    "id": "g32",
+    "ar": "طُرُقٌ مُعَبَّدَةٌ",
+    "ar_no_harakat": "طرق معبدة",
+    "meaning": "jalan beraspal",
+    "category": "Frasa Berita"
+  },
+  {
+    "id": "g33",
+    "ar": "مَرَاكِزُ صِحِّيَّةٌ",
+    "ar_no_harakat": "مراكز صحية",
+    "meaning": "pusat layanan kesehatan / puskesmas",
+    "category": "Frasa Berita"
+  },
+  {
+    "id": "g34",
+    "ar": "التَّخْطِيطُ الْعُمْرَانِيُّ",
+    "ar_no_harakat": "التخطيط العمراني",
+    "meaning": "tata kota / perencanaan wilayah",
+    "category": "Frasa Berita"
+  },
+  {
+    "id": "g35",
+    "ar": "الصِّيَانَةُ",
+    "ar_no_harakat": "الصيانة",
+    "meaning": "perawatan / pemeliharaan",
+    "category": "Isim",
+    "example": {
+      "ar": "نَجَاحُ الْمَشْرُوعِ يَعْتَمِدُ عَلَى الصِّيَانَةِ الْمُسْتَمِرَّةِ",
+      "ar_no_harakat": "نجاح المشروع يعتمد على الصيانة المستمرة",
+      "id": "Keberhasilan program bergantung pada perawatan rutin."
+    }
+  },
+  {
+    "id": "g36",
+    "ar": "لَجْنَةٌ فَنِّيَّةٌ",
+    "ar_no_harakat": "لجنة فنية",
+    "meaning": "tim teknis / komite teknis",
+    "category": "Frasa Berita"
+  },
+  {
+    "id": "g37",
+    "ar": "الْبَلَدِيَّاتُ",
+    "ar_no_harakat": "البلديات",
+    "meaning": "pemerintah kota / dinas kota",
+    "category": "Isim"
+  },
+  {
+    "id": "g38",
+    "ar": "الْمُحَافَظَاتُ",
+    "ar_no_harakat": "المحافظات",
+    "meaning": "provinsi / wilayah administratif",
+    "category": "Isim"
+  },
+  {
+    "id": "g39",
+    "ar": "الْجَدْوَلُ الزَّمَنِيُّ",
+    "ar_no_harakat": "الجدول الزمني",
+    "meaning": "jadwal kerja / lini masa",
+    "category": "Frasa Berita"
+  },
+  {
+    "id": "g40",
+    "ar": "الْخَدَمَاتُ الْأَسَاسِيَّةُ",
+    "ar_no_harakat": "الخدمات الأساسية",
+    "meaning": "layanan dasar",
+    "category": "Frasa Berita"
+  },
+  {
+    "id": "g41",
+    "ar": "الْأَزْمَةُ",
+    "ar_no_harakat": "الأزمة",
+    "meaning": "krisis",
+    "category": "Isim"
+  },
+  {
+    "id": "g42",
     "ar": "الْكِتَابُ",
     "ar_no_harakat": "الكتاب",
     "meaning": "buku",
     "category": "Isim"
   },
   {
-    "id": "g6",
+    "id": "g43",
     "ar": "مُدَرِّسٌ",
     "ar_no_harakat": "مدرس",
     "meaning": "guru / pengajar",
     "category": "Isim"
   },
   {
-    "id": "g7",
-    "ar": "أَضَافَ",
-    "ar_no_harakat": "أضاف",
-    "meaning": "telah menambahkan",
-    "category": "Fi'il",
-    "example": {
-      "ar": "أَضَافَ الْوَزِيرُ فِي تَصْرِيحِهِ",
-      "ar_no_harakat": "أضاف الوزير في تصريحه",
-      "id": "Menteri menambahkan dalam pernyataannya."
-    }
-  },
-  {
-    "id": "g8",
+    "id": "g44",
     "ar": "اِجْتَمَعَ",
     "ar_no_harakat": "اجتمع",
     "meaning": "telah bersidang / berkumpul",
+    "category": "Fi'il",
+    "example": {
+      "ar": "اِجْتَمَعَ مَجْلِسُ الْوُزَرَاءِ صَبَاحَ الْيَوْمِ",
+      "ar_no_harakat": "اجتمع مجلس الوزراء صباح اليوم",
+      "id": "Dewan Menteri bersidang pagi ini."
+    }
+  },
+  {
+    "id": "g45",
+    "ar": "يُنَاقِشُ",
+    "ar_no_harakat": "يناقش",
+    "meaning": "sedang/akan membahas",
     "category": "Fi'il"
   },
   {
-    "id": "g9",
-    "ar": "يَجْتَمِعُ",
-    "ar_no_harakat": "يجتمع",
-    "meaning": "sedang/akan bersidang",
+    "id": "g46",
+    "ar": "رَكَّزَ",
+    "ar_no_harakat": "ركز",
+    "meaning": "telah memusatkan perhatian",
     "category": "Fi'il"
   },
   {
-    "id": "g10",
-    "ar": "كَتَبَ",
-    "ar_no_harakat": "كتب",
-    "meaning": "telah menulis",
-    "category": "Fi'il"
-  },
-  {
-    "id": "g11",
-    "ar": "سَيَكْتُبُ",
-    "ar_no_harakat": "سيكتب",
-    "meaning": "akan menulis",
-    "category": "Fi'il"
-  },
-  {
-    "id": "g12",
+    "id": "g47",
     "ar": "قَالَ",
     "ar_no_harakat": "قال",
-    "meaning": "telah berkata / mengatakan",
+    "meaning": "telah berkata / menyampaikan",
     "category": "Fi'il"
   },
   {
-    "id": "g13",
+    "id": "g48",
+    "ar": "أَوْضَحَ",
+    "ar_no_harakat": "أوضح",
+    "meaning": "telah menjelaskan",
+    "category": "Fi'il",
+    "example": {
+      "ar": "أَوْضَحَ أَنَّ الْخُطَّةَ تَسْتَهْدِفُ تَقْلِيلَ الِازْدِحَامِ",
+      "ar_no_harakat": "أوضح أن الخطة تستهدف تقليل الازدحام",
+      "id": "Ia menjelaskan bahwa rencana itu menargetkan pengurangan kemacetan."
+    }
+  },
+  {
+    "id": "g49",
+    "ar": "أَضَافَ",
+    "ar_no_harakat": "أضاف",
+    "meaning": "telah menambahkan",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g50",
+    "ar": "عَرَضَتْ",
+    "ar_no_harakat": "عرضت",
+    "meaning": "telah memaparkan (pelaku perempuan)",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g51",
+    "ar": "أَشَارَ",
+    "ar_no_harakat": "أشار",
+    "meaning": "telah menyoroti / menunjuk pada",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g52",
+    "ar": "أَكَّدَ",
+    "ar_no_harakat": "أكد",
+    "meaning": "telah menegaskan / memastikan",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g53",
+    "ar": "سَتُوزَّعُ",
+    "ar_no_harakat": "ستوزع",
+    "meaning": "akan disalurkan / dibagikan (pasif)",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g54",
+    "ar": "طَالَبَ",
+    "ar_no_harakat": "طالب",
+    "meaning": "telah meminta / menuntut",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g55",
+    "ar": "رَحَّبَ",
+    "ar_no_harakat": "رحب",
+    "meaning": "telah menyambut baik",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g56",
+    "ar": "نَبَّهُوا",
+    "ar_no_harakat": "نبهوا",
+    "meaning": "mereka mengingatkan",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g57",
+    "ar": "قَرَّرَ",
+    "ar_no_harakat": "قرر",
+    "meaning": "telah memutuskan",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g58",
+    "ar": "سَتَضُمُّ",
+    "ar_no_harakat": "ستضم",
+    "meaning": "akan beranggotakan / mencakup",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g59",
+    "ar": "سَيَتِمُّ",
+    "ar_no_harakat": "سيتم",
+    "meaning": "akan dilaksanakan / dilakukan",
+    "category": "Fi'il",
+    "example": {
+      "ar": "سَيَتِمُّ تَعْمِيمُ النَّمُوذَجِ عَلَى بَقِيَّةِ الْمُحَافَظَاتِ",
+      "ar_no_harakat": "سيتم تعميم النموذج على بقية المحافظات",
+      "id": "Pola tersebut akan diterapkan ke wilayah lainnya."
+    }
+  },
+  {
+    "id": "g60",
+    "ar": "دَعَا",
+    "ar_no_harakat": "دعا",
+    "meaning": "telah meminta / mengimbau",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g61",
+    "ar": "تَأْمُلُ",
+    "ar_no_harakat": "تأمل",
+    "meaning": "berharap",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g62",
+    "ar": "يُسْهِمُ",
+    "ar_no_harakat": "يسهم",
+    "meaning": "turut membantu / berkontribusi",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g63",
     "ar": "إِنَّ",
     "ar_no_harakat": "إن",
-    "meaning": "sesungguhnya / bahwa (penegas)",
+    "meaning": "sesungguhnya / bahwa (setelah قَالَ)",
     "category": "Harf"
   },
   {
-    "id": "g14",
+    "id": "g64",
+    "ar": "أَنَّ",
+    "ar_no_harakat": "أن",
+    "meaning": "bahwa (penghubung anak kalimat)",
+    "category": "Harf"
+  },
+  {
+    "id": "g65",
     "ar": "فِي",
     "ar_no_harakat": "في",
     "meaning": "di dalam / pada",
     "category": "Harf"
   },
   {
-    "id": "g15",
+    "id": "g66",
     "ar": "مِنْ",
     "ar_no_harakat": "من",
     "meaning": "dari",
     "category": "Harf"
   },
   {
-    "id": "g16",
+    "id": "g67",
+    "ar": "عَلَى",
+    "ar_no_harakat": "على",
+    "meaning": "pada / atas / terhadap",
+    "category": "Harf"
+  },
+  {
+    "id": "g68",
+    "ar": "إِلَى",
+    "ar_no_harakat": "إلى",
+    "meaning": "ke / kepada",
+    "category": "Harf"
+  },
+  {
+    "id": "g69",
     "ar": "لِـ",
     "ar_no_harakat": "لـ",
-    "meaning": "untuk / bagi",
+    "meaning": "untuk / bagi (penanda tujuan di depan mashdar)",
     "category": "Harf"
   },
   {
-    "id": "g17",
-    "ar": "أَنْ",
-    "ar_no_harakat": "أن",
-    "meaning": "bahwa / untuk",
-    "category": "Harf"
+    "id": "g70",
+    "ar": "غَيْرَ أَنَّ",
+    "ar_no_harakat": "غير أن",
+    "meaning": "meski demikian / namun",
+    "category": "Frasa Berita",
+    "example": {
+      "ar": "غَيْرَ أَنَّهُمْ نَبَّهُوا إِلَى أَهَمِّيَّةِ الصِّيَانَةِ",
+      "ar_no_harakat": "غير أنهم نبهوا إلى أهمية الصيانة",
+      "id": "Meski demikian, mereka mengingatkan pentingnya perawatan."
+    }
   },
   {
-    "id": "g18",
-    "ar": "مَجْلِسُ الْوُزَرَاءِ",
-    "ar_no_harakat": "مجلس الوزراء",
-    "meaning": "Dewan Menteri / Kabinet",
+    "id": "g71",
+    "ar": "وَمِنَ الْمُقَرَّرِ أَنْ",
+    "ar_no_harakat": "ومن المقرر أن",
+    "meaning": "dijadwalkan bahwa / menurut rencana",
+    "category": "Frasa Berita",
+    "example": {
+      "ar": "وَمِنَ الْمُقَرَّرِ أَنْ تَبْدَأَ الْمَرْحَلَةُ الْأُولَى الشَّهْرَ الْقَادِمَ",
+      "ar_no_harakat": "ومن المقرر أن تبدأ المرحلة الأولى الشهر القادم",
+      "id": "Tahap pertama dijadwalkan dimulai bulan depan."
+    }
+  },
+  {
+    "id": "g72",
+    "ar": "وَفِي خِتَامِ الْجَلْسَةِ",
+    "ar_no_harakat": "وفي ختام الجلسة",
+    "meaning": "di akhir sidang / menutup rapat",
     "category": "Frasa Berita"
   }
 ]

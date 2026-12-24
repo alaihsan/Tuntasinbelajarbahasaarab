@@ -1,9 +1,29 @@
-import { useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { Award, CheckCircle2, Info, Newspaper, Send } from 'lucide-react';
+import {
+  Award,
+  CheckCircle2,
+  Info,
+  Newspaper,
+  Pause,
+  Play,
+  Send,
+  Square,
+  Volume2,
+} from 'lucide-react';
 import { getModuleById } from '@/data/curriculum';
 import { useProgressStore } from '@/store/progressStore';
+import { useSettingsStore } from '@/store/settingsStore';
 import { evaluateTranslation, type FuzzyMatchResult } from '@/lib/fuzzyMatch';
+import {
+  isSpeechSupported,
+  pauseSpeaking,
+  resumeSpeaking,
+  speakQueue,
+  splitArabicSentences,
+  stopSpeaking,
+  type SpeechItem,
+} from '@/lib/speech';
 import { ArabicText } from '@/components/ArabicText';
 import { CurriculumSidebar } from '@/components/CurriculumSidebar';
 
@@ -12,19 +32,74 @@ export default function Project() {
   const module = getModuleById(moduleId);
   const isUnlocked = useProgressStore((s) => s.isModuleUnlocked(moduleId));
   const recordProjectPass = useProgressStore((s) => s.recordProjectPass);
+  const showHarakat = useSettingsStore((s) => s.showHarakat);
 
   const [translation, setTranslation] = useState('');
   const [result, setResult] = useState<FuzzyMatchResult | null>(null);
+  const [playbackState, setPlaybackState] = useState<'idle' | 'playing' | 'paused'>('idle');
+  const [activeItemId, setActiveItemId] = useState<string | null>(null);
+  const [activeLabel, setActiveLabel] = useState<string>('');
+  const paraRefs = useRef<Record<string, HTMLDivElement | null>>({});
+
+  const project = module?.project;
+
+  const speechItems = useMemo<SpeechItem[]>(() => {
+    if (!project) return [];
+    const items: SpeechItem[] = [
+      { id: 'title', text: project.articleTitle.ar, label: 'Judul Berita' },
+    ];
+    if (project.articleParagraphs && project.articleParagraphs.length > 0) {
+      project.articleParagraphs.forEach((para, pIdx) => {
+        splitArabicSentences(para.ar).forEach((sentence, sIdx) => {
+          items.push({
+            id: `${para.id}-s${sIdx}`,
+            text: sentence,
+            label: `Paragraf ${pIdx + 1} · Kalimat ${sIdx + 1}`,
+          });
+        });
+      });
+    } else {
+      items.push({ id: 'body', text: project.articleBody.ar, label: 'Isi Berita' });
+    }
+    return items;
+  }, [project]);
+
+  useEffect(() => {
+    return () => {
+      stopSpeaking();
+    };
+  }, []);
 
   if (!module || !isUnlocked) {
     return <Navigate to="/learn" replace />;
   }
 
-  if (!module.project) {
+  if (!project) {
     return <Navigate to={`/learn/${module.id}/theory`} replace />;
   }
 
-  const project = module.project;
+  const startFromIndex = (idx: number) => {
+    if (!isSpeechSupported() || speechItems.length === 0) return;
+    setPlaybackState('playing');
+    speakQueue(speechItems, idx, 0.85, {
+      onStart: (item) => {
+        setActiveItemId(item.id);
+        setActiveLabel(item.label ?? '');
+        const key = item.id === 'title' ? 'title' : item.id.split('-s')[0];
+        paraRefs.current[key]?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      },
+      onEnd: () => {
+        setPlaybackState('idle');
+        setActiveItemId(null);
+        setActiveLabel('');
+      },
+      onError: () => {
+        setPlaybackState('idle');
+        setActiveItemId(null);
+        setActiveLabel('');
+      },
+    });
+  };
 
   const handleEvaluate = () => {
     const evaluation = evaluateTranslation(
@@ -75,14 +150,82 @@ export default function Project() {
               </div>
             )}
 
+            {/* Continuous Audio Controls */}
+            {isSpeechSupported() && (
+              <div className="flex flex-wrap items-center gap-2 rounded-[4px] border border-[#d0d0d5] bg-[#f5f6f7] p-3 dark:border-[#3b3b4f] dark:bg-[#0a0a23]">
+                {playbackState === 'playing' ? (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      pauseSpeaking();
+                      setPlaybackState('paused');
+                    }}
+                    className="btn-fcc-primary py-1.5 text-xs"
+                  >
+                    <Pause className="h-3.5 w-3.5" aria-hidden="true" />
+                    Jeda
+                  </button>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (playbackState === 'paused') {
+                        resumeSpeaking();
+                        setPlaybackState('playing');
+                      } else {
+                        startFromIndex(0);
+                      }
+                    }}
+                    className="btn-fcc-primary py-1.5 text-xs"
+                  >
+                    <Play className="h-3.5 w-3.5" aria-hidden="true" />
+                    {playbackState === 'paused' ? 'Lanjutkan' : 'Putar Semua (Otomatis)'}
+                  </button>
+                )}
+
+                {playbackState !== 'idle' && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      stopSpeaking();
+                      setPlaybackState('idle');
+                      setActiveItemId(null);
+                      setActiveLabel('');
+                    }}
+                    className="btn-fcc-secondary py-1.5 text-xs"
+                  >
+                    <Square className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
+                    Stop
+                  </button>
+                )}
+
+                {activeLabel && (
+                  <span
+                    role="status"
+                    aria-live="polite"
+                    className="inline-flex items-center gap-1.5 rounded-[4px] bg-[#f1be32]/20 px-2.5 py-1 text-xs font-semibold text-[#0a0a23] dark:text-[#f1be32]"
+                  >
+                    <Volume2 className="h-3.5 w-3.5 animate-pulse" aria-hidden="true" />
+                    Sedang dibaca: {activeLabel}
+                  </span>
+                )}
+              </div>
+            )}
+
             {/* Arabic News Article (10 paragraphs) */}
             <article className="space-y-5 rounded-[4px] border border-[#d0d0d5] bg-[#f5f6f7] p-6 text-right dark:border-[#3b3b4f] dark:bg-[#0a0a23]">
-              <div className="space-y-2 border-b border-[#d0d0d5] pb-4 dark:border-[#3b3b4f]">
+              <div
+                ref={(el) => {
+                  paraRefs.current['title'] = el;
+                }}
+                className={`space-y-2 rounded-[4px] border-b border-[#d0d0d5] pb-4 dark:border-[#3b3b4f] ${
+                  activeItemId === 'title' ? 'bg-[#f1be32]/20 p-3 ring-1 ring-[#f1be32]' : ''
+                }`}
+              >
                 <ArabicText
                   text={project.articleTitle}
                   variant="display"
                   as="h2"
-                  speakable
                   className="font-bold text-[#0a0a23] dark:text-white"
                 />
                 {project.dateline && (
@@ -94,20 +237,68 @@ export default function Project() {
 
               {project.articleParagraphs && project.articleParagraphs.length > 0 ? (
                 <div className="space-y-4">
-                  {project.articleParagraphs.map((para, idx) => (
-                    <div key={para.id} className="space-y-1">
-                      <p className="text-left text-xs text-[#66667a] dark:text-[#9898aa]">
-                        Paragraf {idx + 1}
-                      </p>
-                      <ArabicText
-                        text={para}
-                        variant="body"
-                        as="p"
-                        speakable
-                        className="text-[#1b1b32] dark:text-[#e8e8ed]"
-                      />
-                    </div>
-                  ))}
+                  {project.articleParagraphs.map((para, idx) => {
+                    const isParaActive = Boolean(activeItemId?.startsWith(`${para.id}-s`));
+                    const sentences = splitArabicSentences(
+                      showHarakat ? para.ar : para.ar_no_harakat
+                    );
+                    return (
+                      <div
+                        key={para.id}
+                        ref={(el) => {
+                          paraRefs.current[para.id] = el;
+                        }}
+                        className={`space-y-1.5 rounded-[4px] border-l-4 p-3 transition-colors ${
+                          isParaActive
+                            ? 'border-l-[#f1be32] bg-[#f1be32]/15'
+                            : 'border-l-transparent'
+                        }`}
+                      >
+                        <div className="flex items-center justify-between">
+                          <span className="text-xs font-medium text-[#66667a] dark:text-[#9898aa]">
+                            Paragraf {idx + 1}
+                            {isParaActive ? ' · Sedang dibaca' : ''}
+                          </span>
+                          {isSpeechSupported() && (
+                            <button
+                              type="button"
+                              onClick={() => {
+                                const firstIdx = speechItems.findIndex((i) =>
+                                  i.id.startsWith(`${para.id}-s`)
+                                );
+                                if (firstIdx >= 0) startFromIndex(firstIdx);
+                              }}
+                              aria-label={`Putar mulai dari paragraf ${idx + 1}`}
+                              className="inline-flex items-center gap-1 text-xs text-[#856404] hover:underline dark:text-[#f1be32]"
+                            >
+                              <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
+                              Putar dari sini
+                            </button>
+                          )}
+                        </div>
+                        <p
+                          dir="rtl"
+                          lang="ar"
+                          className="arabic-text arabic-body text-[#1b1b32] dark:text-[#e8e8ed]"
+                        >
+                          {sentences.map((s, sIdx) => {
+                            const sId = `${para.id}-s${sIdx}`;
+                            const active = activeItemId === sId;
+                            return (
+                              <span
+                                key={sId}
+                                className={`rounded px-1 ${
+                                  active ? 'bg-[#f1be32]/40 dark:bg-[#f1be32]/30' : ''
+                                }`}
+                              >
+                                {s}{' '}
+                              </span>
+                            );
+                          })}
+                        </p>
+                      </div>
+                    );
+                  })}
                 </div>
               ) : (
                 <ArabicText

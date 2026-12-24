@@ -420,7 +420,16 @@ export default function Quiz() {
                       )}
                       <div className="mt-2 space-y-1 text-sm">
                         <p className="text-[#a41c1c] dark:text-[#f87171]">
-                          ✗ Jawaban Anda: <strong>{userAns || '(kosong)'}</strong>
+                          ✗ Jawaban Anda:{' '}
+                          {(() => {
+                            const matchedOpt = question.options.find(
+                              (opt) => optionToKey(opt) === userAns
+                            );
+                            if (matchedOpt && isArabicPair(matchedOpt)) {
+                              return <ArabicText text={matchedOpt} variant="body" />;
+                            }
+                            return <strong>{userAns || '(kosong)'}</strong>;
+                          })()}
                         </p>
                         <p className="text-[#1b7f3b] dark:text-[#4ade80]">
                           ✓ Jawaban Benar:{' '}

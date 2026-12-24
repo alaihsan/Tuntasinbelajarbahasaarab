@@ -3,7 +3,7 @@
   "number": 4,
   "title": "Fi'il Majhul (Pasif)",
   "subtitle": "Mengubah kalimat aktif ke pasif yang sering dipakai di berita",
-  "estimatedMinutes": 25,
+  "estimatedMinutes": 30,
   "prerequisites": ["m3"],
   "theory": [
     {
@@ -33,6 +33,34 @@
         { "ar": "يَكْتُبُ ← يُكْتَبُ", "ar_no_harakat": "يكتب ← يكتب", "id": "menulis → ditulis" },
         { "ar": "يُوَزِّعُ ← يُوَزَّعُ", "ar_no_harakat": "يوزع ← يوزع", "id": "membagikan → dibagikan" },
         { "ar": "تُوَزَّعُ الْمِيزَانِيَّةُ", "ar_no_harakat": "توزع الميزانية", "id": "anggaran akan disalurkan" }
+      ]
+    },
+    {
+      "id": "m4-t4",
+      "heading": "Na'ibul Fa'il (Pengganti Pelaku)",
+      "body": "Ketika kalimat aktif diubah ke pasif, pelaku (fa'il) dihapus dan objek (maf'ul bih) naik menggantikan posisinya sebagai Na'ibul Fa'il. Karena menggantikan fa'il, harakat akhirnya berubah dari fathah menjadi dhammah (ـُ).",
+      "examples": [
+        { "ar": "نَشَرَ الْمَجْلِسُ التَّقْرِيرَ", "ar_no_harakat": "نشر المجلس التقرير", "id": "Aktif: Dewan menerbitkan laporan" },
+        { "ar": "نُشِرَ التَّقْرِيرُ", "ar_no_harakat": "نشر التقرير", "id": "Pasif: Laporan itu diterbitkan" }
+      ]
+    },
+    {
+      "id": "m4-t5",
+      "heading": "Pola Pasif Berita Modern: تَمَّ / سَيَتِمُّ + Mashdar",
+      "body": "Selain mengubah harakat fi'il, jurnalisme Arab modern sangat gemar memakai konstruksi تَمَّ + Mashdar (telah di-...) dan سَيَتِمُّ + Mashdar (akan di-...). Keunggulannya: langsung jelas bermakna pasif meski dibaca tanpa harakat!",
+      "examples": [
+        { "ar": "سَيَتِمُّ تَوْسِيعُ الْمَسَارَاتِ", "ar_no_harakat": "سيتم توسيع المسارات", "id": "Rute-rute akan diperluas" },
+        { "ar": "سَيَتِمُّ تَعْمِيمُ النَّمُوذَجِ", "ar_no_harakat": "سيتم تعميم النموذج", "id": "Model tersebut akan diterapkan merata" },
+        { "ar": "تَمَّ تَجْدِيدُ الْمَحَطَّاتِ", "ar_no_harakat": "تم تجديد المحطات", "id": "Halte-halte telah direnovasi" }
+      ]
+    },
+    {
+      "id": "m4-t6",
+      "heading": "Cara Mengenali Pasif pada Teks Gundul",
+      "body": "Jika membaca koran tanpa harakat, perhatikan siapa isim yang muncul setelah fi'il. Jika isim tersebut benda mati yang tidak mungkin melakukan pekerjaan sendiri (seperti الْمِيزَانِيَّة atau التَّقْرِير setelah نَشَرَ / تُوَزَّعُ), maka kata kerjanya pasti pasif.",
+      "examples": [
+        { "ar": "سَتُوزَّعُ الْمِيزَانِيَّةُ", "ar_no_harakat": "ستوزع الميزانية", "id": "Anggaran tidak bisa membagi sendiri → pasif (akan disalurkan)" },
+        { "ar": "عُقِدَ الِاجْتِمَاعُ", "ar_no_harakat": "عقد الاجتماع", "id": "Rapat tidak bisa menggelar sendiri → pasif (rapat digelar)" }
       ]
     }
   ],
@@ -72,7 +100,7 @@
       "type": "text-input",
       "question": "Ubah fi'il mudhari' aktif berikut menjadi bentuk pasif (fi'il majhul):",
       "word": { "ar": "يَكْتُبُ", "ar_no_harakat": "يكتب" },
-      "hint": "Dhammahkan huruf awal, fathahkan huruf sebelum akhir (يُكْتَبُ).",
+      "hint": "Dhammahkan huruf pertama, fathahkan huruf sebelum akhir (يُكْتَبُ).",
       "answer": "يُكْتَبُ",
       "acceptedAnswers": ["يكتب"],
       "explanation": "يَكْتُبُ (sedang menulis) → يُكْتَبُ (sedang ditulis)."
@@ -86,6 +114,49 @@
       "answer": "أُعْلِنَ",
       "acceptedAnswers": ["اعلن", "أعلن"],
       "explanation": "أَعْلَنَ (mengumumkan) → أُعْلِنَ (diumumkan)."
+    },
+    {
+      "id": "m4-e6",
+      "type": "text-input",
+      "question": "Ubah fi'il madhi aktif berikut menjadi bentuk pasif (fi'il majhul):",
+      "word": { "ar": "عَقَدَ", "ar_no_harakat": "عقد" },
+      "hint": "Pola فُعِلَ untuk 'digelar / diadakan' (عُقِدَ).",
+      "answer": "عُقِدَ",
+      "acceptedAnswers": ["عقد"],
+      "explanation": "عَقَدَ (menggelar) → عُقِدَ (digelar), sangat sering dipakai pada عُقِدَ الِاجْتِمَاعُ."
+    },
+    {
+      "id": "m4-e7",
+      "type": "text-input",
+      "question": "Ubah fi'il madhi aktif berikut menjadi bentuk pasif (fi'il majhul):",
+      "word": { "ar": "قَرَّرَ", "ar_no_harakat": "قرر" },
+      "hint": "Dhammahkan huruf pertama dan kasrahkan huruf bertasydid (قُرِّرَ).",
+      "answer": "قُرِّرَ",
+      "acceptedAnswers": ["قرر"],
+      "explanation": "قَرَّرَ (memutuskan) → قُرِّرَ (diputuskan)."
+    },
+    {
+      "id": "m4-e8",
+      "type": "text-input",
+      "question": "Ubah fi'il mudhari' aktif berikut menjadi bentuk pasif (fi'il majhul):",
+      "word": { "ar": "يُنَاقِشُ", "ar_no_harakat": "يناقش" },
+      "hint": "Dhammahkan awal, fathahkan sebelum akhir (يُنَاقَشُ).",
+      "answer": "يُنَاقَشُ",
+      "acceptedAnswers": ["يناقش"],
+      "explanation": "يُنَاقِشُ (membahas) → يُنَاقَشُ (dibahas)."
+    },
+    {
+      "id": "m4-e9",
+      "type": "multiple-choice",
+      "question": "Apa makna konstruksi pasif modern سَيَتِمُّ تَوْسِيعُ الْمَسَارَاتِ?",
+      "options": [
+        "Rute-rute akan diperluas",
+        "Rute-rute telah ditutup",
+        "Perluaslah rute-rute itu",
+        "Rute-rute sedang memperluas kota"
+      ],
+      "answer": "Rute-rute akan diperluas",
+      "explanation": "سَيَتِمُّ + تَوْسِيعُ (mashdar) adalah pola pasif berita modern bermakna 'akan diperluas'."
     }
   ],
   "quiz": {
@@ -119,15 +190,15 @@
       },
       {
         "id": "m4-q3",
-        "question": "Bentuk pasif dari قَرَّرَ (memutuskan) adalah...",
+        "question": "Bentuk pasif (madhi majhul) dari قَرَّرَ (memutuskan) berbunyi...",
         "options": [
-          { "ar": "قُرِّرَ", "ar_no_harakat": "قرر" },
-          { "ar": "قَرَّرُ", "ar_no_harakat": "قرر" },
-          { "ar": "قِرَّرَ", "ar_no_harakat": "قرر" },
-          { "ar": "اِقْرَرْ", "ar_no_harakat": "اقرر" }
+          "قُرِّرَ (qurrira)",
+          "قَرَّرُ (qarraru)",
+          "قِرَّرَ (qirrara)",
+          "اِقْرَرْ (iqrar)"
         ],
-        "answer": { "ar": "قُرِّرَ", "ar_no_harakat": "قرر" },
-        "explanation": "قَرَّرَ → قُرِّرَ (diputuskan)."
+        "answer": "قُرِّرَ (qurrira)",
+        "explanation": "قَرَّرَ → قُرِّرَ (diputuskan): dhammah di awal, kasrah sebelum akhir."
       },
       {
         "id": "m4-q4",
@@ -143,14 +214,14 @@
       },
       {
         "id": "m4-q5",
-        "question": "Bentuk pasif dari يَفْتَحُ (membuka) adalah...",
+        "question": "Bentuk pasif (mudhari' majhul) dari يَفْتَحُ (membuka) berbunyi...",
         "options": [
-          { "ar": "يُفْتَحُ", "ar_no_harakat": "يفتح" },
-          { "ar": "يَفْتِحُ", "ar_no_harakat": "يفتح" },
-          { "ar": "فُتِحَ", "ar_no_harakat": "فتح" },
-          { "ar": "اِفْتَحْ", "ar_no_harakat": "افتح" }
+          "يُفْتَحُ (yuftahu)",
+          "يَفْتِحُ (yaftihu)",
+          "فَتَحَ (fataha)",
+          "اِفْتَحْ (iftah)"
         ],
-        "answer": { "ar": "يُفْتَحُ", "ar_no_harakat": "يفتح" },
+        "answer": "يُفْتَحُ (yuftahu)",
         "explanation": "يَفْتَحُ → يُفْتَحُ (dibuka / sedang dibuka)."
       },
       {
@@ -167,14 +238,14 @@
       },
       {
         "id": "m4-q7",
-        "question": "Manakah yang merupakan fi'il madhi majhul?",
+        "question": "Manakah yang merupakan bentuk fi'il madhi majhul dari أَعْلَنَ?",
         "options": [
-          { "ar": "أُعْلِنَ", "ar_no_harakat": "أعلن" },
-          { "ar": "أَعْلَنَ", "ar_no_harakat": "أعلن" },
-          { "ar": "يُعْلِنُ", "ar_no_harakat": "يعلن" },
-          { "ar": "إِعْلَانٌ", "ar_no_harakat": "إعلان" }
+          "أُعْلِنَ (u'lina — diumumkan)",
+          "أَعْلَنَ (a'lana — mengumumkan)",
+          "يُعْلِنُ (yu'linu — sedang mengumumkan)",
+          "إِعْلَانٌ (i'lan — pengumuman)"
         ],
-        "answer": { "ar": "أُعْلِنَ", "ar_no_harakat": "أعلن" },
+        "answer": "أُعْلِنَ (u'lina — diumumkan)",
         "explanation": "أُعْلِنَ berharakat dhammah di awal dan kasrah sebelum akhir → fi'il madhi majhul."
       },
       {
@@ -188,6 +259,49 @@
         ],
         "answer": "Dihilangkan, dan objek menggantikannya sebagai na'ibul fa'il",
         "explanation": "Pada kalimat pasif, pelaku tidak disebutkan dan objek menjadi na'ibul fa'il (marfu'/dhammah)."
+      },
+      {
+        "id": "m4-q9",
+        "question": "Konstruksi berita modern تَمَّ تَجْدِيدُ الْمَحَطَّاتِ bermakna...",
+        "options": [
+          "Halte-halte telah direnovasi",
+          "Halte-halte akan ditutup",
+          "Renovasi sedang dibatalkan",
+          "Para pekerja sedang beristirahat"
+        ],
+        "answer": "Halte-halte telah direnovasi",
+        "explanation": "تَمَّ + mashdar (تَجْدِيدُ) menyatakan pekerjaan pasif yang sudah selesai ('telah direnovasi')."
+      },
+      {
+        "id": "m4-q10",
+        "question": "Mengapa konstruksi سَيَتِمُّ + Mashdar sangat disukai di berita Arab modern?",
+        "options": [
+          "Langsung jelas bermakna pasif meski tanpa harakat",
+          "Lebih pendek daripada satu huruf",
+          "Hanya dipakai untuk kalimat perintah",
+          "Tidak membutuhkan isim sama sekali"
+        ],
+        "answer": "Langsung jelas bermakna pasif meski tanpa harakat",
+        "explanation": "Tanpa harakat, fi'il majhul sering mirip fi'il aktif, sedangkan سَيَتِمُّ + mashdar langsung terbaca pasif."
+      },
+      {
+        "id": "m4-q11",
+        "question": "Pada kalimat pasif عُقِدَ الِاجْتِمَاعُ, kata الِاجْتِمَاعُ berperan sebagai...",
+        "options": ["Na'ibul Fa'il", "Maf'ul Bih", "Harf Jar", "Fi'il Amr"],
+        "answer": "Na'ibul Fa'il",
+        "explanation": "الِاجْتِمَاعُ menggantikan posisi fa'il pada kalimat pasif dan berakhiran dhammah."
+      },
+      {
+        "id": "m4-q12",
+        "question": "Apa arti kalimat سَيَتِمُّ تَعْمِيمُ النَّمُوذَجِ?",
+        "options": [
+          "Model tersebut akan diterapkan secara luas",
+          "Model tersebut telah ditolak",
+          "Mereka sedang merancang model",
+          "Terapkan model tersebut sekarang"
+        ],
+        "answer": "Model tersebut akan diterapkan secara luas",
+        "explanation": "سَيَتِمُّ (akan di-) + تَعْمِيمُ (penerapan merata) + النَّمُوذَجِ (model)."
       }
     ]
   }

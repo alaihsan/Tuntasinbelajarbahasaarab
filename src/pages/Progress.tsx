@@ -20,7 +20,8 @@ export default function Progress() {
   const [confirmOpen, setConfirmOpen] = useState(false);
 
   const overallPercent = getOverallCompletionPercent();
-  const completedCount = CURRICULUM_MODULES.filter((m) => modules[m.id]?.completed).length;
+  const coreModules = CURRICULUM_MODULES.filter((m) => !m.optional);
+  const completedCount = coreModules.filter((m) => modules[m.id]?.completed).length;
   const accuracy =
     totalAttempts > 0 ? Math.round((totalCorrectAnswers / totalAttempts) * 100) : 0;
 
@@ -57,10 +58,10 @@ export default function Progress() {
         <div className="card-fcc p-5">
           <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#66667a] dark:text-[#9898aa]">
             <CheckCircle2 className="h-4 w-4 text-[#1b7f3b] dark:text-[#4ade80]" />
-            Modul Selesai
+            Modul Utama Selesai
           </div>
           <p className="mt-2 text-3xl font-extrabold text-[#0a0a23] dark:text-white">
-            {completedCount}/{CURRICULUM_MODULES.length}
+            {completedCount}/{coreModules.length}
           </p>
         </div>
 

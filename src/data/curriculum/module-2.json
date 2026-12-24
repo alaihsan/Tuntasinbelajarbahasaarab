@@ -3,7 +3,7 @@
   "number": 2,
   "title": "Fi'il & Waktu",
   "subtitle": "Membedakan fi'il madhi, mudhari', dan amr dalam teks berita",
-  "estimatedMinutes": 25,
+  "estimatedMinutes": 30,
   "prerequisites": ["m1"],
   "theory": [
     {
@@ -19,17 +19,39 @@
     },
     {
       "id": "m2-t2",
-      "heading": "Fi'il Mudhari' (Sekarang / Akan Datang)",
-      "body": "Fi'il mudhari' dipakai untuk kegiatan yang sedang berlangsung, kebiasaan, atau rencana ke depan. Selalu diawali salah satu huruf أ / نَ / يَ / تَ. Untuk makna 'akan' yang tegas, berita sering menambahkan awalan سَـ atau kata سَوْفَ di depannya.",
+      "heading": "Akhiran Fi'il Madhi di Berita (Muannats & Jamak)",
+      "body": "Jika pelakunya perempuan atau lembaga (yang dianggap muannats seperti الْوِزَارَةُ / الْحُكُومَةُ), fi'il madhi diberi akhiran تْ (ta ta'nits). Jika pelakunya banyak orang (jamak), fi'il madhi diberi akhiran وا (wawu jama'ah) seperti نَبَّهُوا atau ذَكَرُوا.",
       "examples": [
-        { "ar": "يُنَاقِشُ", "ar_no_harakat": "يناقش", "id": "sedang/akan membahas" },
-        { "ar": "تَبْدَأُ", "ar_no_harakat": "تبدأ", "id": "sedang/akan mulai" },
-        { "ar": "سَتَعْمَلُ", "ar_no_harakat": "ستعمل", "id": "akan bekerja" },
-        { "ar": "سَيَتِمُّ", "ar_no_harakat": "سيتم", "id": "akan dilaksanakan" }
+        { "ar": "عَرَضَتْ وَزِيرَةُ التَّرْبِيَةِ", "ar_no_harakat": "عرضت وزيرة التربية", "id": "Menteri Pendidikan (pr) telah memaparkan" },
+        { "ar": "أَعْلَنَتِ الْحُكُومَةُ", "ar_no_harakat": "أعلنت الحكومة", "id": "Pemerintah telah mengumumkan" },
+        { "ar": "ذَكَرُوا", "ar_no_harakat": "ذكروا", "id": "mereka menyebutkan" },
+        { "ar": "نَبَّهُوا", "ar_no_harakat": "نبهوا", "id": "mereka mengingatkan" }
       ]
     },
     {
       "id": "m2-t3",
+      "heading": "Fi'il Mudhari' (Sekarang / Akan Datang)",
+      "body": "Fi'il mudhari' dipakai untuk kegiatan yang sedang berlangsung, kebiasaan, atau rencana ke depan. Selalu diawali salah satu huruf أ / نَ / يَ / تَ. Di berita, bentuk يـ (untuk pelaku maskulin) dan تـ (untuk pelaku feminin/lembaga) paling dominan.",
+      "examples": [
+        { "ar": "يُنَاقِشُ", "ar_no_harakat": "يناقش", "id": "sedang/akan membahas" },
+        { "ar": "تَسْتَهْدِفُ", "ar_no_harakat": "تستهدف", "id": "menargetkan (lembaga/rencana)" },
+        { "ar": "يُسَاعِدُ", "ar_no_harakat": "يساعد", "id": "membantu" },
+        { "ar": "تَأْمُلُ السُّلُطَاتُ", "ar_no_harakat": "تأمل السلطات", "id": "pihak berwenang berharap" }
+      ]
+    },
+    {
+      "id": "m2-t4",
+      "heading": "Penanda Masa Depan: سَـ dan سَوْفَ",
+      "body": "Untuk menyatakan rencana kebijakan atau jadwal yang pasti akan dikerjakan, berita Arab menempelkan سَـ langsung di depan fi'il mudhari' (lebih dekat/segera) atau memakai kata سَوْفَ sebelum fi'il mudhari'.",
+      "examples": [
+        { "ar": "سَتَبْدَأُ الْوِزَارَةُ", "ar_no_harakat": "ستبدأ الوزارة", "id": "kementerian akan mulai" },
+        { "ar": "سَتَضُمُّ اللَّجْنَةُ", "ar_no_harakat": "ستضم اللجنة", "id": "tim akan beranggotakan" },
+        { "ar": "سَيَتِمُّ تَوْسِيعُ", "ar_no_harakat": "سيتم توسيع", "id": "akan dilakukan perluasan" },
+        { "ar": "سَوْفَ نَعْمَلُ", "ar_no_harakat": "سوف نعمل", "id": "kami akan bekerja" }
+      ]
+    },
+    {
+      "id": "m2-t5",
       "heading": "Fi'il Amr (Kata Perintah / Imbauan)",
       "body": "Fi'il amr adalah bentuk perintah atau ajakan langsung. Dalam teks berita, fi'il amr biasanya muncul pada kutipan langsung, slogan kampanye, atau imbauan resmi. Ciri utamanya berakhiran sukun (ـْ) pada bentuk tunggal dan sering diawali alif washal (اِ / اُ).",
       "examples": [
@@ -37,6 +59,17 @@
         { "ar": "اُكْتُبْ", "ar_no_harakat": "اكتب", "id": "tulislah" },
         { "ar": "تَابِعْ", "ar_no_harakat": "تابع", "id": "ikutilah" },
         { "ar": "اِسْتَمِعْ", "ar_no_harakat": "استمع", "id": "dengarkanlah" }
+      ]
+    },
+    {
+      "id": "m2-t6",
+      "heading": "Kata Kerja Pelaporan yang Wajib Dikenali di Berita",
+      "body": "Agar cepat menangkap isi paragraf berita, kenali deretan fi'il madhi pelaporan yang berulang di hampir setiap artikel: قَالَ (berkata), أَوْضَحَ (menjelaskan), أَضَافَ (menambahkan), أَكَّدَ (menegaskan), أَشَارَ (menyoroti), dan طَالَبَ (meminta).",
+      "examples": [
+        { "ar": "أَوْضَحَ", "ar_no_harakat": "أوضح", "id": "telah menjelaskan" },
+        { "ar": "أَكَّدَ", "ar_no_harakat": "أكد", "id": "telah menegaskan" },
+        { "ar": "أَشَارَ", "ar_no_harakat": "أشار", "id": "telah menyoroti" },
+        { "ar": "طَالَبَ", "ar_no_harakat": "طالب", "id": "telah meminta" }
       ]
     }
   ],
@@ -85,6 +118,51 @@
       "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
       "answer": "Fi'il Madhi",
       "explanation": "أَعْلَنَ bermakna 'telah mengumumkan' (pola أَفْعَلَ) → fi'il madhi."
+    },
+    {
+      "id": "m2-e6",
+      "type": "multiple-choice",
+      "question": "Tentukan jenis fi'il pada kata berikut:",
+      "word": { "ar": "عَرَضَتْ", "ar_no_harakat": "عرضت" },
+      "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+      "answer": "Fi'il Madhi",
+      "explanation": "عَرَضَتْ adalah fi'il madhi dengan akhiran تْ untuk pelaku muannats ('telah memaparkan')."
+    },
+    {
+      "id": "m2-e7",
+      "type": "multiple-choice",
+      "question": "Tentukan jenis fi'il pada kata berikut:",
+      "word": { "ar": "نَبَّهُوا", "ar_no_harakat": "نبهوا" },
+      "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+      "answer": "Fi'il Madhi",
+      "explanation": "نَبَّهُوا adalah fi'il madhi jamak berakhiran وا ('mereka telah mengingatkan')."
+    },
+    {
+      "id": "m2-e8",
+      "type": "multiple-choice",
+      "question": "Tentukan jenis fi'il pada kata berikut:",
+      "word": { "ar": "يُسْهِمُ", "ar_no_harakat": "يسهم" },
+      "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+      "answer": "Fi'il Mudhari'",
+      "explanation": "يُسْهِمُ diawali يـ dan bermakna 'turut membantu/berkontribusi' → fi'il mudhari'."
+    },
+    {
+      "id": "m2-e9",
+      "type": "multiple-choice",
+      "question": "Tentukan jenis fi'il pada kata berikut:",
+      "word": { "ar": "تَابِعْ", "ar_no_harakat": "تابع" },
+      "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+      "answer": "Fi'il Amr",
+      "explanation": "تَابِعْ berakhiran sukun dan bermakna perintah 'ikutilah' → fi'il amr."
+    },
+    {
+      "id": "m2-e10",
+      "type": "multiple-choice",
+      "question": "Tentukan jenis fi'il pada kata berikut:",
+      "word": { "ar": "سَتَضُمُّ", "ar_no_harakat": "ستضم" },
+      "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+      "answer": "Fi'il Mudhari'",
+      "explanation": "سَتَضُمُّ = سَـ (akan) + تَضُمُّ (fi'il mudhari', akan beranggotakan)."
     }
   ],
   "quiz": {
@@ -181,6 +259,43 @@
         "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
         "answer": "Fi'il Mudhari'",
         "explanation": "تَأْمُلُ diawali تَـ dan berakhiran dhammah ('berharap') → fi'il mudhari'."
+      },
+      {
+        "id": "m2-q11",
+        "question": "Akhiran تْ pada fi'il madhi عَرَضَتْ menandakan bahwa pelakunya adalah...",
+        "options": ["Muannats (perempuan / lembaga)", "Jamak maskulin", "Orang pertama", "Kata perintah"],
+        "answer": "Muannats (perempuan / lembaga)",
+        "explanation": "Ta ta'nits (تْ) di akhir fi'il madhi menandakan pelaku muannats seperti وَزِيرَةٌ atau وِزَارَةٌ."
+      },
+      {
+        "id": "m2-q12",
+        "question": "Akhiran وا pada fi'il madhi ذَكَرُوا menandakan bahwa pelakunya adalah...",
+        "options": ["Jamak (mereka)", "Tunggal perempuan", "Akan datang", "Perintah"],
+        "answer": "Jamak (mereka)",
+        "explanation": "Wawu jama'ah (وا) di akhir fi'il madhi bermakna 'mereka' (jamak)."
+      },
+      {
+        "id": "m2-q13",
+        "question": "Apa arti fi'il pelaporan أَكَّدَ yang sering muncul di berita?",
+        "options": ["Telah menegaskan", "Telah menolak", "Akan berkunjung", "Dengarkanlah"],
+        "answer": "Telah menegaskan",
+        "explanation": "أَكَّدَ adalah fi'il madhi yang berarti 'telah menegaskan / memastikan'."
+      },
+      {
+        "id": "m2-q14",
+        "question": "Kata berikut termasuk jenis fi'il apa?",
+        "word": { "ar": "رَحَّبَ", "ar_no_harakat": "رحب" },
+        "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+        "answer": "Fi'il Madhi",
+        "explanation": "رَحَّبَ = 'telah menyambut baik' → fi'il madhi."
+      },
+      {
+        "id": "m2-q15",
+        "question": "Kata berikut termasuk jenis fi'il apa?",
+        "word": { "ar": "يَعْتَمِدُ", "ar_no_harakat": "يعتمد" },
+        "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+        "answer": "Fi'il Mudhari'",
+        "explanation": "يَعْتَمِدُ diawali يَـ dan bermakna 'bergantung pada' → fi'il mudhari'."
       }
     ]
   }

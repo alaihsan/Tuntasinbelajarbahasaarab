@@ -3,7 +3,7 @@
   "number": 1,
   "title": "Fondasi: Isim, Fi'il, Harf",
   "subtitle": "Mengenali tiga jenis kata dasar dalam bahasa Arab",
-  "estimatedMinutes": 20,
+  "estimatedMinutes": 25,
   "prerequisites": [],
   "theory": [
     {
@@ -47,6 +47,26 @@
         { "ar": "مُدَرِّسٌ", "ar_no_harakat": "مدرس", "id": "tanwin → isim" },
         { "ar": "كَتَبَ", "ar_no_harakat": "كتب", "id": "fathah → fi'il madhi" },
         { "ar": "فِي", "ar_no_harakat": "في", "id": "pendek → harf" }
+      ]
+    },
+    {
+      "id": "t5",
+      "heading": "Ciri Isim Lanjutan: Ta Marbutah (ة) & Setelah Harf Jar",
+      "body": "Saat membaca berita tanpa harakat (teks gundul), Anda tetap bisa mengenali isim dengan dua petunjuk visual kuat: (1) berakhiran ta marbutah (ة / ـة) seperti خُطَّةٌ (rencana) dan مَحَطَّةٌ (halte), atau (2) berada tepat setelah harf jar seperti فِي، مِنْ، عَلَى، إِلَى.",
+      "examples": [
+        { "ar": "خُطَّةٌ", "ar_no_harakat": "خطة", "id": "berakhiran ة → isim (rencana)" },
+        { "ar": "مِيزَانِيَّةٌ", "ar_no_harakat": "ميزانية", "id": "berakhiran ة → isim (anggaran)" },
+        { "ar": "فِي الْمَدِينَةِ", "ar_no_harakat": "في المدينة", "id": "setelah فِي → isim (di kota)" },
+        { "ar": "عَلَى النَّقْلِ", "ar_no_harakat": "على النقل", "id": "setelah عَلَى → isim (pada transportasi)" }
+      ]
+    },
+    {
+      "id": "t6",
+      "heading": "Membedah Satu Kalimat Berita Utuh",
+      "body": "Setiap kalimat berita Arab hanyalah susunan dari tiga jenis kata ini. Perhatikan kalimat berikut: اِجْتَمَعَ (fi'il) + مَجْلِسُ الْوُزَرَاءِ (isim + isim) + فِي (harf) + مَقَرِّ الْحُكُومَةِ (isim + isim). Mengenali jenis kata lebih dulu membuat Anda tidak bingung saat membaca paragraf panjang.",
+      "examples": [
+        { "ar": "اِجْتَمَعَ مَجْلِسُ الْوُزَرَاءِ فِي مَقَرِّ الْحُكُومَةِ", "ar_no_harakat": "اجتمع مجلس الوزراء في مقر الحكومة", "id": "Fi'il + Isim + Isim + Harf + Isim + Isim" },
+        { "ar": "وَقَالَ رَئِيسُ الْحُكُومَةِ فِي بَيَانٍ", "ar_no_harakat": "وقال رئيس الحكومة في بيان", "id": "Harf + Fi'il + Isim + Isim + Harf + Isim" }
       ]
     }
   ],
@@ -122,6 +142,42 @@
       "options": ["Isim", "Fi'il", "Harf"],
       "answer": "Isim",
       "explanation": "الْحُكُومَةُ diawali ال dan bermakna 'pemerintah' → isim."
+    },
+    {
+      "id": "e9",
+      "type": "multiple-choice",
+      "question": "Kata berikut termasuk jenis apa?",
+      "word": { "ar": "خُطَّةٌ", "ar_no_harakat": "خطة" },
+      "options": ["Isim", "Fi'il", "Harf"],
+      "answer": "Isim",
+      "explanation": "خُطَّةٌ berakhiran ta marbutah (ة) dan tanwin, bermakna 'rencana' → isim."
+    },
+    {
+      "id": "e10",
+      "type": "multiple-choice",
+      "question": "Kata berikut termasuk jenis apa?",
+      "word": { "ar": "عَلَى", "ar_no_harakat": "على" },
+      "options": ["Isim", "Fi'il", "Harf"],
+      "answer": "Harf",
+      "explanation": "عَلَى bermakna 'atas / pada' dan merupakan harf jar → harf."
+    },
+    {
+      "id": "e11",
+      "type": "multiple-choice",
+      "question": "Kata berikut termasuk jenis apa?",
+      "word": { "ar": "يُنَاقِشُ", "ar_no_harakat": "يناقش" },
+      "options": ["Isim", "Fi'il", "Harf"],
+      "answer": "Fi'il",
+      "explanation": "يُنَاقِشُ diawali يـ dan bermakna 'sedang/akan membahas' → fi'il mudhari'."
+    },
+    {
+      "id": "e12",
+      "type": "multiple-choice",
+      "question": "Kata berikut termasuk jenis apa?",
+      "word": { "ar": "الْمِيزَانِيَّةُ", "ar_no_harakat": "الميزانية" },
+      "options": ["Isim", "Fi'il", "Harf"],
+      "answer": "Isim",
+      "explanation": "الْمِيزَانِيَّةُ diawali ال dan berakhiran ta marbutah, bermakna 'anggaran' → isim."
     }
   ],
   "quiz": {
@@ -228,6 +284,44 @@
         ],
         "answer": { "ar": "يَجْتَمِعُ", "ar_no_harakat": "يجتمع" },
         "explanation": "يَجْتَمِعُ diawali يَـ → fi'il mudhari' (sedang/akan bersidang)."
+      },
+      {
+        "id": "q11",
+        "question": "Pada teks gundul tanpa harakat, akhiran ta marbutah (ة) seperti pada kata محطة menandakan jenis kata...",
+        "options": ["Isim", "Fi'il", "Harf"],
+        "answer": "Isim",
+        "explanation": "Ta marbutah (ة) hanya melekat pada isim, tidak pernah pada fi'il atau harf."
+      },
+      {
+        "id": "q12",
+        "question": "Kata yang selalu muncul tepat setelah harf jar (seperti فِي atau إِلَى) adalah...",
+        "options": ["Isim", "Fi'il Madhi", "Fi'il Amr", "Harf lain"],
+        "answer": "Isim",
+        "explanation": "Harf jar selalu diikuti oleh isim (ism majrur)."
+      },
+      {
+        "id": "q13",
+        "question": "Kata berikut termasuk jenis apa?",
+        "word": { "ar": "إِلَى", "ar_no_harakat": "إلى" },
+        "options": ["Isim", "Fi'il", "Harf"],
+        "answer": "Harf",
+        "explanation": "إِلَى bermakna 'ke / kepada' dan merupakan harf jar → harf."
+      },
+      {
+        "id": "q14",
+        "question": "Kata berikut termasuk jenis apa?",
+        "word": { "ar": "تَقْرِيرٌ", "ar_no_harakat": "تقرير" },
+        "options": ["Isim", "Fi'il", "Harf"],
+        "answer": "Isim",
+        "explanation": "تَقْرِيرٌ berakhiran tanwin dan bermakna 'laporan' → isim."
+      },
+      {
+        "id": "q15",
+        "question": "Kata berikut termasuk jenis apa?",
+        "word": { "ar": "أَوْضَحَ", "ar_no_harakat": "أوضح" },
+        "options": ["Isim", "Fi'il", "Harf"],
+        "answer": "Fi'il",
+        "explanation": "أَوْضَحَ bermakna 'telah menjelaskan' → fi'il madhi."
       }
     ]
   }

@@ -52,13 +52,13 @@ export function Layout() {
           <div className="flex items-center gap-4">
             <Link
               to="/"
-              aria-label="Beranda ArabCodeCamp"
+              aria-label="Beranda freearabcamp"
               className="flex items-center gap-2 font-bold tracking-tight text-[#0a0a23] dark:text-white"
             >
               <span className="inline-flex h-8 w-8 items-center justify-center rounded-[4px] bg-[#f1be32] text-[#0a0a23]">
                 <GraduationCap className="h-5 w-5" aria-hidden="true" />
               </span>
-              <span className="text-lg">ArabCodeCamp</span>
+              <span className="text-lg">freearabcamp</span>
             </Link>
 
             <nav aria-label="Navigasi utama" className="hidden items-center gap-1 md:flex">

@@ -21,7 +21,7 @@ export class ErrorBoundary extends Component<Props, State> {
   }
 
   public componentDidCatch(error: Error, errorInfo: ErrorInfo) {
-    console.error('ArabCodeCamp render error:', error, errorInfo);
+    console.error('freearabcamp render error:', error, errorInfo);
   }
 
   private handleReload = () => {

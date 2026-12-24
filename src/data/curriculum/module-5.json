@@ -3,7 +3,7 @@
   "number": 5,
   "title": "Pola Kalimat Berita",
   "subtitle": "Pola Fi'il+Fa'il, Inna+Isim+Khabar, Anna, dan Lam+Mashdar",
-  "estimatedMinutes": 30,
+  "estimatedMinutes": 35,
   "prerequisites": ["m4"],
   "theory": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "id": "m5-t2",
-      "heading": "2. Pola قَالَ + إِنَّ + Isim + Khabar (Kutipan Langsung/Tidak Langsung)",
+      "heading": "2. Pola قَالَ + إِنَّ + Isim + Khabar (Kutipan)",
       "body": "Setelah kata kerja قَالَ (berkata), berita hampir selalu memakai إِنَّ (bahwa/sesungguhnya). Kata setelah إِنَّ disebut isim inna (berakhiran fathah), lalu diikuti khabar inna sebagai penjelasnya.",
       "examples": [
         { "ar": "قَالَ رَئِيسُ الْحُكُومَةِ إِنَّ التَّطْوِيرَ مُهِمٌّ", "ar_no_harakat": "قال رئيس الحكومة إن التطوير مهم", "id": "Kepala pemerintahan berkata bahwa pengembangan itu penting" }
@@ -25,9 +25,10 @@
     {
       "id": "m5-t3",
       "heading": "3. Pola Fi'il + أَنَّ (Anak Kalimat Penjelas)",
-      "body": "Setelah kata kerja seperti أَضَافَ (menambahkan), أَوْضَحَ (menjelaskan), atau أَكَّدَ (menegaskan), digunakan أَنَّ (bahwa) yang diikuti isim (fathah) dan penjelasnya.",
+      "body": "Setelah kata kerja seperti أَضَافَ (menambahkan), أَوْضَحَ (menjelaskan), ذَكَرَ (menyebutkan), atau أَكَّدَ (menegaskan), digunakan أَنَّ (bahwa) yang diikuti isim (fathah) dan penjelasnya.",
       "examples": [
-        { "ar": "أَوْضَحَ أَنَّ الْخُطَّةَ تَسْتَهْدِفُ تَقْلِيلَ الِازْدِحَامِ", "ar_no_harakat": "أوضح أن الخطة تستهدف تقليل الازدحام", "id": "Ia menjelaskan bahwa rencana itu bertujuan mengurangi kemacetan" }
+        { "ar": "أَوْضَحَ أَنَّ الْخُطَّةَ تَسْتَهْدِفُ تَقْلِيلَ الِازْدِحَامِ", "ar_no_harakat": "أوضح أن الخطة تستهدف تقليل الازدحام", "id": "Ia menjelaskan bahwa rencana itu bertujuan mengurangi kemacetan" },
+        { "ar": "وَذَكَرُوا أَنَّ بَعْضَ الْقُرَى تَحْتَاجُ إِلَى طُرُقٍ", "ar_no_harakat": "وذكروا أن بعض القرى تحتاج إلى طرق", "id": "Mereka menyebutkan bahwa sebagian desa membutuhkan jalan" }
       ]
     },
     {
@@ -37,6 +38,33 @@
       "examples": [
         { "ar": "لِبَحْثِ الْقَضَايَا الْمُهِمَّةِ", "ar_no_harakat": "لبحث القضايا المهمة", "id": "untuk membahas isu-isu penting" },
         { "ar": "لِتَطْوِيرِ النَّقْلِ الْعَامِّ", "ar_no_harakat": "لتطوير النقل العام", "id": "untuk mengembangkan transportasi umum" }
+      ]
+    },
+    {
+      "id": "m5-t5",
+      "heading": "5. Penanda Tambahan & Kontras: كَمَا، وَمِنْ جَانِبِهِمْ، غَيْرَ أَنَّ",
+      "body": "Paragraf berita saling terhubung memakai frasa transisi tetap: كَمَا ('selain itu / sebagaimana'), وَمِنْ جَانِبِهِمْ ('di pihak lain'), dan غَيْرَ أَنَّ ('meski demikian / namun'). Mengenali frasa ini membantu Anda menangkap alur argumen dengan cepat.",
+      "examples": [
+        { "ar": "كَمَا سَيَتِمُّ تَوْسِيعُ الْمَسَارَاتِ", "ar_no_harakat": "كما سيتم توسيع المسارات", "id": "Selain itu, rute-rute juga akan diperluas" },
+        { "ar": "وَمِنْ جَانِبِهِمْ طَالَبَ مُمَثِّلُو الْمَجَالِسِ", "ar_no_harakat": "ومن جانبهم طالب ممثلو المجالس", "id": "Di pihak lain, perwakilan dewan meminta" },
+        { "ar": "غَيْرَ أَنَّهُمْ نَبَّهُوا إِلَى الصِّيَانَةِ", "ar_no_harakat": "غير أنهم نبهوا إلى الصيانة", "id": "Meski demikian, mereka mengingatkan soal perawatan" }
+      ]
+    },
+    {
+      "id": "m5-t6",
+      "heading": "6. Penanda Jadwal & Penutup Berita",
+      "body": "Berita kebijakan sering memakai frasa baku untuk jadwal dan penutup: وَمِنَ الْمُقَرَّرِ أَنْ ('dijadwalkan bahwa'), خِلَالَ ('selama / dalam kurun'), بَعْدَ ('setelah'), dan وَفِي خِتَامِ الْجَلْسَةِ ('di akhir sidang').",
+      "examples": [
+        { "ar": "وَمِنَ الْمُقَرَّرِ أَنْ تَبْدَأَ الْمَرْحَلَةُ الْأُولَى", "ar_no_harakat": "ومن المقرر أن تبدأ المرحلة الأولى", "id": "Tahap pertama dijadwalkan dimulai" },
+        { "ar": "وَفِي خِتَامِ الْجَلْسَةِ دَعَا الْمَجْلِسُ", "ar_no_harakat": "وفي ختام الجلسة دعا المجلس", "id": "Di akhir sidang, dewan meminta" }
+      ]
+    },
+    {
+      "id": "m5-t7",
+      "heading": "7. Langkah Cepat Memecah Kalimat Panjang",
+      "body": "Saat bertemu kalimat 20+ kata, pecah menjadi blok kecil berdasarkan penandanya: [Fi'il + Fa'il] → [Penanda kutipan إِنَّ/أَنَّ] → [Penanda tujuan لِـ] → [Keterangan tempat/waktu فِي/خِلَالَ].",
+      "examples": [
+        { "ar": "اِجْتَمَعَ الْمَجْلِسُ | فِي مَقَرِّ الْحُكُومَةِ | لِبَحْثِ الْقَضَايَا", "ar_no_harakat": "اجتمع المجلس | في مقر الحكومة | لبحث القضايا", "id": "Dewan bersidang | di kantor pemerintah | untuk membahas isu-isu" }
       ]
     }
   ],
@@ -53,7 +81,7 @@
         "Fi'il Amr (perintah)"
       ],
       "answer": "Inna + Isim + Khabar (kutipan)",
-      "explanation": "Setelah قَالَ muncul إِنَّ diikuti isim الْمشروعَ dan khabar سَيَبْدَأُ → pola kutipan Inna."
+      "explanation": "Setelah قَالَ muncul إِنَّ diikuti isim الْمَشْرُوعَ dan khabar سَيَبْدَأُ → pola kutipan Inna."
     },
     {
       "id": "m5-e2",
@@ -96,6 +124,62 @@
       ],
       "answer": "Menteri Pendidikan memaparkan laporan baru",
       "explanation": "Pola Arab Fi'il (عَرَضَتْ) + Fa'il (وَزِيرَةُ التَّرْبِيَةِ) + Maf'ul (تَقْرِيرًا) diterjemahkan menjadi Subjek + Predikat + Objek."
+    },
+    {
+      "id": "m5-e5",
+      "type": "multiple-choice",
+      "question": "Apa fungsi frasa غَيْرَ أَنَّهُمْ pada kalimat berikut?",
+      "sentence": { "ar": "غَيْرَ أَنَّهُمْ نَبَّهُوا إِلَى أَهَمِّيَّةِ الصِّيَانَةِ", "ar_no_harakat": "غير أنهم نبهوا إلى أهمية الصيانة" },
+      "options": [
+        "Menyatakan kontras / catatan ('meski demikian')",
+        "Menyatakan tujuan ('untuk')",
+        "Menyatakan waktu lampau",
+        "Menyatakan lokasi kejadian"
+      ],
+      "answer": "Menyatakan kontras / catatan ('meski demikian')",
+      "explanation": "غَيْرَ أَنَّ adalah penanda kontras yang sering dipakai untuk menyampaikan catatan atau kritik."
+    },
+    {
+      "id": "m5-e6",
+      "type": "multiple-choice",
+      "question": "Apa makna pembuka jadwal وَمِنَ الْمُقَرَّرِ أَنْ pada kalimat berikut?",
+      "sentence": { "ar": "وَمِنَ الْمُقَرَّرِ أَنْ تَبْدَأَ الْمَرْحَلَةُ الْأُولَى قَرِيبًا", "ar_no_harakat": "ومن المقرر أن تبدأ المرحلة الأولى قريبا" },
+      "options": [
+        "Dijadwalkan bahwa tahap pertama akan segera dimulai",
+        "Tahap pertama telah selesai dilaksanakan",
+        "Tahap pertama dibatalkan secara resmi",
+        "Di akhir tahap pertama diadakan rapat"
+      ],
+      "answer": "Dijadwalkan bahwa tahap pertama akan segera dimulai",
+      "explanation": "وَمِنَ الْمُقَرَّرِ أَنْ berarti 'dijadwalkan / direncanakan bahwa'."
+    },
+    {
+      "id": "m5-e7",
+      "type": "multiple-choice",
+      "question": "Apa fungsi kata كَمَا pada awal kalimat berikut?",
+      "sentence": { "ar": "كَمَا سَيَتِمُّ تَوْسِيعُ الْمَسَارَاتِ الْجَدِيدَةِ", "ar_no_harakat": "كما سيتم توسيع المسارات الجديدة" },
+      "options": [
+        "Menambah informasi ('selain itu / juga')",
+        "Menyatakan pertentangan ('tetapi')",
+        "Menyatakan perintah",
+        "Menutup berita"
+      ],
+      "answer": "Menambah informasi ('selain itu / juga')",
+      "explanation": "كَمَا di awal kalimat berita berfungsi menambah informasi yang masih satu topik."
+    },
+    {
+      "id": "m5-e8",
+      "type": "multiple-choice",
+      "question": "Frasa وَفِي خِتَامِ الْجَلْسَةِ lazim muncul di bagian mana dari sebuah berita?",
+      "sentence": { "ar": "وَفِي خِتَامِ الْجَلْسَةِ دَعَا الْمَجْلِسُ إِلَى نَشْرِ الْجَدْوَلِ", "ar_no_harakat": "وفي ختام الجلسة دعا المجلس إلى نشر الجدول" },
+      "options": [
+        "Paragraf penutup ('Di akhir sidang...')",
+        "Judul utama berita",
+        "Nama narasumber",
+        "Angka anggaran"
+      ],
+      "answer": "Paragraf penutup ('Di akhir sidang...')",
+      "explanation": "خِتَام berarti akhir/penutup; frasa ini menandai bagian penutup laporan."
     }
   ],
   "quiz": {
@@ -193,6 +277,49 @@
         "options": ["Tujuan", "Waktu lampau", "Perintah", "Pelaku"],
         "answer": "Tujuan",
         "explanation": "Pola لِـ + Mashdar selalu menyatakan tujuan ('untuk ...')."
+      },
+      {
+        "id": "m5-q9",
+        "question": "Apa arti frasa transisi berita وَمِنْ جَانِبِهِمْ?",
+        "options": [
+          "Di pihak lain / dari sisi mereka",
+          "Pada akhir rapat",
+          "Menurut jadwal resmi",
+          "Untuk memperbaiki layanan"
+        ],
+        "answer": "Di pihak lain / dari sisi mereka",
+        "explanation": "وَمِنْ جَانِبِهِمْ dipakai untuk beralih ke sudut pandang narasumber atau pihak lain."
+      },
+      {
+        "id": "m5-q10",
+        "question": "Apa arti frasa غَيْرَ أَنَّ dalam paragraf berita?",
+        "options": ["Meski demikian / namun", "Oleh karena itu", "Selain itu", "Di dalam gedung"],
+        "answer": "Meski demikian / namun",
+        "explanation": "غَيْرَ أَنَّ menyatakan kontras atau catatan kritis terhadap kalimat sebelumnya."
+      },
+      {
+        "id": "m5-q11",
+        "question": "Frasa وَمِنَ الْمُقَرَّرِ أَنْ digunakan untuk memperkenalkan...",
+        "options": [
+          "Agenda atau jadwal yang direncanakan",
+          "Kutipan masa lalu",
+          "Daftar nama menteri",
+          "Kalimat larangan"
+        ],
+        "answer": "Agenda atau jadwal yang direncanakan",
+        "explanation": "وَمِنَ الْمُقَرَّرِ أَنْ berarti 'dijadwalkan bahwa ...'."
+      },
+      {
+        "id": "m5-q12",
+        "question": "Kata كَمَا di awal kalimat berita berfungsi untuk...",
+        "options": [
+          "Menambahkan informasi lanjutan ('selain itu')",
+          "Mengubah kalimat menjadi pasif",
+          "Menanyakan sebab",
+          "Menyatakan syarat"
+        ],
+        "answer": "Menambahkan informasi lanjutan ('selain itu')",
+        "explanation": "كَمَا sering membuka kalimat kedua dalam satu paragraf berita untuk menambah rincian."
       }
     ]
   }
