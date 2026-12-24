@@ -1,0 +1,86 @@
+{
+  "id": "sample-news-1",
+  "disclaimer": "Catatan: Teks di bawah ini sepenuhnya merupakan contoh berita fiktif yang disusun khusus untuk latihan membaca bahasa Arab. Nama lembaga, waktu, angka, dan peristiwa di dalamnya bukan informasi nyata.",
+  "category": "Contoh Berita · Simulasi Latihan",
+  "dateline": {
+    "ar": "الْعَاصِمَةُ — نَصٌّ تَدْرِيبِيٌّ افْتِرَاضِيٌّ",
+    "ar_no_harakat": "العاصمة — نص تدريبي افتراضي"
+  },
+  "title": {
+    "ar": "مَجْلِسُ الْوُزَرَاءِ يُنَاقِشُ خُطَّةً جَدِيدَةً لِتَطْوِيرِ النَّقْلِ الْعَامِّ وَالْمَدَارِسِ",
+    "ar_no_harakat": "مجلس الوزراء يناقش خطة جديدة لتطوير النقل العام والمدارس"
+  },
+  "titleId": "Dewan Menteri Membahas Rencana Baru Pengembangan Transportasi Umum dan Sekolah",
+  "paragraphs": [
+    {
+      "id": "p1",
+      "ar": "اِجْتَمَعَ مَجْلِسُ الْوُزَرَاءِ صَبَاحَ الْيَوْمِ فِي مَقَرِّ الْحُكُومَةِ لِبَحْثِ عَدَدٍ مِنَ الْقَضَايَا الْخَدَمِيَّةِ الْمُهِمَّةِ. وَرَكَّزَ الِاجْتِمَاعُ عَلَى تَحْسِينِ شَبَكَةِ النَّقْلِ الْعَامِّ وَرَفْعِ جَوْدَةِ التَّعْلِيمِ فِي الْمُدُنِ وَالْقُرَى.",
+      "ar_no_harakat": "اجتمع مجلس الوزراء صباح اليوم في مقر الحكومة لبحث عدد من القضايا الخدمية المهمة. وركز الاجتماع على تحسين شبكة النقل العام ورفع جودة التعليم في المدن والقرى.",
+      "id": "Dewan Menteri bersidang pagi ini di kantor pemerintahan untuk membahas sejumlah urusan layanan publik yang penting. Pertemuan tersebut memusatkan perhatian pada perbaikan jaringan transportasi umum serta peningkatan mutu pendidikan di kota dan desa."
+    },
+    {
+      "id": "p2",
+      "ar": "وَقَالَ رَئِيسُ الْحُكُومَةِ فِي بَيَانٍ مُقْتَضَبٍ بَعْدَ الْجَلْسَةِ إِنَّ تَطْوِيرَ الْمَوَاصَلَاتِ يُسَاعِدُ الْمُوَاطِنِينَ فِي حَيَاتِهِمُ الْيَوْمِيَّةِ. وَأَوْضَحَ أَنَّ الْخُطَّةَ تَسْتَهْدِفُ تَقْلِيلَ الِازْدِحَامِ الْمُرُورِيِّ فِي سَاعَاتِ الذُّرْوَةِ.",
+      "ar_no_harakat": "وقال رئيس الحكومة في بيان مقتضب بعد الجلسة إن تطوير المواصلات يساعد المواطنين في حياتهم اليومية. وأوضح أن الخطة تستهدف تقليل الازدحام المروري في ساعات الذروة.",
+      "id": "Kepala pemerintahan menyampaikan dalam keterangan singkat seusai sidang bahwa pembenahan angkutan akan membantu aktivitas harian warga. Ia menjelaskan bahwa rencana ini ditujukan untuk mengurangi kemacetan lalu lintas pada jam sibuk."
+    },
+    {
+      "id": "p3",
+      "ar": "وَأَضَافَ وَزِيرُ النَّقْلِ أَنَّ الْوِزَارَةَ سَتَبْدَأُ بِتَجْدِيدِ الْمَحَطَّاتِ الْقَدِيمَةِ وَإِضَافَةِ حَافِلَاتٍ حَدِيثَةٍ تَعْمَلُ بِالْكَهْرَبَاءِ. كَمَا سَيَتِمُّ تَوْسِيعُ الْمَسَارَاتِ الَّتِي تَرْبِطُ بَيْنَ الْأَحْيَاءِ السَّكَنِيَّةِ وَمَرَاكِزِ الْعَمَلِ.",
+      "ar_no_harakat": "وأضاف وزير النقل أن الوزارة ستبدأ بتجديد المحطات القديمة وإضافة حافلات حديثة تعمل بالكهرباء. كما سيتم توسيع المسارات التي تربط بين الأحياء السكنية ومراكز العمل.",
+      "id": "Menteri Perhubungan menambahkan bahwa kementeriannya akan mulai merenovasi halte-halte lama dan menambah bus baru bertenaga listrik. Selain itu, rute yang menghubungkan kawasan permukiman dengan pusat kerja juga akan diperluas."
+    },
+    {
+      "id": "p4",
+      "ar": "وَفِي مِلَفِّ التَّعْلِيمِ، عَرَضَتْ وَزِيرَةُ التَّرْبِيَةِ تَقْرِيرًا حَوْلَ احْتِيَاجَاتِ الْمَدَارِسِ الْحُكُومِيَّةِ خِلَالَ الْعَامِ الْمُقْبِلِ. وَأَشَارَ التَّقْرِيرُ إِلَى ضَرُورَةِ تَدْرِيبِ الْمُعَلِّمِينَ وَتَجْهِيزِ الْمَكْتَبَاتِ بِالْكُتُبِ الدِّرَاسِيَّةِ الْجَدِيدَةِ.",
+      "ar_no_harakat": "وفي ملف التعليم، عرضت وزيرة التربية تقريرا حول احتياجات المدارس الحكومية خلال العام المقبل. وأشار التقرير إلى ضرورة تدريب المعلمين وتجهيز المكتبات بالكتب الدراسية الجديدة.",
+      "id": "Pada sektor pendidikan, Menteri Pendidikan memaparkan laporan mengenai kebutuhan sekolah negeri untuk tahun depan. Laporan itu menyoroti perlunya pelatihan guru serta pengadaan buku pelajaran baru di perpustakaan sekolah."
+    },
+    {
+      "id": "p5",
+      "ar": "وَنَاقَشَ الْمُشَارِكُونَ كَيْفِيَّةَ تَمْوِيلِ هَذِهِ الْمَشَارِيعِ دُونَ زِيَادَةِ الْأَعْبَاءِ عَلَى الْأُسَرِ. وَأَكَّدَ وَزِيرُ الْمَالِيَّةِ أَنَّ الْمِيزَانِيَّةَ الْمُخَصَّصَةَ سَتُوزَّعُ بِشَكْلٍ تَدْرِيجِيٍّ عَلَى مَرَاحِلَ وَاضِحَةٍ.",
+      "ar_no_harakat": "وناقش المشاركون كيفية تمويل هذه المشاريع دون زيادة الأعباء على الأسر. وأكد وزير المالية أن الميزانية المخصصة ستوزع بشكل تدريجي على مراحل واضحة.",
+      "id": "Para peserta rapat juga membahas cara pembiayaan proyek-proyek tersebut tanpa menambah beban rumah tangga. Menteri Keuangan memastikan bahwa anggaran yang dialokasikan akan disalurkan secara bertahap sesuai tahapan kerja yang jelas."
+    },
+    {
+      "id": "p6",
+      "ar": "وَمِنْ جَانِبِهِمْ، طَالَبَ مُمَثِّلُو الْمَجَالِسِ الْمَحَلِّيَّةِ بِإِشْرَاكِ سُكَّانِ الْمَنَاطِقِ فِي تَحْدِيدِ الْأَوْلَوِيَّاتِ. وَذَكَرُوا أَنَّ بَعْضَ الْقُرَى لَا تَزَالُ تَحْتَاجُ إِلَى طُرُقٍ مُعَبَّدَةٍ وَمَرَاكِزَ صِحِّيَّةٍ قَرِيبَةٍ.",
+      "ar_no_harakat": "ومن جانبهم، طالب ممثلو المجالس المحلية بإشراك سكان المناطق في تحديد الأولويات. وذكروا أن بعض القرى لا تزال تحتاج إلى طرق معبدة ومراكز صحية قريبة.",
+      "id": "Di pihak lain, perwakilan dewan daerah meminta agar warga setempat dilibatkan dalam menentukan prioritas pembangunan. Mereka menyebutkan bahwa sebagian desa masih membutuhkan jalan beraspal dan fasilitas kesehatan yang lebih dekat."
+    },
+    {
+      "id": "p7",
+      "ar": "وَرَحَّبَ عَدَدٌ مِنَ الْمُخْتَصِّينَ فِي التَّخْطِيطِ الْعُمْرَانِيِّ بِالتَّوَجُّهِ نَحْوَ النَّقْلِ الصَّدِيقِ لِلْبِيئَةِ. غَيْرَ أَنَّهُمْ نَبَّهُوا إِلَى أَنَّ نَجَاحَ الْمَشْرُوعِ يَعْتَمِدُ عَلَى الصِّيَانَةِ الْمُسْتَمِرَّةِ وَانْتِظَامِ الْمَوَاعِيدِ.",
+      "ar_no_harakat": "ورحب عدد من المختصين في التخطيط العمراني بالتوجه نحو النقل الصديق للبيئة. غير أنهم نبهوا إلى أن نجاح المشروع يعتمد على الصيانة المستمرة وانتظام المواعيد.",
+      "id": "Sejumlah pengamat tata kota menyambut baik arah kebijakan menuju transportasi yang ramah lingkungan. Meski demikian, mereka mengingatkan bahwa keberhasilan program bergantung pada perawatan rutin dan ketepatan jadwal layanan."
+    },
+    {
+      "id": "p8",
+      "ar": "وَقَرَّرَ الْمَجْلِسُ تَشْكِيلَ لَجْنَةٍ فَنِّيَّةٍ مُشْتَرَكَةٍ لِمُتَابَعَةِ التَّنْفِيذِ وَتَقْدِيمِ تَقْرِيرٍ شَهْرِيٍّ عَنْ نِسْبَةِ الْإِنْجَازِ. وَسَتَضُمُّ اللَّجْنَةُ مُهَنْدِسِينَ وَمُدِيرِي مَدَارِسَ وَمُمَثِّلِينَ عَنِ الْبَلَدِيَّاتِ.",
+      "ar_no_harakat": "وقرر المجلس تشكيل لجنة فنية مشتركة لمتابعة التنفيذ وتقديم تقرير شهري عن نسبة الإنجاز. وستضم اللجنة مهندسين ومديري مدارس وممثلين عن البلديات.",
+      "id": "Dewan memutuskan membentuk tim teknis gabungan untuk memantau pelaksanaan serta menyampaikan laporan bulanan mengenai capaian pekerjaan. Tim ini akan terdiri dari insinyur, kepala sekolah, dan perwakilan pemerintah kota."
+    },
+    {
+      "id": "p9",
+      "ar": "وَمِنَ الْمُقَرَّرِ أَنْ تَبْدَأَ الْمَرْحَلَةُ الْأُولَى مِنَ الْعَمَلِ فِي مَطْلَعِ الشَّهْرِ الْقَادِمِ بِتَجْرِبَةِ خَطَّيْنِ جَدِيدَيْنِ لِلْحَافِلَاتِ. وَبَعْدَ تَقْيِيمِ التَّجْرِبَةِ، سَيَتِمُّ تَعْمِيمُ النَّمُوذَجِ عَلَى بَقِيَّةِ الْمُحَافَظَاتِ.",
+      "ar_no_harakat": "ومن المقرر أن تبدأ المرحلة الأولى من العمل في مطلع الشهر القادم بتجربة خطين جديدين للحافلات. وبعد تقييم التجربة، سيتم تعميم النموذج على بقية المحافظات.",
+      "id": "Tahap pertama pengerjaan dijadwalkan dimulai pada awal bulan depan melalui uji coba dua jalur bus baru. Setelah hasil uji coba ditinjau, pola yang sama akan diterapkan di wilayah lainnya."
+    },
+    {
+      "id": "p10",
+      "ar": "وَفِي خِتَامِ الْجَلْسَةِ، دَعَا الْمَجْلِسُ الْمُؤَسَّسَاتِ الْمَعْنِيَّةَ إِلَى نَشْرِ تَفَاصِيلِ الْجَدْوَلِ الزَّمَنِيِّ لِلْجُمْهُورِ. وَتَأْمُلُ السُّلُطَاتُ أَنْ يُسْهِمَ هَذَا التَّنْسِيقُ فِي تَحْسِينِ الْخَدَمَاتِ الْأَسَاسِيَّةِ خِلَالَ السَّنَوَاتِ الْقَادِمَةِ.",
+      "ar_no_harakat": "وفي ختام الجلسة، دعا المجلس المؤسسات المعنية إلى نشر تفاصيل الجدول الزمني للجمهور. وتأمل السلطات أن يسهم هذا التنسيق في تحسين الخدمات الأساسية خلال السنوات القادمة.",
+      "id": "Di akhir sidang, dewan meminta instansi terkait mempublikasikan rincian jadwal kerja kepada masyarakat. Pihak berwenang berharap koordinasi ini dapat memperbaiki layanan dasar dalam beberapa tahun mendatang."
+    }
+  ],
+  "keyConcepts": [
+    "dewan menteri",
+    "transportasi",
+    "sekolah",
+    "bus",
+    "anggaran",
+    "desa",
+    "tim teknis",
+    "layanan"
+  ]
+}

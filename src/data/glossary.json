@@ -1,0 +1,148 @@
+[
+  {
+    "id": "g1",
+    "ar": "الْحُكُومَةُ",
+    "ar_no_harakat": "الحكومة",
+    "meaning": "pemerintah",
+    "category": "Isim",
+    "example": {
+      "ar": "أَعْلَنَتِ الْحُكُومَةُ قَرَارًا جَدِيدًا",
+      "ar_no_harakat": "أعلنت الحكومة قرارا جديدا",
+      "id": "Pemerintah mengumumkan keputusan baru."
+    }
+  },
+  {
+    "id": "g2",
+    "ar": "مَجْلِسٌ",
+    "ar_no_harakat": "مجلس",
+    "meaning": "dewan / majelis",
+    "category": "Isim",
+    "example": {
+      "ar": "اِجْتَمَعَ مَجْلِسُ الْوُزَرَاءِ",
+      "ar_no_harakat": "اجتمع مجلس الوزراء",
+      "id": "Dewan Menteri telah bersidang."
+    }
+  },
+  {
+    "id": "g3",
+    "ar": "الْوُزَرَاءُ",
+    "ar_no_harakat": "الوزراء",
+    "meaning": "para menteri",
+    "category": "Isim"
+  },
+  {
+    "id": "g4",
+    "ar": "الْأَزْمَةُ",
+    "ar_no_harakat": "الأزمة",
+    "meaning": "krisis",
+    "category": "Isim",
+    "example": {
+      "ar": "بَحَثَ الْمَجْلِسُ الْأَزْمَةَ الِاقْتِصَادِيَّةَ",
+      "ar_no_harakat": "بحث المجلس الأزمة الاقتصادية",
+      "id": "Dewan membahas krisis ekonomi."
+    }
+  },
+  {
+    "id": "g5",
+    "ar": "الْكِتَابُ",
+    "ar_no_harakat": "الكتاب",
+    "meaning": "buku",
+    "category": "Isim"
+  },
+  {
+    "id": "g6",
+    "ar": "مُدَرِّسٌ",
+    "ar_no_harakat": "مدرس",
+    "meaning": "guru / pengajar",
+    "category": "Isim"
+  },
+  {
+    "id": "g7",
+    "ar": "أَضَافَ",
+    "ar_no_harakat": "أضاف",
+    "meaning": "telah menambahkan",
+    "category": "Fi'il",
+    "example": {
+      "ar": "أَضَافَ الْوَزِيرُ فِي تَصْرِيحِهِ",
+      "ar_no_harakat": "أضاف الوزير في تصريحه",
+      "id": "Menteri menambahkan dalam pernyataannya."
+    }
+  },
+  {
+    "id": "g8",
+    "ar": "اِجْتَمَعَ",
+    "ar_no_harakat": "اجتمع",
+    "meaning": "telah bersidang / berkumpul",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g9",
+    "ar": "يَجْتَمِعُ",
+    "ar_no_harakat": "يجتمع",
+    "meaning": "sedang/akan bersidang",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g10",
+    "ar": "كَتَبَ",
+    "ar_no_harakat": "كتب",
+    "meaning": "telah menulis",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g11",
+    "ar": "سَيَكْتُبُ",
+    "ar_no_harakat": "سيكتب",
+    "meaning": "akan menulis",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g12",
+    "ar": "قَالَ",
+    "ar_no_harakat": "قال",
+    "meaning": "telah berkata / mengatakan",
+    "category": "Fi'il"
+  },
+  {
+    "id": "g13",
+    "ar": "إِنَّ",
+    "ar_no_harakat": "إن",
+    "meaning": "sesungguhnya / bahwa (penegas)",
+    "category": "Harf"
+  },
+  {
+    "id": "g14",
+    "ar": "فِي",
+    "ar_no_harakat": "في",
+    "meaning": "di dalam / pada",
+    "category": "Harf"
+  },
+  {
+    "id": "g15",
+    "ar": "مِنْ",
+    "ar_no_harakat": "من",
+    "meaning": "dari",
+    "category": "Harf"
+  },
+  {
+    "id": "g16",
+    "ar": "لِـ",
+    "ar_no_harakat": "لـ",
+    "meaning": "untuk / bagi",
+    "category": "Harf"
+  },
+  {
+    "id": "g17",
+    "ar": "أَنْ",
+    "ar_no_harakat": "أن",
+    "meaning": "bahwa / untuk",
+    "category": "Harf"
+  },
+  {
+    "id": "g18",
+    "ar": "مَجْلِسُ الْوُزَرَاءِ",
+    "ar_no_harakat": "مجلس الوزراء",
+    "meaning": "Dewan Menteri / Kabinet",
+    "category": "Frasa Berita"
+  }
+]

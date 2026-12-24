@@ -1,0 +1,234 @@
+{
+  "id": "m1",
+  "number": 1,
+  "title": "Fondasi: Isim, Fi'il, Harf",
+  "subtitle": "Mengenali tiga jenis kata dasar dalam bahasa Arab",
+  "estimatedMinutes": 20,
+  "prerequisites": [],
+  "theory": [
+    {
+      "id": "t1",
+      "heading": "Isim (Kata Benda)",
+      "body": "Isim adalah kata benda. Ciri paling mudah: bisa diawali ال (al-), bisa berakhiran tanwin (ٌ ٍ ً), dan bisa menjadi pelaku (fa'il) atau objek (maf'ul) dalam kalimat.",
+      "examples": [
+        { "ar": "الْكِتَابُ", "ar_no_harakat": "الكتاب", "id": "buku" },
+        { "ar": "مُدَرِّسٌ", "ar_no_harakat": "مدرس", "id": "guru" },
+        { "ar": "الْحُكُومَةُ", "ar_no_harakat": "الحكومة", "id": "pemerintah" },
+        { "ar": "مَجْلِسٌ", "ar_no_harakat": "مجلس", "id": "dewan" }
+      ]
+    },
+    {
+      "id": "t2",
+      "heading": "Fi'il (Kata Kerja)",
+      "body": "Fi'il adalah kata kerja — punya waktu (lampau, sekarang, akan). Fi'il madhi (lampau) sering berakhiran fathah (ـَ). Fi'il mudhari' (sekarang/akan) diawali أ / نَ / يَ / تَ atau سَـ / سَوْفَ.",
+      "examples": [
+        { "ar": "أَضَافَ", "ar_no_harakat": "أضاف", "id": "telah menambahkan" },
+        { "ar": "اِجْتَمَعَ", "ar_no_harakat": "اجتمع", "id": "telah bersidang" },
+        { "ar": "كَتَبَ", "ar_no_harakat": "كتب", "id": "telah menulis" },
+        { "ar": "سَيَكْتُبُ", "ar_no_harakat": "سيكتب", "id": "akan menulis" }
+      ]
+    },
+    {
+      "id": "t3",
+      "heading": "Harf (Kata Tugas)",
+      "body": "Harf adalah kata tugas — tidak berdiri sendiri, tidak punya makna penuh tanpa kata lain. Biasanya pendek dan sering muncul di awal frasa.",
+      "examples": [
+        { "ar": "إِنَّ", "ar_no_harakat": "إن", "id": "sesungguhnya" },
+        { "ar": "فِي", "ar_no_harakat": "في", "id": "di dalam" },
+        { "ar": "مِنْ", "ar_no_harakat": "من", "id": "dari" },
+        { "ar": "لِـ", "ar_no_harakat": "لـ", "id": "untuk" }
+      ]
+    },
+    {
+      "id": "t4",
+      "heading": "Kunci Cepat Membedakan",
+      "body": "Lihat harakat akhir dan awalan. Tanwin (ٌ ٍ ً) atau ال di awal → hampir pasti isim. Fathah (ـَ) di akhir tanpa tanwin → fi'il madhi. Diawali سَـ atau يَـ / تَـ / أَ / نَـ → fi'il mudhari'. Kata sangat pendek (1-2 huruf) yang tidak bisa berdiri sendiri → harf.",
+      "examples": [
+        { "ar": "مُدَرِّسٌ", "ar_no_harakat": "مدرس", "id": "tanwin → isim" },
+        { "ar": "كَتَبَ", "ar_no_harakat": "كتب", "id": "fathah → fi'il madhi" },
+        { "ar": "فِي", "ar_no_harakat": "في", "id": "pendek → harf" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "multiple-choice",
+      "question": "Kata berikut termasuk jenis apa?",
+      "word": { "ar": "أَضَافَ", "ar_no_harakat": "أضاف" },
+      "options": ["Isim", "Fi'il", "Harf"],
+      "answer": "Fi'il",
+      "explanation": "أَضَافَ berakhiran fathah (ـَ) dan bermakna 'telah menambahkan' → fi'il madhi."
+    },
+    {
+      "id": "e2",
+      "type": "multiple-choice",
+      "question": "Kata berikut termasuk jenis apa?",
+      "word": { "ar": "الْكِتَابُ", "ar_no_harakat": "الكتاب" },
+      "options": ["Isim", "Fi'il", "Harf"],
+      "answer": "Isim",
+      "explanation": "الْكِتَابُ diawali ال dan bermakna 'buku' → isim."
+    },
+    {
+      "id": "e3",
+      "type": "multiple-choice",
+      "question": "Kata berikut termasuk jenis apa?",
+      "word": { "ar": "إِنَّ", "ar_no_harakat": "إن" },
+      "options": ["Isim", "Fi'il", "Harf"],
+      "answer": "Harf",
+      "explanation": "إِنَّ adalah partikel penegas — tidak berdiri sendiri → harf."
+    },
+    {
+      "id": "e4",
+      "type": "multiple-choice",
+      "question": "Kata berikut termasuk jenis apa?",
+      "word": { "ar": "سَيَكْتُبُ", "ar_no_harakat": "سيكتب" },
+      "options": ["Isim", "Fi'il", "Harf"],
+      "answer": "Fi'il",
+      "explanation": "Diawali سَـ (akan) + يَكْتُبُ → fi'il mudhari'."
+    },
+    {
+      "id": "e5",
+      "type": "multiple-choice",
+      "question": "Kata berikut termasuk jenis apa?",
+      "word": { "ar": "مُدَرِّسٌ", "ar_no_harakat": "مدرس" },
+      "options": ["Isim", "Fi'il", "Harf"],
+      "answer": "Isim",
+      "explanation": "مُدَرِّسٌ berakhiran tanwin (ٌ) dan bermakna 'guru' → isim."
+    },
+    {
+      "id": "e6",
+      "type": "multiple-choice",
+      "question": "Kata berikut termasuk jenis apa?",
+      "word": { "ar": "فِي", "ar_no_harakat": "في" },
+      "options": ["Isim", "Fi'il", "Harf"],
+      "answer": "Harf",
+      "explanation": "فِي bermakna 'di dalam' dan tidak bisa berdiri sendiri → harf."
+    },
+    {
+      "id": "e7",
+      "type": "multiple-choice",
+      "question": "Kata berikut termasuk jenis apa?",
+      "word": { "ar": "اِجْتَمَعَ", "ar_no_harakat": "اجتمع" },
+      "options": ["Isim", "Fi'il", "Harf"],
+      "answer": "Fi'il",
+      "explanation": "اِجْتَمَعَ berakhiran fathah dan bermakna 'telah bersidang' → fi'il madhi."
+    },
+    {
+      "id": "e8",
+      "type": "multiple-choice",
+      "question": "Kata berikut termasuk jenis apa?",
+      "word": { "ar": "الْحُكُومَةُ", "ar_no_harakat": "الحكومة" },
+      "options": ["Isim", "Fi'il", "Harf"],
+      "answer": "Isim",
+      "explanation": "الْحُكُومَةُ diawali ال dan bermakna 'pemerintah' → isim."
+    }
+  ],
+  "quiz": {
+    "questionCount": 10,
+    "passScore": 0.7,
+    "shuffleOptions": true,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Kata berikut termasuk jenis apa?",
+        "word": { "ar": "فِي", "ar_no_harakat": "في" },
+        "options": ["Isim", "Fi'il", "Harf"],
+        "answer": "Harf",
+        "explanation": "فِي = 'di dalam', tidak berdiri sendiri → harf."
+      },
+      {
+        "id": "q2",
+        "question": "Kata berikut termasuk jenis apa?",
+        "word": { "ar": "مُدَرِّسٌ", "ar_no_harakat": "مدرس" },
+        "options": ["Isim", "Fi'il", "Harf"],
+        "answer": "Isim",
+        "explanation": "مُدَرِّسٌ berakhiran tanwin → isim."
+      },
+      {
+        "id": "q3",
+        "question": "Kata berikut termasuk jenis apa?",
+        "word": { "ar": "كَتَبَ", "ar_no_harakat": "كتب" },
+        "options": ["Isim", "Fi'il", "Harf"],
+        "answer": "Fi'il",
+        "explanation": "كَتَبَ berakhiran fathah, bermakna 'telah menulis' → fi'il madhi."
+      },
+      {
+        "id": "q4",
+        "question": "Ciri utama isim adalah...",
+        "options": [
+          "Berakhiran fathah tanpa tanwin",
+          "Diawali سَـ atau يَـ",
+          "Bisa diawali ال dan berakhiran tanwin",
+          "Selalu terdiri dari 1-2 huruf"
+        ],
+        "answer": "Bisa diawali ال dan berakhiran tanwin",
+        "explanation": "Isim bisa diawali ال dan berakhiran tanwin (ٌ ٍ ً)."
+      },
+      {
+        "id": "q5",
+        "question": "Ciri utama fi'il madhi adalah...",
+        "options": [
+          "Diawali ال",
+          "Berakhiran fathah (ـَ) tanpa tanwin",
+          "Selalu diawali سَـ",
+          "Berakhiran tanwin"
+        ],
+        "answer": "Berakhiran fathah (ـَ) tanpa tanwin",
+        "explanation": "Fi'il madhi bentuk dasar, sering berakhiran fathah tanpa tanwin."
+      },
+      {
+        "id": "q6",
+        "question": "Kata berikut termasuk jenis apa?",
+        "word": { "ar": "إِنَّ", "ar_no_harakat": "إن" },
+        "options": ["Isim", "Fi'il", "Harf"],
+        "answer": "Harf",
+        "explanation": "إِنَّ = partikel penegas → harf."
+      },
+      {
+        "id": "q7",
+        "question": "Kata berikut termasuk jenis apa?",
+        "word": { "ar": "سَيَكْتُبُ", "ar_no_harakat": "سيكتب" },
+        "options": ["Isim", "Fi'il", "Harf"],
+        "answer": "Fi'il",
+        "explanation": "Diawali سَـ + يَكْتُبُ → fi'il mudhari'."
+      },
+      {
+        "id": "q8",
+        "question": "Manakah yang termasuk isim?",
+        "options": [
+          { "ar": "قَالَ", "ar_no_harakat": "قال" },
+          { "ar": "الْأَزْمَةُ", "ar_no_harakat": "الأزمة" },
+          { "ar": "لِـ", "ar_no_harakat": "لـ" },
+          { "ar": "أَنْ", "ar_no_harakat": "أن" }
+        ],
+        "answer": { "ar": "الْأَزْمَةُ", "ar_no_harakat": "الأزمة" },
+        "explanation": "الْأَزْمَةُ diawali ال dan bermakna 'krisis' → isim."
+      },
+      {
+        "id": "q9",
+        "question": "Manakah yang termasuk harf?",
+        "options": [
+          { "ar": "مَجْلِسٌ", "ar_no_harakat": "مجلس" },
+          { "ar": "فِي", "ar_no_harakat": "في" },
+          { "ar": "اِجْتَمَعَ", "ar_no_harakat": "اجتمع" },
+          { "ar": "الْوُزَرَاءُ", "ar_no_harakat": "الوزراء" }
+        ],
+        "answer": { "ar": "فِي", "ar_no_harakat": "في" },
+        "explanation": "فِي = 'di dalam' → harf."
+      },
+      {
+        "id": "q10",
+        "question": "Manakah yang termasuk fi'il mudhari'?",
+        "options": [
+          { "ar": "أَضَافَ", "ar_no_harakat": "أضاف" },
+          { "ar": "ذَهَبَ", "ar_no_harakat": "ذهب" },
+          { "ar": "يَجْتَمِعُ", "ar_no_harakat": "يجتمع" },
+          { "ar": "كِتَابٌ", "ar_no_harakat": "كتاب" }
+        ],
+        "answer": { "ar": "يَجْتَمِعُ", "ar_no_harakat": "يجتمع" },
+        "explanation": "يَجْتَمِعُ diawali يَـ → fi'il mudhari' (sedang/akan bersidang)."
+      }
+    ]
+  }
+}

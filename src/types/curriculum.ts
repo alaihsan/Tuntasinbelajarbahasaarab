@@ -1,0 +1,112 @@
+export interface ArabicPair {
+  ar: string;
+  ar_no_harakat: string;
+}
+
+export interface TheoryExample extends ArabicPair {
+  id: string;
+}
+
+export interface TheorySection {
+  id: string;
+  heading: string;
+  body: string;
+  examples: TheoryExample[];
+}
+
+export type ExerciseType =
+  | 'multiple-choice'
+  | 'click-in-sentence'
+  | 'text-input';
+
+export type QuizOption = string | ArabicPair;
+
+export interface ExerciseItem {
+  id: string;
+  type: ExerciseType;
+  question: string;
+  word?: ArabicPair;
+  sentence?: ArabicPair;
+  /** Tokenized words for click-in-sentence exercises */
+  tokens?: ArabicPair[];
+  /** Target role or hint for click-in-sentence / text-input */
+  hint?: string;
+  options?: QuizOption[];
+  answer: QuizOption;
+  /** Accepted alternative answers for text-input */
+  acceptedAnswers?: string[];
+  explanation: string;
+}
+
+export interface QuizQuestion {
+  id: string;
+  question: string;
+  word?: ArabicPair;
+  sentence?: ArabicPair;
+  options: QuizOption[];
+  answer: QuizOption;
+  explanation: string;
+}
+
+export interface ModuleQuiz {
+  questionCount: number;
+  passScore: number;
+  shuffleOptions: boolean;
+  questions: QuizQuestion[];
+}
+
+export interface ModuleProject {
+  title: string;
+  instructions: string;
+  disclaimer?: string;
+  dateline?: ArabicPair;
+  articleTitle: ArabicPair;
+  articleBody: ArabicPair;
+  articleParagraphs?: TheoryExample[];
+  referenceTranslation: string;
+  keyConcepts: string[];
+  passThreshold: number;
+  badgeName: string;
+}
+
+export interface SampleNewsArticle {
+  id: string;
+  disclaimer: string;
+  category: string;
+  dateline: ArabicPair;
+  title: ArabicPair;
+  titleId: string;
+  paragraphs: TheoryExample[];
+  keyConcepts: string[];
+}
+
+export interface CurriculumModule {
+  id: string;
+  number: number;
+  title: string;
+  subtitle: string;
+  estimatedMinutes: number;
+  prerequisites: string[];
+  /** True when module content is still upcoming (placeholder for Modules 2-7 before authoring) */
+  comingSoon?: boolean;
+  optional?: boolean;
+  theory: TheorySection[];
+  exercises: ExerciseItem[];
+  quiz: ModuleQuiz;
+  project?: ModuleProject;
+}
+
+export interface GlossaryEntry extends ArabicPair {
+  id: string;
+  meaning: string;
+  category: 'Isim' | "Fi'il" | 'Harf' | 'Frasa Berita';
+  example?: TheoryExample;
+}
+
+export function isArabicPair(val: QuizOption): val is ArabicPair {
+  return typeof val === 'object' && val !== null && 'ar' in val;
+}
+
+export function optionToKey(val: QuizOption): string {
+  return isArabicPair(val) ? val.ar : val;
+}

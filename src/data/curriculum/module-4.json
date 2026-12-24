@@ -1,0 +1,194 @@
+{
+  "id": "m4",
+  "number": 4,
+  "title": "Fi'il Majhul (Pasif)",
+  "subtitle": "Mengubah kalimat aktif ke pasif yang sering dipakai di berita",
+  "estimatedMinutes": 25,
+  "prerequisites": ["m3"],
+  "theory": [
+    {
+      "id": "m4-t1",
+      "heading": "Mengapa Berita Sering Memakai Bentuk Pasif?",
+      "body": "Dalam bahasa berita, fokus sering diarahkan pada kejadian atau keputusan, bukan siapa pelakunya (misalnya 'diumumkan', 'dibahas', 'didistribusikan'). Dalam bahasa Arab, kata kerja pasif disebut Fi'il Majhul.",
+      "examples": [
+        { "ar": "كَتَبَ ← كُتِبَ", "ar_no_harakat": "كتب ← كتب", "id": "menulis → ditulis" },
+        { "ar": "قَرَّرَ ← قُرِّرَ", "ar_no_harakat": "قرر ← قرر", "id": "memutuskan → diputuskan" }
+      ]
+    },
+    {
+      "id": "m4-t2",
+      "heading": "Rumus Fi'il Madhi Majhul (Lampau Pasif)",
+      "body": "Untuk mengubah fi'il madhi aktif menjadi pasif: (1) ubah harakat huruf pertama menjadi dhammah (ـُ), dan (2) ubah harakat huruf sebelum terakhir menjadi kasrah (ـِ). Huruf terakhir tetap fathah.",
+      "examples": [
+        { "ar": "فَتَحَ ← فُتِحَ", "ar_no_harakat": "فتح ← فتح", "id": "membuka → dibuka" },
+        { "ar": "نَشَرَ ← نُشِرَ", "ar_no_harakat": "نشر ← نشر", "id": "menerbitkan → diterbitkan" },
+        { "ar": "أَعْلَنَ ← أُعْلِنَ", "ar_no_harakat": "أعلن ← أعلن", "id": "mengumumkan → diumumkan" }
+      ]
+    },
+    {
+      "id": "m4-t3",
+      "heading": "Rumus Fi'il Mudhari' Majhul (Sekarang/Akan Pasif)",
+      "body": "Untuk mengubah fi'il mudhari' aktif menjadi pasif: (1) ubah huruf pertama menjadi dhammah (ـُ), dan (2) ubah huruf sebelum terakhir menjadi fathah (ـَ). Di teks gundul tanpa harakat, bentuk hurufnya sering sama, tetapi polanya mudah dikenali dari konteks.",
+      "examples": [
+        { "ar": "يَكْتُبُ ← يُكْتَبُ", "ar_no_harakat": "يكتب ← يكتب", "id": "menulis → ditulis" },
+        { "ar": "يُوَزِّعُ ← يُوَزَّعُ", "ar_no_harakat": "يوزع ← يوزع", "id": "membagikan → dibagikan" },
+        { "ar": "تُوَزَّعُ الْمِيزَانِيَّةُ", "ar_no_harakat": "توزع الميزانية", "id": "anggaran akan disalurkan" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "m4-e1",
+      "type": "text-input",
+      "question": "Ubah fi'il madhi aktif berikut menjadi bentuk pasif (fi'il majhul):",
+      "word": { "ar": "كَتَبَ", "ar_no_harakat": "كتب" },
+      "hint": "Dhammahkan huruf pertama, kasrahkan huruf sebelum akhir (كُتِبَ).",
+      "answer": "كُتِبَ",
+      "acceptedAnswers": ["كتب"],
+      "explanation": "كَتَبَ (menulis) → كُتِبَ (ditulis): huruf awal didhammahkan, huruf sebelum akhir dikasrahkan."
+    },
+    {
+      "id": "m4-e2",
+      "type": "text-input",
+      "question": "Ubah fi'il madhi aktif berikut menjadi bentuk pasif (fi'il majhul):",
+      "word": { "ar": "نَشَرَ", "ar_no_harakat": "نشر" },
+      "hint": "Ubah menjadi pola فُعِلَ (نُشِرَ).",
+      "answer": "نُشِرَ",
+      "acceptedAnswers": ["نشر"],
+      "explanation": "نَشَرَ (menerbitkan) → نُشِرَ (diterbitkan)."
+    },
+    {
+      "id": "m4-e3",
+      "type": "text-input",
+      "question": "Ubah fi'il madhi aktif berikut menjadi bentuk pasif (fi'il majhul):",
+      "word": { "ar": "فَتَحَ", "ar_no_harakat": "فتح" },
+      "hint": "Ubah menjadi pola فُعِلَ (فُتِحَ).",
+      "answer": "فُتِحَ",
+      "acceptedAnswers": ["فتح"],
+      "explanation": "فَتَحَ (membuka) → فُتِحَ (dibuka)."
+    },
+    {
+      "id": "m4-e4",
+      "type": "text-input",
+      "question": "Ubah fi'il mudhari' aktif berikut menjadi bentuk pasif (fi'il majhul):",
+      "word": { "ar": "يَكْتُبُ", "ar_no_harakat": "يكتب" },
+      "hint": "Dhammahkan huruf awal, fathahkan huruf sebelum akhir (يُكْتَبُ).",
+      "answer": "يُكْتَبُ",
+      "acceptedAnswers": ["يكتب"],
+      "explanation": "يَكْتُبُ (sedang menulis) → يُكْتَبُ (sedang ditulis)."
+    },
+    {
+      "id": "m4-e5",
+      "type": "text-input",
+      "question": "Ubah fi'il madhi aktif berikut menjadi bentuk pasif (fi'il majhul):",
+      "word": { "ar": "أَعْلَنَ", "ar_no_harakat": "أعلن" },
+      "hint": "Pola pasif dari أَفْعَلَ adalah أُفْعِلَ (أُعْلِنَ).",
+      "answer": "أُعْلِنَ",
+      "acceptedAnswers": ["اعلن", "أعلن"],
+      "explanation": "أَعْلَنَ (mengumumkan) → أُعْلِنَ (diumumkan)."
+    }
+  ],
+  "quiz": {
+    "questionCount": 8,
+    "passScore": 0.7,
+    "shuffleOptions": true,
+    "questions": [
+      {
+        "id": "m4-q1",
+        "question": "Langkah mengubah fi'il madhi aktif menjadi majhul (pasif) adalah...",
+        "options": [
+          "Dhammah huruf awal, kasrah huruf sebelum akhir",
+          "Fathah huruf awal, sukun huruf akhir",
+          "Kasrah huruf awal, dhammah huruf sebelum akhir",
+          "Tambahkan سَـ di awal kata"
+        ],
+        "answer": "Dhammah huruf awal, kasrah huruf sebelum akhir",
+        "explanation": "Rumus fi'il madhi majhul: dhammah awal + kasrah sebelum akhir (فُعِلَ)."
+      },
+      {
+        "id": "m4-q2",
+        "question": "Langkah mengubah fi'il mudhari' aktif menjadi majhul (pasif) adalah...",
+        "options": [
+          "Dhammah huruf awal, fathah huruf sebelum akhir",
+          "Kasrah huruf awal, fathah huruf akhir",
+          "Fathah huruf awal, kasrah huruf sebelum akhir",
+          "Hapus huruf يَـ di depan"
+        ],
+        "answer": "Dhammah huruf awal, fathah huruf sebelum akhir",
+        "explanation": "Rumus fi'il mudhari' majhul: dhammah awal + fathah sebelum akhir (يُفْعَلُ)."
+      },
+      {
+        "id": "m4-q3",
+        "question": "Bentuk pasif dari قَرَّرَ (memutuskan) adalah...",
+        "options": [
+          { "ar": "قُرِّرَ", "ar_no_harakat": "قرر" },
+          { "ar": "قَرَّرُ", "ar_no_harakat": "قرر" },
+          { "ar": "قِرَّرَ", "ar_no_harakat": "قرر" },
+          { "ar": "اِقْرَرْ", "ar_no_harakat": "اقرر" }
+        ],
+        "answer": { "ar": "قُرِّرَ", "ar_no_harakat": "قرر" },
+        "explanation": "قَرَّرَ → قُرِّرَ (diputuskan)."
+      },
+      {
+        "id": "m4-q4",
+        "question": "Apa arti kalimat نُشِرَ التَّقْرِيرُ الْيَوْمَ?",
+        "options": [
+          "Laporan itu diterbitkan hari ini",
+          "Laporan itu menerbitkan hari ini",
+          "Mereka sedang menulis laporan",
+          "Terbitkan laporan hari ini"
+        ],
+        "answer": "Laporan itu diterbitkan hari ini",
+        "explanation": "نُشِرَ adalah bentuk pasif lampau ('diterbitkan')."
+      },
+      {
+        "id": "m4-q5",
+        "question": "Bentuk pasif dari يَفْتَحُ (membuka) adalah...",
+        "options": [
+          { "ar": "يُفْتَحُ", "ar_no_harakat": "يفتح" },
+          { "ar": "يَفْتِحُ", "ar_no_harakat": "يفتح" },
+          { "ar": "فُتِحَ", "ar_no_harakat": "فتح" },
+          { "ar": "اِفْتَحْ", "ar_no_harakat": "افتح" }
+        ],
+        "answer": { "ar": "يُفْتَحُ", "ar_no_harakat": "يفتح" },
+        "explanation": "يَفْتَحُ → يُفْتَحُ (dibuka / sedang dibuka)."
+      },
+      {
+        "id": "m4-q6",
+        "question": "Dalam kalimat سَتُوزَّعُ الْمِيزَانِيَّةُ, kata سَتُوزَّعُ berarti...",
+        "options": [
+          "akan didistribusikan",
+          "telah mendistribusikan",
+          "distribusikanlah",
+          "pendistribusian"
+        ],
+        "answer": "akan didistribusikan",
+        "explanation": "سَـ (akan) + تُوزَّعُ (fi'il mudhari' majhul) = akan didistribusikan."
+      },
+      {
+        "id": "m4-q7",
+        "question": "Manakah yang merupakan fi'il madhi majhul?",
+        "options": [
+          { "ar": "أُعْلِنَ", "ar_no_harakat": "أعلن" },
+          { "ar": "أَعْلَنَ", "ar_no_harakat": "أعلن" },
+          { "ar": "يُعْلِنُ", "ar_no_harakat": "يعلن" },
+          { "ar": "إِعْلَانٌ", "ar_no_harakat": "إعلان" }
+        ],
+        "answer": { "ar": "أُعْلِنَ", "ar_no_harakat": "أعلن" },
+        "explanation": "أُعْلِنَ berharakat dhammah di awal dan kasrah sebelum akhir → fi'il madhi majhul."
+      },
+      {
+        "id": "m4-q8",
+        "question": "Ketika kalimat aktif diubah menjadi pasif, posisi pelaku (fa'il)...",
+        "options": [
+          "Dihilangkan, dan objek menggantikannya sebagai na'ibul fa'il",
+          "Dipindah ke paling depan kalimat",
+          "Diubah menjadi harf",
+          "Diberi tanwin kasrah"
+        ],
+        "answer": "Dihilangkan, dan objek menggantikannya sebagai na'ibul fa'il",
+        "explanation": "Pada kalimat pasif, pelaku tidak disebutkan dan objek menjadi na'ibul fa'il (marfu'/dhammah)."
+      }
+    ]
+  }
+}
