@@ -1,0 +1,187 @@
+{
+  "id": "m2",
+  "number": 2,
+  "title": "Fi'il & Waktu",
+  "subtitle": "Membedakan fi'il madhi, mudhari', dan amr dalam teks berita",
+  "estimatedMinutes": 25,
+  "prerequisites": ["m1"],
+  "theory": [
+    {
+      "id": "m2-t1",
+      "heading": "Fi'il Madhi (Waktu Lampau)",
+      "body": "Fi'il madhi menunjukkan peristiwa yang sudah terjadi. Di berita berbahasa Arab, hampir semua laporan utama dibuka dengan fi'il madhi karena berita menceritakan peristiwa yang baru saja berlangsung. Ciri umumnya tidak diawali huruf mudhara'ah dan bentuk dasarnya berakhiran fathah (ـَ).",
+      "examples": [
+        { "ar": "أَعْلَنَ", "ar_no_harakat": "أعلن", "id": "telah mengumumkan" },
+        { "ar": "نَاقَشَ", "ar_no_harakat": "ناقش", "id": "telah membahas" },
+        { "ar": "قَرَّرَ", "ar_no_harakat": "قرر", "id": "telah memutuskan" },
+        { "ar": "وَصَلَ", "ar_no_harakat": "وصل", "id": "telah tiba" }
+      ]
+    },
+    {
+      "id": "m2-t2",
+      "heading": "Fi'il Mudhari' (Sekarang / Akan Datang)",
+      "body": "Fi'il mudhari' dipakai untuk kegiatan yang sedang berlangsung, kebiasaan, atau rencana ke depan. Selalu diawali salah satu huruf أ / نَ / يَ / تَ. Untuk makna 'akan' yang tegas, berita sering menambahkan awalan سَـ atau kata سَوْفَ di depannya.",
+      "examples": [
+        { "ar": "يُنَاقِشُ", "ar_no_harakat": "يناقش", "id": "sedang/akan membahas" },
+        { "ar": "تَبْدَأُ", "ar_no_harakat": "تبدأ", "id": "sedang/akan mulai" },
+        { "ar": "سَتَعْمَلُ", "ar_no_harakat": "ستعمل", "id": "akan bekerja" },
+        { "ar": "سَيَتِمُّ", "ar_no_harakat": "سيتم", "id": "akan dilaksanakan" }
+      ]
+    },
+    {
+      "id": "m2-t3",
+      "heading": "Fi'il Amr (Kata Perintah / Imbauan)",
+      "body": "Fi'il amr adalah bentuk perintah atau ajakan langsung. Dalam teks berita, fi'il amr biasanya muncul pada kutipan langsung, slogan kampanye, atau imbauan resmi. Ciri utamanya berakhiran sukun (ـْ) pada bentuk tunggal dan sering diawali alif washal (اِ / اُ).",
+      "examples": [
+        { "ar": "اِقْرَأْ", "ar_no_harakat": "اقرأ", "id": "bacalah" },
+        { "ar": "اُكْتُبْ", "ar_no_harakat": "اكتب", "id": "tulislah" },
+        { "ar": "تَابِعْ", "ar_no_harakat": "تابع", "id": "ikutilah" },
+        { "ar": "اِسْتَمِعْ", "ar_no_harakat": "استمع", "id": "dengarkanlah" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "m2-e1",
+      "type": "multiple-choice",
+      "question": "Tentukan jenis fi'il pada kata berikut:",
+      "word": { "ar": "قَرَّرَ", "ar_no_harakat": "قرر" },
+      "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+      "answer": "Fi'il Madhi",
+      "explanation": "قَرَّرَ bermakna 'telah memutuskan' dan berakhiran fathah tanpa awalan mudhari' → fi'il madhi."
+    },
+    {
+      "id": "m2-e2",
+      "type": "multiple-choice",
+      "question": "Tentukan jenis fi'il pada kata berikut:",
+      "word": { "ar": "يُنَاقِشُ", "ar_no_harakat": "يناقش" },
+      "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+      "answer": "Fi'il Mudhari'",
+      "explanation": "يُنَاقِشُ diawali يـ dan berakhiran dhammah → fi'il mudhari' (sedang/akan membahas)."
+    },
+    {
+      "id": "m2-e3",
+      "type": "multiple-choice",
+      "question": "Tentukan jenis fi'il pada kata berikut:",
+      "word": { "ar": "اِقْرَأْ", "ar_no_harakat": "اقرأ" },
+      "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+      "answer": "Fi'il Amr",
+      "explanation": "اِقْرَأْ berakhiran sukun dan bermakna perintah 'bacalah' → fi'il amr."
+    },
+    {
+      "id": "m2-e4",
+      "type": "multiple-choice",
+      "question": "Tentukan jenis fi'il pada kata berikut:",
+      "word": { "ar": "سَتَبْدَأُ", "ar_no_harakat": "ستبدأ" },
+      "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+      "answer": "Fi'il Mudhari'",
+      "explanation": "Diawali سَـ (akan) + تَبْدَأُ → fi'il mudhari' untuk waktu mendatang."
+    },
+    {
+      "id": "m2-e5",
+      "type": "multiple-choice",
+      "question": "Tentukan jenis fi'il pada kata berikut:",
+      "word": { "ar": "أَعْلَنَ", "ar_no_harakat": "أعلن" },
+      "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+      "answer": "Fi'il Madhi",
+      "explanation": "أَعْلَنَ bermakna 'telah mengumumkan' (pola أَفْعَلَ) → fi'il madhi."
+    }
+  ],
+  "quiz": {
+    "questionCount": 10,
+    "passScore": 0.7,
+    "shuffleOptions": true,
+    "questions": [
+      {
+        "id": "m2-q1",
+        "question": "Jenis fi'il yang paling sering mengawali paragraf berita untuk melaporkan peristiwa yang sudah terjadi adalah...",
+        "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+        "answer": "Fi'il Madhi",
+        "explanation": "Berita melaporkan peristiwa yang telah terjadi sehingga dibuka dengan fi'il madhi."
+      },
+      {
+        "id": "m2-q2",
+        "question": "Kata berikut termasuk jenis fi'il apa?",
+        "word": { "ar": "وَصَلَ", "ar_no_harakat": "وصل" },
+        "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+        "answer": "Fi'il Madhi",
+        "explanation": "وَصَلَ = 'telah tiba' → fi'il madhi."
+      },
+      {
+        "id": "m2-q3",
+        "question": "Kata berikut termasuk jenis fi'il apa?",
+        "word": { "ar": "تَضُمُّ", "ar_no_harakat": "تضم" },
+        "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+        "answer": "Fi'il Mudhari'",
+        "explanation": "تَضُمُّ diawali تَـ dan bermakna 'mencakup/beranggotakan' → fi'il mudhari'."
+      },
+      {
+        "id": "m2-q4",
+        "question": "Kata berikut termasuk jenis fi'il apa?",
+        "word": { "ar": "اُكْتُبْ", "ar_no_harakat": "اكتب" },
+        "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+        "answer": "Fi'il Amr",
+        "explanation": "اُكْتُبْ berakhiran sukun dan bermakna perintah 'tulislah' → fi'il amr."
+      },
+      {
+        "id": "m2-q5",
+        "question": "Fungsi awalan سَـ pada kata سَيَتِمُّ adalah menunjukkan waktu...",
+        "options": ["Lampau", "Akan datang", "Perintah", "Larangan"],
+        "answer": "Akan datang",
+        "explanation": "سَـ di depan fi'il mudhari' menegaskan makna 'akan'."
+      },
+      {
+        "id": "m2-q6",
+        "question": "Manakah yang termasuk fi'il madhi?",
+        "options": [
+          { "ar": "أَشَارَ", "ar_no_harakat": "أشار" },
+          { "ar": "يُشِيرُ", "ar_no_harakat": "يشير" },
+          { "ar": "اِقْرَأْ", "ar_no_harakat": "اقرأ" },
+          { "ar": "سَيَزُورُ", "ar_no_harakat": "سيزور" }
+        ],
+        "answer": { "ar": "أَشَارَ", "ar_no_harakat": "أشار" },
+        "explanation": "أَشَارَ = 'telah menunjukkan/menyoroti' → fi'il madhi."
+      },
+      {
+        "id": "m2-q7",
+        "question": "Manakah yang termasuk fi'il mudhari'?",
+        "options": [
+          { "ar": "نَاقَشَ", "ar_no_harakat": "ناقش" },
+          { "ar": "تَسْتَهْدِفُ", "ar_no_harakat": "تستهدف" },
+          { "ar": "قَرَّرَ", "ar_no_harakat": "قرر" },
+          { "ar": "اُكْتُبْ", "ar_no_harakat": "اكتب" }
+        ],
+        "answer": { "ar": "تَسْتَهْدِفُ", "ar_no_harakat": "تستهدف" },
+        "explanation": "تَسْتَهْدِفُ diawali تَـ dan bermakna 'menargetkan' → fi'il mudhari'."
+      },
+      {
+        "id": "m2-q8",
+        "question": "Manakah yang termasuk fi'il amr?",
+        "options": [
+          { "ar": "يَتَابِعُ", "ar_no_harakat": "يتابع" },
+          { "ar": "تَابَعَ", "ar_no_harakat": "تابع" },
+          { "ar": "تَابِعْ", "ar_no_harakat": "تابع" },
+          { "ar": "سَيُتَابِعُ", "ar_no_harakat": "سيتابع" }
+        ],
+        "answer": { "ar": "تَابِعْ", "ar_no_harakat": "تابع" },
+        "explanation": "تَابِعْ berakhiran sukun dan bermakna perintah 'ikutilah' → fi'il amr."
+      },
+      {
+        "id": "m2-q9",
+        "question": "Kata berikut termasuk jenis fi'il apa?",
+        "word": { "ar": "أَوْضَحَ", "ar_no_harakat": "أوضح" },
+        "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+        "answer": "Fi'il Madhi",
+        "explanation": "أَوْضَحَ = 'telah menjelaskan' → fi'il madhi."
+      },
+      {
+        "id": "m2-q10",
+        "question": "Kata berikut termasuk jenis fi'il apa?",
+        "word": { "ar": "تَأْمُلُ", "ar_no_harakat": "تأمل" },
+        "options": ["Fi'il Madhi", "Fi'il Mudhari'", "Fi'il Amr"],
+        "answer": "Fi'il Mudhari'",
+        "explanation": "تَأْمُلُ diawali تَـ dan berakhiran dhammah ('berharap') → fi'il mudhari'."
+      }
+    ]
+  }
+}

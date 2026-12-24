@@ -1,0 +1,51 @@
+/* Critical Arabic typography rules:
+ * - Minimum 1.5rem (24px) body, 2rem example sentences, 2.5rem tested words
+ * - Minimum line-height 1.8 so harakat (diacritics) never clip
+ * - overflow: visible and no line-clamp
+ */
+
+.arabic-text {
+  font-family: 'Noto Naskh Arabic', serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 1.9;
+  overflow: visible;
+  font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1;
+}
+
+.arabic-display {
+  font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 1.9;
+  overflow: visible;
+}
+
+.arabic-body {
+  font-size: 1.5rem; /* 24px minimum */
+  line-height: 1.9;
+}
+
+.arabic-example {
+  font-size: 2rem; /* 32px */
+  line-height: 1.9;
+}
+
+.arabic-word {
+  font-size: 2.5rem; /* 40px */
+  line-height: 1.85;
+}
+
+@media (min-width: 640px) {
+  .arabic-word {
+    font-size: 3rem;
+  }
+}
+
+.arabic-input {
+  font-family: 'Noto Naskh Arabic', serif;
+  direction: rtl;
+  text-align: right;
+  font-size: 1.75rem;
+  line-height: 1.9;
+}

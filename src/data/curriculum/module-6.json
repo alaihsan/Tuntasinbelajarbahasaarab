@@ -1,0 +1,77 @@
+{
+  "id": "m6",
+  "number": 6,
+  "title": "Proyek Akhir: Baca Berita",
+  "subtitle": "Latihan membaca dan meringkas contoh berita 10 paragraf berbahasa Arab",
+  "estimatedMinutes": 35,
+  "prerequisites": ["m5"],
+  "theory": [
+    {
+      "id": "m6-t1",
+      "heading": "Strategi Membaca Berita 10 Paragraf",
+      "body": "Jangan menerjemahkan kata per kata secara kaku. Mulai dari judul untuk menangkap topik utama, lalu pada setiap paragraf cari dulu fi'il (kata kerja), fa'il (pelaku), dan penanda kutipan seperti قَالَ إِنَّ atau أَوْضَحَ أَنَّ.",
+      "examples": [
+        { "ar": "اِجْتَمَعَ مَجْلِسُ الْوُزَرَاءِ صَبَاحَ الْيَوْمِ", "ar_no_harakat": "اجتمع مجلس الوزراء صباح اليوم", "id": "Fokus 1: Siapa melakukan apa?" },
+        { "ar": "لِبَحْثِ عَدَدٍ مِنَ الْقَضَايَا الْخَدَمِيَّةِ", "ar_no_harakat": "لبحث عدد من القضايا الخدمية", "id": "Fokus 2: Apa tujuannya? (لِـ + mashdar)" }
+      ]
+    },
+    {
+      "id": "m6-t2",
+      "heading": "Catatan Contoh Teks Berita",
+      "body": "Teks berita 10 paragraf pada proyek akhir ini adalah contoh teks latihan fiktif yang disusun khusus untuk melatih pemahaman pola kalimat berita Arab, bukan laporan peristiwa nyata. Gunakan tombol Harakat: OFF saat Anda ingin menguji kemampuan membaca teks gundul.",
+      "examples": [
+        { "ar": "نَصٌّ تَدْرِيبِيٌّ افْتِرَاضِيٌّ", "ar_no_harakat": "نص تدريبي افتراضي", "id": "teks latihan fiktif" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "m6-e1",
+      "type": "multiple-choice",
+      "question": "Pada judul contoh berita berikut, apa topik utamanya?",
+      "sentence": { "ar": "مَجْلِسُ الْوُزَرَاءِ يُنَاقِشُ خُطَّةً جَدِيدَةً لِتَطْوِيرِ النَّقْلِ الْعَامِّ وَالْمَدَارِسِ", "ar_no_harakat": "مجلس الوزراء يناقش خطة جديدة لتطوير النقل العام والمدارس" },
+      "options": [
+        "Rencana pengembangan transportasi umum dan sekolah",
+        "Hasil pertandingan olahraga antar daerah",
+        "Laporan cuaca mingguan di ibu kota",
+        "Pembukaan pameran buku internasional"
+      ],
+      "answer": "Rencana pengembangan transportasi umum dan sekolah",
+      "explanation": "تَطْوِيرِ النَّقْلِ الْعَامِّ = pengembangan transportasi umum; الْمَدَارِسِ = sekolah-sekolah."
+    },
+    {
+      "id": "m6-e2",
+      "type": "multiple-choice",
+      "question": "Apa arti kata kerja pasif سَتُوزَّعُ pada kalimat berikut?",
+      "sentence": { "ar": "أَكَّدَ وَزِيرُ الْمَالِيَّةِ أَنَّ الْمِيزَانِيَّةَ الْمُخَصَّصَةَ سَتُوزَّعُ بِشَكْلٍ تَدْرِيجِيٍّ", "ar_no_harakat": "أكد وزير المالية أن الميزانية المخصصة ستوزع بشكل تدريجي" },
+      "options": [
+        "akan disalurkan / dibagikan",
+        "telah ditunda",
+        "sedang dibatalkan",
+        "sudah dikumpulkan"
+      ],
+      "answer": "akan disalurkan / dibagikan",
+      "explanation": "سَـ (akan) + تُوزَّعُ (fi'il mudhari' majhul dari وَزَّعَ) = akan disalurkan secara bertahap."
+    },
+    {
+      "id": "m6-e3",
+      "type": "multiple-choice",
+      "question": "Apa fungsi frasa لِمُتَابَعَةِ التَّنْفِيذِ dalam kalimat berikut?",
+      "sentence": { "ar": "قَرَّرَ الْمَجْلِسُ تَشْكِيلَ لَجْنَةٍ فَنِّيَّةٍ مُشْتَرَكَةٍ لِمُتَابَعَةِ التَّنْفِيذِ", "ar_no_harakat": "قرر المجلس تشكيل لجنة فنية مشتركة لمتابعة التنفيذ" },
+      "options": [
+        "Menyatakan tujuan: untuk memantau pelaksanaan",
+        "Menyatakan pelaku rapat",
+        "Menyatakan waktu sidang",
+        "Menyatakan lokasi pertemuan"
+      ],
+      "answer": "Menyatakan tujuan: untuk memantau pelaksanaan",
+      "explanation": "Pola لِـ + mashdar (مُتَابَعَةِ) menyatakan tujuan pembentukan tim teknis tersebut."
+    }
+  ],
+  "quiz": {
+    "questionCount": 0,
+    "passScore": 0.7,
+    "shuffleOptions": false,
+    "questions": []
+  }
+}

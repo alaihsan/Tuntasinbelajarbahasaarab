@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Visible keyboard focus ring for AA accessibility */
+  :focus-visible {
+    outline: 2px solid #f1be32;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn-fcc-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-[4px] bg-[#f1be32] px-4 py-2.5 font-semibold text-[#0a0a23] transition-colors hover:bg-[#e0ad2a] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f1be32] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-fcc-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-[4px] border border-[#3b3b4f] bg-transparent px-4 py-2.5 font-medium text-[#1b1b32] transition-colors hover:bg-[#f5f6f7] dark:border-[#3b3b4f] dark:text-[#d0d0d5] dark:hover:bg-[#2a2a40] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .card-fcc {
+    @apply rounded-[4px] border border-[#d0d0d5] bg-white dark:border-[#3b3b4f] dark:bg-[#1b1b32];
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "id": "m5",
+  "number": 5,
+  "title": "Pola Kalimat Berita",
+  "subtitle": "Pola Fi'il+Fa'il, Inna+Isim+Khabar, Anna, dan Lam+Mashdar",
+  "estimatedMinutes": 30,
+  "prerequisites": ["m4"],
+  "theory": [
+    {
+      "id": "m5-t1",
+      "heading": "1. Pola Fi'il + Fa'il (Pembuka Berita)",
+      "body": "Sebagian besar kalimat berita Arab dimulai dari kata kerja (fi'il), diikuti pelaku (fa'il), lalu keterangan atau objek. Saat menerjemahkan ke bahasa Indonesia, balik urutannya menjadi Pelaku + Kata Kerja.",
+      "examples": [
+        { "ar": "اِجْتَمَعَ مَجْلِسُ الْوُزَرَاءِ صَبَاحَ الْيَوْمِ", "ar_no_harakat": "اجتمع مجلس الوزراء صباح اليوم", "id": "Dewan Menteri bersidang pagi ini" }
+      ]
+    },
+    {
+      "id": "m5-t2",
+      "heading": "2. Pola قَالَ + إِنَّ + Isim + Khabar (Kutipan Langsung/Tidak Langsung)",
+      "body": "Setelah kata kerja قَالَ (berkata), berita hampir selalu memakai إِنَّ (bahwa/sesungguhnya). Kata setelah إِنَّ disebut isim inna (berakhiran fathah), lalu diikuti khabar inna sebagai penjelasnya.",
+      "examples": [
+        { "ar": "قَالَ رَئِيسُ الْحُكُومَةِ إِنَّ التَّطْوِيرَ مُهِمٌّ", "ar_no_harakat": "قال رئيس الحكومة إن التطوير مهم", "id": "Kepala pemerintahan berkata bahwa pengembangan itu penting" }
+      ]
+    },
+    {
+      "id": "m5-t3",
+      "heading": "3. Pola Fi'il + أَنَّ (Anak Kalimat Penjelas)",
+      "body": "Setelah kata kerja seperti أَضَافَ (menambahkan), أَوْضَحَ (menjelaskan), atau أَكَّدَ (menegaskan), digunakan أَنَّ (bahwa) yang diikuti isim (fathah) dan penjelasnya.",
+      "examples": [
+        { "ar": "أَوْضَحَ أَنَّ الْخُطَّةَ تَسْتَهْدِفُ تَقْلِيلَ الِازْدِحَامِ", "ar_no_harakat": "أوضح أن الخطة تستهدف تقليل الازدحام", "id": "Ia menjelaskan bahwa rencana itu bertujuan mengurangi kemacetan" }
+      ]
+    },
+    {
+      "id": "m5-t4",
+      "heading": "4. Pola لِـ + Mashdar (Menyatakan Tujuan)",
+      "body": "Untuk menyatakan tujuan ('untuk ...'), teks berita menempelkan huruf لِـ langsung di depan mashdar. Karena لِـ adalah harf jar, akhir mashdar menjadi kasrah (ـِ).",
+      "examples": [
+        { "ar": "لِبَحْثِ الْقَضَايَا الْمُهِمَّةِ", "ar_no_harakat": "لبحث القضايا المهمة", "id": "untuk membahas isu-isu penting" },
+        { "ar": "لِتَطْوِيرِ النَّقْلِ الْعَامِّ", "ar_no_harakat": "لتطوير النقل العام", "id": "untuk mengembangkan transportasi umum" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "m5-e1",
+      "type": "multiple-choice",
+      "question": "Pola kalimat utama yang tampak pada kutipan berikut adalah...",
+      "sentence": { "ar": "قَالَ رَئِيسُ الْحُكُومَةِ إِنَّ الْمَشْرُوعَ سَيَبْدَأُ قَرِيبًا", "ar_no_harakat": "قال رئيس الحكومة إن المشروع سيبدأ قريبا" },
+      "options": [
+        "Fi'il + Fa'il saja",
+        "Inna + Isim + Khabar (kutipan)",
+        "Lam + Mashdar (tujuan)",
+        "Fi'il Amr (perintah)"
+      ],
+      "answer": "Inna + Isim + Khabar (kutipan)",
+      "explanation": "Setelah قَالَ muncul إِنَّ diikuti isim الْمشروعَ dan khabar سَيَبْدَأُ → pola kutipan Inna."
+    },
+    {
+      "id": "m5-e2",
+      "type": "multiple-choice",
+      "question": "Frasa لِتَطْوِيرِ النَّقْلِ dalam kalimat berikut menggunakan pola apa?",
+      "sentence": { "ar": "اِجْتَمَعَ الْوُزَرَاءُ لِتَطْوِيرِ النَّقْلِ الْعَامِّ", "ar_no_harakat": "اجتمع الوزراء لتطوير النقل العام" },
+      "options": [
+        "Inna + Isim + Khabar",
+        "Anna (anak kalimat)",
+        "Lam + Mashdar (tujuan)",
+        "Fi'il Majhul (pasif)"
+      ],
+      "answer": "Lam + Mashdar (tujuan)",
+      "explanation": "لِـ + تَطْوِيرِ (mashdar) menyatakan tujuan 'untuk mengembangkan'."
+    },
+    {
+      "id": "m5-e3",
+      "type": "multiple-choice",
+      "question": "Pola penghubung anak kalimat yang dipakai pada kalimat berikut adalah...",
+      "sentence": { "ar": "أَكَّدَ وَزِيرُ الْمَالِيَّةِ أَنَّ الْمِيزَانِيَّةَ جَاهِزَةٌ", "ar_no_harakat": "أكد وزير المالية أن الميزانية جاهزة" },
+      "options": [
+        "Anna (أَنَّ) setelah fi'il penjelas",
+        "Lam + Mashdar (لِـ)",
+        "Fi'il Amr",
+        "Kalimat pasif"
+      ],
+      "answer": "Anna (أَنَّ) setelah fi'il penjelas",
+      "explanation": "Setelah أَكَّدَ (menegaskan) digunakan أَنَّ (bahwa) untuk membuka isi pernyataan."
+    },
+    {
+      "id": "m5-e4",
+      "type": "multiple-choice",
+      "question": "Bagaimana urutan terjemahan yang alami ke bahasa Indonesia untuk kalimat berikut?",
+      "sentence": { "ar": "عَرَضَتْ وَزِيرَةُ التَّرْبِيَةِ تَقْرِيرًا جَدِيدًا", "ar_no_harakat": "عرضت وزيرة التربية تقريرا جديدا" },
+      "options": [
+        "Menteri Pendidikan memaparkan laporan baru",
+        "Memaparkan laporan baru Menteri Pendidikan",
+        "Laporan baru memaparkan Menteri Pendidikan",
+        "Untuk memaparkan laporan Menteri Pendidikan"
+      ],
+      "answer": "Menteri Pendidikan memaparkan laporan baru",
+      "explanation": "Pola Arab Fi'il (عَرَضَتْ) + Fa'il (وَزِيرَةُ التَّرْبِيَةِ) + Maf'ul (تَقْرِيرًا) diterjemahkan menjadi Subjek + Predikat + Objek."
+    }
+  ],
+  "quiz": {
+    "questionCount": 8,
+    "passScore": 0.7,
+    "shuffleOptions": true,
+    "questions": [
+      {
+        "id": "m5-q1",
+        "question": "Partikel yang lazim muncul tepat setelah kata kerja قَالَ (berkata) adalah...",
+        "options": [
+          { "ar": "إِنَّ", "ar_no_harakat": "إن" },
+          { "ar": "أَنَّ", "ar_no_harakat": "أن" },
+          { "ar": "لِـ", "ar_no_harakat": "لـ" },
+          { "ar": "مِنْ", "ar_no_harakat": "من" }
+        ],
+        "answer": { "ar": "إِنَّ", "ar_no_harakat": "إن" },
+        "explanation": "Setelah قَالَ (dan turunannya), kaidah bahasa Arab memakai إِنَّ (dengan kasrah di hamzah)."
+      },
+      {
+        "id": "m5-q2",
+        "question": "Partikel yang lazim muncul setelah أَوْضَحَ (menjelaskan) atau أَضَافَ (menambahkan) adalah...",
+        "options": [
+          { "ar": "أَنَّ", "ar_no_harakat": "أن" },
+          { "ar": "إِنَّ", "ar_no_harakat": "إن" },
+          { "ar": "فِي", "ar_no_harakat": "في" },
+          { "ar": "سَـ", "ar_no_harakat": "سـ" }
+        ],
+        "answer": { "ar": "أَنَّ", "ar_no_harakat": "أن" },
+        "explanation": "Setelah fi'il seperti أَوْضَحَ, أَضَافَ, dan أَكَّدَ dipakai أَنَّ (dengan fathah di hamzah)."
+      },
+      {
+        "id": "m5-q3",
+        "question": "Arti frasa لِمُتَابَعَةِ التَّنْفِيذِ (pola Lam + Mashdar) adalah...",
+        "options": [
+          "untuk memantau pelaksanaan",
+          "dari hasil pelaksanaan",
+          "telah memantau pelaksanaan",
+          "pelaksanaan yang dipantau"
+        ],
+        "answer": "untuk memantau pelaksanaan",
+        "explanation": "لِـ (untuk) + مُتَابَعَةِ (mashdar: pemantauan) + التَّنْفِيذِ (pelaksanaan)."
+      },
+      {
+        "id": "m5-q4",
+        "question": "Pada kalimat إِنَّ الْحُكُومَةَ سَتَعْمَلُ, kata الْحُكُومَةَ berakhiran fathah karena...",
+        "options": [
+          "Menjadi isim inna",
+          "Menjadi fa'il",
+          "Didahului harf jar",
+          "Merupakan fi'il madhi"
+        ],
+        "answer": "Menjadi isim inna",
+        "explanation": "إِنَّ menashabkan (memfathahkan) isimnya."
+      },
+      {
+        "id": "m5-q5",
+        "question": "Manakah kalimat yang memakai pola Fi'il + Fa'il di awal?",
+        "options": [
+          { "ar": "قَرَّرَ الْمَجْلِسُ تَشْكِيلَ لَجْنَةٍ", "ar_no_harakat": "قرر المجلس تشكيل لجنة" },
+          { "ar": "الْمَجْلِسُ فِي الْعَاصِمَةِ", "ar_no_harakat": "المجلس في العاصمة" },
+          { "ar": "إِنَّ الْعَمَلَ مُهِمٌّ", "ar_no_harakat": "إن العمل مهم" },
+          { "ar": "لِحَلِّ الْأَزْمَةِ", "ar_no_harakat": "لحل الأزمة" }
+        ],
+        "answer": { "ar": "قَرَّرَ الْمَجْلِسُ تَشْكِيلَ لَجْنَةٍ", "ar_no_harakat": "قرر المجلس تشكيل لجنة" },
+        "explanation": "Diawali fi'il قَرَّرَ lalu fa'il الْمَجْلِسُ."
+      },
+      {
+        "id": "m5-q6",
+        "question": "Arti frasa لِبَحْثِ الْقَضَايَا adalah...",
+        "options": [
+          "untuk membahas berbagai isu",
+          "isu-isu yang telah dibahas",
+          "di dalam pembahasan isu",
+          "membahas dari isu"
+        ],
+        "answer": "untuk membahas berbagai isu",
+        "explanation": "لِـ + بَحْثِ (mashdar: pembahasan) + الْقَضَايَا (isu-isu)."
+      },
+      {
+        "id": "m5-q7",
+        "question": "Dalam kalimat وَأَضَافَ وَزِيرُ النَّقْلِ أَنَّ الْوِزَارَةَ سَتَبْدَأُ, apa fungsi kata أَنَّ?",
+        "options": [
+          "Menghubungkan isi pernyataan ('bahwa')",
+          "Menyatakan tujuan ('untuk')",
+          "Menunjukkan tempat ('di')",
+          "Mengubah kalimat menjadi pasif"
+        ],
+        "answer": "Menghubungkan isi pernyataan ('bahwa')",
+        "explanation": "أَنَّ berfungsi sebagai kata hubung 'bahwa' untuk isi pernyataan menteri."
+      },
+      {
+        "id": "m5-q8",
+        "question": "Jika melihat kata berawalan لِـ diikuti kata benda turunan berakhiran kasrah (seperti لِتَجْدِيدِ), biasanya itu menyatakan...",
+        "options": ["Tujuan", "Waktu lampau", "Perintah", "Pelaku"],
+        "answer": "Tujuan",
+        "explanation": "Pola لِـ + Mashdar selalu menyatakan tujuan ('untuk ...')."
+      }
+    ]
+  }
+}
