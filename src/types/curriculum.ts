@@ -69,6 +69,8 @@ export interface ModuleProject {
   articleBody: ArabicPair;
   articleParagraphs?: TheoryExample[];
   referenceTranslation: string;
+  /** Reference translation split per paragraph, shown for side-by-side comparison */
+  referenceParagraphs?: string[];
   keyConcepts: string[];
   passThreshold: number;
   badgeName: string;
