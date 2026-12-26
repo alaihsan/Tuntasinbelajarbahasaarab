@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, Eye, EyeOff, Volume2 } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Eye, EyeOff, Languages, Volume2 } from 'lucide-react';
 import { ArabicText } from '@/components/ArabicText';
 import { AudioQueueBar } from '@/components/AudioQueueBar';
+import { WordByWord } from '@/components/WordByWord';
 import {
   audioPath,
   BERITA,
@@ -44,16 +45,59 @@ interface Reading {
 const smallButton =
   'inline-flex items-center gap-1.5 rounded-[4px] border border-[#d0d0d5] px-2.5 py-1.5 text-xs font-medium text-[#1b1b32] transition-colors hover:border-[#f1be32] dark:border-[#3b3b4f] dark:text-[#d0d0d5] dark:hover:border-[#f1be32]';
 
+/** Remembers which lines have something opened, and can open or close them all at once. */
+function useOpenLines(ids: string[]) {
+  const [opened, setOpened] = useState<ReadonlySet<string>>(new Set());
+  const all = ids.every((id) => opened.has(id));
+  return {
+    all,
+    has: (id: string) => opened.has(id),
+    toggleAll: () => setOpened(new Set(all ? [] : ids)),
+    toggle: (id: string) =>
+      setOpened((current) => {
+        const next = new Set(current);
+        if (!next.delete(id)) next.add(id);
+        return next;
+      }),
+  };
+}
+
+function WordsButton({ open, label, onClick }: { open: boolean; label: string; onClick: () => void }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-expanded={open}
+      aria-label={`${open ? 'Tutup' : 'Lihat'} terjemahan per kata: ${label}`}
+      className={`${smallButton} ${open ? 'border-[#f1be32] bg-[#f1be32]/20 dark:border-[#f1be32]' : ''}`}
+    >
+      <Languages className="h-3.5 w-3.5" aria-hidden="true" />
+      {open ? 'Tutup per kata' : 'Per kata'}
+    </button>
+  );
+}
+
 interface LineRowProps {
   line: Line;
   active: boolean;
   open: boolean;
   onToggle: () => void;
+  wordsOpen: boolean;
+  onToggleWords: () => void;
   onPlay: () => void;
   register: (el: HTMLElement | null) => void;
 }
 
-function LineRow({ line, active, open, onToggle, onPlay, register }: LineRowProps) {
+function LineRow({
+  line,
+  active,
+  open,
+  onToggle,
+  wordsOpen,
+  onToggleWords,
+  onPlay,
+  register,
+}: LineRowProps) {
   return (
     <div
       ref={register}
@@ -74,12 +118,16 @@ function LineRow({ line, active, open, onToggle, onPlay, register }: LineRowProp
           {line.speaker}
         </span>
       )}
-      <ArabicText
-        text={line.text}
-        variant="body"
-        as="p"
-        className="text-right text-[#0a0a23] dark:text-[#f0f0f4]"
-      />
+      {wordsOpen && line.text.kata ? (
+        <WordByWord text={line.text} meanings={line.text.kata} />
+      ) : (
+        <ArabicText
+          text={line.text}
+          variant="body"
+          as="p"
+          className="text-right text-[#0a0a23] dark:text-[#f0f0f4]"
+        />
+      )}
       {open && (
         <p className="text-sm leading-relaxed text-[#3b3b4f] dark:text-[#c8c8d4]">
           {line.text.arti}
@@ -100,6 +148,9 @@ function LineRow({ line, active, open, onToggle, onPlay, register }: LineRowProp
           )}
           {open ? 'Tutup terjemahan' : 'Lihat terjemahan'}
         </button>
+        {line.text.kata && (
+          <WordsButton open={wordsOpen} label={line.text.ar_no_harakat} onClick={onToggleWords} />
+        )}
         {isSpeechSupported() && (
           <button
             type="button"
@@ -130,8 +181,6 @@ function PagerLink({ to, children }: { to: string; children: ReactNode }) {
 }
 
 function Reader({ reading }: { reading: Reading }) {
-  /** Ids of the lines (and 'judul') whose translation is visible. */
-  const [opened, setOpened] = useState<ReadonlySet<string>>(new Set());
   const rows = useRef<Record<string, HTMLElement | null>>({});
   const isDialogue = Boolean(reading.situation);
 
@@ -150,14 +199,9 @@ function Reader({ reading }: { reading: Reading }) {
   );
   const activeId = queue.active?.id;
 
-  const allOpen = items.every((item) => opened.has(item.id));
-  const toggleAll = () => setOpened(new Set(allOpen ? [] : items.map((item) => item.id)));
-  const toggle = (id: string) =>
-    setOpened((current) => {
-      const next = new Set(current);
-      if (!next.delete(id)) next.add(id);
-      return next;
-    });
+  const ids = items.map((item) => item.id);
+  const meanings = useOpenLines(ids);
+  const words = useOpenLines(ids);
 
   // Braces matter: newer browsers return a promise from scrollTo, and React would treat a
   // returned value as the cleanup function.
@@ -190,19 +234,30 @@ function Reader({ reading }: { reading: Reading }) {
                 {levelLabel(reading.level)}
               </span>
             </p>
-            <button
-              type="button"
-              onClick={toggleAll}
-              aria-pressed={allOpen}
-              className="btn-fcc-secondary py-1.5 text-xs"
-            >
-              {allOpen ? (
-                <EyeOff className="h-3.5 w-3.5" aria-hidden="true" />
-              ) : (
-                <Eye className="h-3.5 w-3.5" aria-hidden="true" />
-              )}
-              {allOpen ? 'Tutup semua terjemahan' : 'Lihat semua terjemahan'}
-            </button>
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                onClick={meanings.toggleAll}
+                aria-pressed={meanings.all}
+                className="btn-fcc-secondary py-1.5 text-xs"
+              >
+                {meanings.all ? (
+                  <EyeOff className="h-3.5 w-3.5" aria-hidden="true" />
+                ) : (
+                  <Eye className="h-3.5 w-3.5" aria-hidden="true" />
+                )}
+                {meanings.all ? 'Tutup semua terjemahan' : 'Lihat semua terjemahan'}
+              </button>
+              <button
+                type="button"
+                onClick={words.toggleAll}
+                aria-pressed={words.all}
+                className="btn-fcc-secondary py-1.5 text-xs"
+              >
+                <Languages className="h-3.5 w-3.5" aria-hidden="true" />
+                {words.all ? 'Tutup semua per kata' : 'Lihat semua per kata'}
+              </button>
+            </div>
           </div>
           <ArabicText
             text={reading.title}
@@ -210,27 +265,39 @@ function Reader({ reading }: { reading: Reading }) {
             as="h1"
             className="text-right font-bold text-[#0a0a23] dark:text-white"
           />
+          {words.has('judul') && reading.title.kata && (
+            <WordByWord text={reading.title} meanings={reading.title.kata} />
+          )}
           {reading.situation && (
             <p className="text-sm text-[#4a4a60] dark:text-[#b0b0be]">{reading.situation}</p>
           )}
-          {opened.has('judul') && (
+          {meanings.has('judul') && (
             <p className="text-sm font-semibold text-[#3b3b4f] dark:text-[#d0d0d5]">
               {reading.title.arti}
             </p>
           )}
-          <button
-            type="button"
-            onClick={() => toggle('judul')}
-            aria-expanded={opened.has('judul')}
-            className={smallButton}
-          >
-            {opened.has('judul') ? (
-              <EyeOff className="h-3.5 w-3.5" aria-hidden="true" />
-            ) : (
-              <Eye className="h-3.5 w-3.5" aria-hidden="true" />
+          <div className="flex flex-wrap gap-2">
+            <button
+              type="button"
+              onClick={() => meanings.toggle('judul')}
+              aria-expanded={meanings.has('judul')}
+              className={smallButton}
+            >
+              {meanings.has('judul') ? (
+                <EyeOff className="h-3.5 w-3.5" aria-hidden="true" />
+              ) : (
+                <Eye className="h-3.5 w-3.5" aria-hidden="true" />
+              )}
+              {meanings.has('judul') ? 'Tutup terjemahan judul' : 'Lihat terjemahan judul'}
+            </button>
+            {reading.title.kata && (
+              <WordsButton
+                open={words.has('judul')}
+                label={reading.title.ar_no_harakat}
+                onClick={() => words.toggle('judul')}
+              />
             )}
-            {opened.has('judul') ? 'Tutup terjemahan judul' : 'Lihat terjemahan judul'}
-          </button>
+          </div>
         </header>
 
         {reading.groups.map((group, g) => (
@@ -252,8 +319,10 @@ function Reader({ reading }: { reading: Reading }) {
                 key={line.id}
                 line={line}
                 active={activeId === line.id}
-                open={opened.has(line.id)}
-                onToggle={() => toggle(line.id)}
+                open={meanings.has(line.id)}
+                onToggle={() => meanings.toggle(line.id)}
+                wordsOpen={words.has(line.id)}
+                onToggleWords={() => words.toggle(line.id)}
                 onPlay={() => queue.playFrom((id) => id === line.id)}
                 register={(el) => {
                   rows.current[line.id] = el;
