@@ -6,7 +6,7 @@ import {
   type ExerciseItem,
   type QuizOption,
 } from '@/types/curriculum';
-import { compareArabicInput } from '@/lib/normalizeArabic';
+import { compareArabicInput, compareArabicInputWithHarakat } from '@/lib/normalizeArabic';
 import { ArabicText } from './ArabicText';
 import { FeedbackPanel } from './FeedbackPanel';
 
@@ -50,7 +50,9 @@ export function ExerciseRenderer({
       if (!textInput.trim()) return;
       const expected = optionToKey(exercise.answer);
       const candidates = [expected, ...(exercise.acceptedAnswers ?? [])];
-      isCorrect = candidates.some((cand) => compareArabicInput(textInput, cand));
+      isCorrect = exercise.requireHarakat
+        ? candidates.some((cand) => compareArabicInputWithHarakat(textInput, cand))
+        : candidates.some((cand) => compareArabicInput(textInput, cand));
     }
 
     setStatus(isCorrect ? 'correct' : 'incorrect');
@@ -199,7 +201,9 @@ export function ExerciseRenderer({
             htmlFor={`input-${exercise.id}`}
             className="block text-sm font-medium text-[#1b1b32] dark:text-[#d0d0d5]"
           >
-            Ketik jawaban dalam huruf Arab (tanpa harakat juga diterima):
+            {exercise.requireHarakat
+              ? 'Ketik jawaban dalam huruf Arab LENGKAP dengan harakat (bentuk tanpa harakat tidak diterima):'
+              : 'Ketik jawaban dalam huruf Arab (tanpa harakat juga diterima):'}
           </label>
           <input
             id={`input-${exercise.id}`}

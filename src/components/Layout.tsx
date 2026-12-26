@@ -4,6 +4,7 @@ import {
   BookOpen,
   BarChart3,
   Languages,
+  Layers,
   Moon,
   Sun,
   GraduationCap,
@@ -78,6 +79,10 @@ export function Layout() {
                 <Languages className="h-4 w-4" aria-hidden="true" />
                 Glosarium
               </NavLink>
+              <NavLink to="/hafalan" className={navLinkClass}>
+                <Layers className="h-4 w-4" aria-hidden="true" />
+                Hafalan
+              </NavLink>
             </nav>
           </div>
 
@@ -148,6 +153,10 @@ export function Layout() {
           <NavLink to="/glossary" className={navLinkClass}>
             <Languages className="h-4 w-4" aria-hidden="true" />
             Glosarium
+          </NavLink>
+          <NavLink to="/hafalan" className={navLinkClass}>
+            <Layers className="h-4 w-4" aria-hidden="true" />
+            Hafalan
           </NavLink>
         </nav>
 

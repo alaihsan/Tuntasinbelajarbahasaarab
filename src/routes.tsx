@@ -11,6 +11,7 @@ const Quiz = lazy(() => import('@/pages/Quiz'));
 const Project = lazy(() => import('@/pages/Project'));
 const Progress = lazy(() => import('@/pages/Progress'));
 const Glossary = lazy(() => import('@/pages/Glossary'));
+const Hafalan = lazy(() => import('@/pages/Hafalan'));
 const SampleNews = lazy(() => import('@/pages/SampleNews'));
 
 function withSuspense(node: React.ReactNode) {
@@ -34,6 +35,7 @@ export const router = createBrowserRouter([
       { path: 'berita', element: withSuspense(<SampleNews />) },
       { path: 'progress', element: withSuspense(<Progress />) },
       { path: 'glossary', element: withSuspense(<Glossary />) },
+      { path: 'hafalan', element: withSuspense(<Hafalan />) },
       { path: '*', element: <Navigate to="/" replace /> },
     ],
   },

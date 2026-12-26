@@ -41,8 +41,11 @@ export function FeedbackPanel({
           </p>
           <p className="text-[#1b1b32] dark:text-[#e8e8ed]">{explanation}</p>
           {!isCorrect && correctAnswerLabel && (
-            <p className="text-xs opacity-90">
-              Petunjuk: perhatikan ciri kata sesuai aturan di atas.
+            <p className="text-sm font-semibold">
+              Jawaban yang benar:{' '}
+              <span dir="rtl" lang="ar" className="arabic-text text-lg">
+                {correctAnswerLabel}
+              </span>
             </p>
           )}
         </div>
