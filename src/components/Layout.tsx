@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Link, NavLink, Outlet } from 'react-router-dom';
+import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import {
   BookOpen,
   BarChart3,
@@ -12,12 +12,18 @@ import {
 } from 'lucide-react';
 import { useSettingsStore } from '@/store/settingsStore';
 import { useProgressStore } from '@/store/progressStore';
+import { stopSpeaking } from '@/lib/speech';
 import { ProgressBar } from './ProgressBar';
 
 export function Layout() {
   const { showHarakat, toggleHarakat, theme, toggleTheme, hasManualTheme } =
     useSettingsStore();
   const overallPercent = useProgressStore((s) => s.getOverallCompletionPercent());
+
+  // Audio belongs to the open page. This is a cleanup on purpose: cleanups run before the
+  // next page's own effects, so they cannot cut off audio that page starts.
+  const { pathname } = useLocation();
+  useEffect(() => stopSpeaking, [pathname]);
 
   // Sync theme class on <html> and react to prefers-color-scheme when user has not overridden
   useEffect(() => {

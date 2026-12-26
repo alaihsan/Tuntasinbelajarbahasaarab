@@ -1,3 +1,5 @@
+import audioManifest from '@/data/audioManifest.json';
+
 export interface SpeechItem {
   id: string;
   text: string;
@@ -6,195 +8,185 @@ export interface SpeechItem {
 
 export interface SpeechCallbacks {
   onStart?: (item: SpeechItem, index: number) => void;
-  onWordBoundary?: (item: SpeechItem, charIndex: number, charLength: number) => void;
   onEnd?: () => void;
   onError?: (reason: string) => void;
 }
 
-let activeQueueToken = 0;
-/** Tells the UI that the current speech was stopped by something else (another word, Stop, unmount). */
+/** Arabic text (with harakat) -> recording in public/audio. Built by scripts/generate_audio.py. */
+const RECORDINGS = audioManifest as Record<string, string>;
+
+/** Changes whenever playback starts or stops, so late events from older audio are ignored. */
+let activeToken = 0;
+/** One shared element: only one sound at a time, and iOS keeps it unlocked after the first tap. */
+let player: HTMLAudioElement | null = null;
+/** Which engine is currently in use; pause and resume must address the same one. */
+let engine: 'recording' | 'device' | null = null;
+/** Resets the UI of whatever was playing when something else stops it. */
 let interruptActive: (() => void) | null = null;
 
 export function isSpeechSupported(): boolean {
-  return typeof window !== 'undefined' && 'speechSynthesis' in window;
+  return typeof window !== 'undefined' && 'Audio' in window;
 }
 
-/**
- * True when the device has an Arabic voice, false when it has none,
- * null when the browser has not loaded its voice list yet.
- */
-export function hasArabicVoice(): boolean | null {
-  if (!isSpeechSupported()) return false;
-  const voices = window.speechSynthesis.getVoices();
-  if (voices.length === 0) return null;
-  return voices.some((v) => v.lang.toLowerCase().startsWith('ar'));
+export function speechErrorMessage(reason: string): string {
+  switch (reason) {
+    case 'not-allowed':
+      return 'Browser menahan suara. Tekan tombol putar sekali lagi.';
+    case 'load-failed':
+      return 'Berkas suara gagal dimuat. Periksa koneksi internet, lalu coba lagi.';
+    case 'no-voice':
+      return 'Rekaman untuk teks ini belum tersedia.';
+    default:
+      return 'Suara gagal diputar. Coba lagi.';
+  }
 }
 
-function getArabicVoice(): SpeechSynthesisVoice | undefined {
-  if (!isSpeechSupported()) return undefined;
-  const voices = window.speechSynthesis.getVoices();
-  return (
-    voices.find((v) => v.lang.toLowerCase().startsWith('ar-sa')) ??
-    voices.find((v) => v.lang.toLowerCase().startsWith('ar'))
-  );
+function getPlayer(): HTMLAudioElement {
+  if (!player) {
+    player = new Audio();
+    player.preload = 'auto';
+  }
+  return player;
 }
 
-/**
- * Clears previous speech before starting new speech.
- * In Chrome, cancel() does not clear a pause, so a later utterance stays silent
- * until resume() is called. Both are needed.
- */
-function resetSynth(): void {
-  const synth = window.speechSynthesis;
-  synth.cancel();
-  if (synth.paused) synth.resume();
+function silence(): void {
+  if (player) {
+    player.onended = null;
+    player.onerror = null;
+    player.pause();
+  }
+  if (engine === 'device') {
+    window.speechSynthesis.cancel();
+    // Chrome keeps a pause across cancel(), which would mute the next utterance.
+    window.speechSynthesis.resume();
+  }
+  engine = null;
 }
 
-function notifyInterrupted(): void {
+/** Stops the current sound, resets its UI, and returns the token for the next one. */
+function takeOver(): number {
+  activeToken += 1;
+  silence();
   const notify = interruptActive;
   interruptActive = null;
   notify?.();
+  return activeToken;
 }
 
 export function stopSpeaking(): void {
-  activeQueueToken += 1;
-  if (isSpeechSupported()) resetSynth();
-  notifyInterrupted();
+  takeOver();
 }
 
 export function pauseSpeaking(): void {
-  if (isSpeechSupported() && window.speechSynthesis.speaking) {
-    window.speechSynthesis.pause();
-  }
+  if (engine === 'recording') player?.pause();
+  if (engine === 'device') window.speechSynthesis.pause();
 }
 
 export function resumeSpeaking(): void {
-  if (isSpeechSupported() && window.speechSynthesis.paused) {
-    window.speechSynthesis.resume();
-  }
+  if (engine === 'recording') void player?.play().catch(() => undefined);
+  if (engine === 'device') window.speechSynthesis.resume();
 }
 
-export function speakArabic(
+function playRecording(
+  file: string,
+  rate: number,
+  onEnd: () => void,
+  onError: (reason: string) => void
+): void {
+  const audio = getPlayer();
+  engine = 'recording';
+  audio.onended = onEnd;
+  audio.onerror = () => onError('load-failed');
+  audio.src = `/audio/${file}`;
+  // Loading a new source resets playbackRate to defaultPlaybackRate, so set both.
+  audio.defaultPlaybackRate = rate;
+  audio.playbackRate = rate;
+  audio.play().catch((error: unknown) => {
+    // Load failures are reported by onerror; AbortError only means it was paused or replaced.
+    if (error instanceof DOMException && error.name === 'NotAllowedError') {
+      onError('not-allowed');
+    }
+  });
+}
+
+/** Fallback for text that has no recording yet: the device's own Arabic voice, if any. */
+function playWithDeviceVoice(
   text: string,
-  rate = 0.85,
-  callbacks?: { onStart?: () => void; onEnd?: () => void; onError?: (reason: string) => void }
-): boolean {
-  if (!isSpeechSupported()) {
-    callbacks?.onError?.('unsupported');
-    return false;
+  rate: number,
+  onEnd: () => void,
+  onError: (reason: string) => void
+): void {
+  const voice =
+    'speechSynthesis' in window
+      ? window.speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith('ar'))
+      : undefined;
+  if (!voice) {
+    // Without an Arabic voice, browsers often "finish" in silence, so say so instead.
+    onError('no-voice');
+    return;
   }
-
-  try {
-    activeQueueToken += 1;
-    const token = activeQueueToken;
-    resetSynth();
-    notifyInterrupted();
-
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = 'ar-SA';
-    utterance.rate = rate;
-    const voice = getArabicVoice();
-    if (voice) utterance.voice = voice;
-
-    utterance.onstart = () => {
-      if (token === activeQueueToken) callbacks?.onStart?.();
-    };
-    utterance.onend = () => {
-      if (token !== activeQueueToken) return;
-      interruptActive = null;
-      callbacks?.onEnd?.();
-    };
-    utterance.onerror = (event) => {
-      if (token !== activeQueueToken) return;
-      interruptActive = null;
-      const err = event.error || 'unknown';
-      if (err === 'canceled' || err === 'interrupted') {
-        callbacks?.onEnd?.();
-        return;
-      }
-      callbacks?.onError?.(err);
-    };
-
-    interruptActive = () => callbacks?.onEnd?.();
-    window.speechSynthesis.speak(utterance);
-    return true;
-  } catch {
-    callbacks?.onError?.('failed');
-    return false;
-  }
+  engine = 'device';
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = voice.lang;
+  utterance.voice = voice;
+  utterance.rate = rate;
+  utterance.onend = onEnd;
+  utterance.onerror = (event) => onError(event.error);
+  window.speechSynthesis.speak(utterance);
 }
 
 /**
  * Plays a sequence of Arabic items continuously from startIndex until the last item finishes.
  * Fires onStart for each item so the UI can highlight the exact paragraph/sentence being read.
+ * onEnd also fires when something else (another word, Stop, a page change) interrupts it.
  */
 export function speakQueue(
   items: SpeechItem[],
   startIndex = 0,
   rate = 0.85,
   callbacks?: SpeechCallbacks
-): boolean {
-  if (!isSpeechSupported() || items.length === 0) return false;
+): void {
+  if (!isSpeechSupported() || items.length === 0) return;
 
-  activeQueueToken += 1;
-  const token = activeQueueToken;
-  resetSynth();
-  notifyInterrupted();
+  const token = takeOver();
   interruptActive = () => callbacks?.onEnd?.();
 
-  const speakAt = (idx: number) => {
-    if (token !== activeQueueToken) return;
-    if (idx >= items.length) {
-      interruptActive = null;
-      callbacks?.onEnd?.();
+  const playAt = (index: number) => {
+    if (index >= items.length) {
+      takeOver();
       return;
     }
+    const item = items[index];
+    callbacks?.onStart?.(item, index);
 
-    const item = items[idx];
-    const utterance = new SpeechSynthesisUtterance(item.text);
-    utterance.lang = 'ar-SA';
-    utterance.rate = rate;
-    const voice = getArabicVoice();
-    if (voice) utterance.voice = voice;
-
-    // Trigger visual indicator immediately when queued item begins
-    callbacks?.onStart?.(item, idx);
-
-    utterance.onboundary = (event) => {
-      if (token !== activeQueueToken) return;
-      if (typeof event.charIndex === 'number') {
-        callbacks?.onWordBoundary?.(item, event.charIndex, event.charLength ?? 0);
-      }
+    const onEnd = () => {
+      if (token === activeToken) playAt(index + 1);
+    };
+    const onError = (reason: string) => {
+      if (token !== activeToken) return;
+      takeOver();
+      callbacks?.onError?.(reason);
     };
 
-    utterance.onend = () => {
-      if (token !== activeQueueToken) return;
-      speakAt(idx + 1);
-    };
-
-    utterance.onerror = (event) => {
-      if (token !== activeQueueToken) return;
-      const err = event.error || 'unknown';
-      if (err === 'canceled' || err === 'interrupted') return;
-      interruptActive = null;
-      callbacks?.onError?.(err);
-    };
-
-    window.speechSynthesis.speak(utterance);
+    const file = RECORDINGS[item.text];
+    if (file) playRecording(file, rate, onEnd, onError);
+    else playWithDeviceVoice(item.text, rate, onEnd, onError);
   };
 
-  try {
-    speakAt(Math.max(0, startIndex));
-    return true;
-  } catch {
-    interruptActive = null;
-    callbacks?.onError?.('failed');
-    return false;
-  }
+  playAt(Math.max(0, startIndex));
+}
+
+export function speakArabic(
+  text: string,
+  rate = 0.85,
+  callbacks?: Pick<SpeechCallbacks, 'onEnd' | 'onError'>
+): void {
+  speakQueue([{ id: text, text }], 0, rate, callbacks);
 }
 
 /**
  * Splits an Arabic paragraph into sentences so the UI can highlight the exact sentence being read.
+ * scripts/generate_audio.py uses the same rule; change both together.
  */
 export function splitArabicSentences(text: string): string[] {
   const parts = text

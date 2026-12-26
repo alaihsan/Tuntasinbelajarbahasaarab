@@ -24,6 +24,7 @@ import {
   pauseSpeaking,
   resumeSpeaking,
   speakQueue,
+  speechErrorMessage,
   splitArabicSentences,
   stopSpeaking,
   type SpeechItem,
@@ -44,6 +45,7 @@ export default function Project() {
   const [playbackState, setPlaybackState] = useState<'idle' | 'playing' | 'paused'>('idle');
   const [activeItemId, setActiveItemId] = useState<string | null>(null);
   const [activeLabel, setActiveLabel] = useState<string>('');
+  const [speechError, setSpeechError] = useState<string | null>(null);
   const paraRefs = useRef<Record<string, HTMLDivElement | null>>({});
 
   const project = module?.project;
@@ -85,9 +87,10 @@ export default function Project() {
 
   const startFromIndex = (idx: number) => {
     if (!isSpeechSupported() || speechItems.length === 0) return;
-    setPlaybackState('playing');
+    setSpeechError(null);
     speakQueue(speechItems, idx, 0.85, {
       onStart: (item) => {
+        setPlaybackState('playing');
         setActiveItemId(item.id);
         setActiveLabel(item.label ?? '');
         const key = item.id === 'title' ? 'title' : item.id.split('-s')[0];
@@ -98,7 +101,8 @@ export default function Project() {
         setActiveItemId(null);
         setActiveLabel('');
       },
-      onError: () => {
+      onError: (reason) => {
+        setSpeechError(speechErrorMessage(reason));
         setPlaybackState('idle');
         setActiveItemId(null);
         setActiveLabel('');
@@ -223,6 +227,14 @@ export default function Project() {
                   >
                     <Volume2 className="h-3.5 w-3.5 animate-pulse" aria-hidden="true" />
                     Sedang dibaca: {activeLabel}
+                  </span>
+                )}
+                {speechError && (
+                  <span
+                    role="alert"
+                    className="text-xs font-medium text-[#a41c1c] dark:text-[#f87171]"
+                  >
+                    {speechError}
                   </span>
                 )}
               </div>

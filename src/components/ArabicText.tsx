@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Square, Volume2 } from 'lucide-react';
 import { useSettingsStore } from '@/store/settingsStore';
-import { isSpeechSupported, speakArabic, stopSpeaking } from '@/lib/speech';
+import { isSpeechSupported, speakArabic, speechErrorMessage, stopSpeaking } from '@/lib/speech';
 import type { ArabicPair } from '@/types/curriculum';
 
 type ArabicVariant = 'body' | 'example' | 'word' | 'display';
@@ -34,12 +34,14 @@ export function ArabicText({
   const [speechError, setSpeechError] = useState<string | null>(null);
   const speakingRef = useRef(false);
 
-  // Stop only the speech this word started, and only when it leaves the page.
+  // Stop only the speech this word started, when it leaves the page or its text changes
+  // (the next flashcard or quiz question reuses this component).
   useEffect(() => {
     return () => {
       if (speakingRef.current) stopSpeaking();
+      setSpeechError(null);
     };
-  }, []);
+  }, [text.ar]);
 
   if (!speakable) {
     return (
@@ -71,13 +73,7 @@ export function ArabicText({
       onEnd: finish,
       onError: (reason) => {
         finish();
-        setSpeechError(
-          reason === 'language-unavailable' || reason === 'voice-unavailable'
-            ? 'Perangkat ini belum punya suara bahasa Arab. Pasang paket bahasa Arab di pengaturan sistem, lalu muat ulang halaman.'
-            : reason === 'not-allowed'
-              ? 'Browser memblokir suara. Tekan tombol suara sekali lagi.'
-              : 'Suara gagal diputar. Coba lagi.'
-        );
+        setSpeechError(speechErrorMessage(reason));
       },
     });
   };
