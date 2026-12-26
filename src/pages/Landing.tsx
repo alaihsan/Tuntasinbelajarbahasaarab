@@ -50,9 +50,13 @@ export default function Landing() {
             Mulai Belajar
             <ArrowRight className="h-5 w-5" aria-hidden="true" />
           </Link>
+          <Link to="/materi" className="btn-fcc-secondary px-6 py-3 text-base">
+            <BookOpen className="h-4 w-4" aria-hidden="true" />
+            Materi Lengkap
+          </Link>
           <Link to="/berita" className="btn-fcc-secondary px-6 py-3 text-base">
             <Newspaper className="h-4 w-4" aria-hidden="true" />
-            Baca Contoh Berita (10 Paragraf)
+            Baca Berita & Dialog
           </Link>
         </div>
       </section>
@@ -62,11 +66,11 @@ export default function Landing() {
         <div className="card-fcc p-5">
           <BookOpen className="mb-3 h-6 w-6 text-[#f1be32]" aria-hidden="true" />
           <h2 className="mb-1.5 text-base font-bold text-[#0a0a23] dark:text-white">
-            Teori Singkat
+            Teori Lengkap
           </h2>
           <p className="text-sm leading-relaxed text-[#4a4a60] dark:text-[#b0b0be]">
-            Materi difokuskan pada pola kata dan kalimat yang sering dipakai dalam teks
-            berita berbahasa Arab.
+            70 bab pendek dari huruf pertama sampai membaca koran, dijelaskan dengan bahasa dan
+            perumpamaan sehari-hari.
           </p>
         </div>
 

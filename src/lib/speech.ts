@@ -4,6 +4,8 @@ export interface SpeechItem {
   id: string;
   text: string;
   label?: string;
+  /** Recording path under public/audio, for text that is not in the manifest (dictionary). */
+  file?: string;
 }
 
 export interface SpeechCallbacks {
@@ -168,7 +170,7 @@ export function speakQueue(
       callbacks?.onError?.(reason);
     };
 
-    const file = RECORDINGS[item.text];
+    const file = item.file ?? RECORDINGS[item.text];
     if (file) playRecording(file, rate, onEnd, onError);
     else playWithDeviceVoice(item.text, rate, onEnd, onError);
   };
@@ -179,9 +181,10 @@ export function speakQueue(
 export function speakArabic(
   text: string,
   rate = 0.85,
-  callbacks?: Pick<SpeechCallbacks, 'onEnd' | 'onError'>
+  callbacks?: Pick<SpeechCallbacks, 'onEnd' | 'onError'>,
+  file?: string
 ): void {
-  speakQueue([{ id: text, text }], 0, rate, callbacks);
+  speakQueue([{ id: text, text, file }], 0, rate, callbacks);
 }
 
 /**

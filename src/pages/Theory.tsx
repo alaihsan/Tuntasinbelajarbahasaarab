@@ -6,6 +6,34 @@ import { useProgressStore } from '@/store/progressStore';
 import { ArabicText } from '@/components/ArabicText';
 import { CurriculumSidebar } from '@/components/CurriculumSidebar';
 
+/** Chapters of the full theory book that go deeper into each module's topic. */
+const DEEPER: Record<string, { id: string; judul: string }[]> = {
+  m1: [
+    { id: 'harakat', judul: 'Harakat, tanwin, sukun, tasydid' },
+    { id: 'isim-fiil-harf', judul: 'Tiga jenis kata' },
+  ],
+  m2: [
+    { id: 'tashrif-madhi', judul: "Tashrif fi'il madhi" },
+    { id: 'tashrif-mudhari', judul: "Tashrif fi'il mudhari'" },
+    { id: 'amr', judul: 'Perintah dan larangan' },
+  ],
+  m3: [
+    { id: 'akar-wazan', judul: 'Akar dan pola' },
+    { id: 'fail-maful', judul: "Isim fa'il dan isim maf'ul" },
+    { id: 'mashdar', judul: 'Mashdar' },
+  ],
+  m4: [{ id: 'majhul', judul: 'Kalimat pasif' }],
+  m5: [
+    { id: 'inna', judul: 'Inna dan saudaranya' },
+    { id: 'irab-mudhari', judul: "I'rab kata kerja mudhari'" },
+    { id: 'transisi', judul: 'Kata penghubung gagasan' },
+  ],
+  m6: [
+    { id: 'mengurai-kalimat', judul: 'Mengurai kalimat sampai akarnya' },
+    { id: 'bahasa-berita', judul: 'Ciri bahasa berita' },
+  ],
+};
+
 export default function Theory() {
   const { moduleId = '' } = useParams();
   const module = getModuleById(moduleId);
@@ -42,6 +70,7 @@ export default function Theory() {
   }
 
   const firstExercise = module.exercises[0];
+  const deeper = DEEPER[module.id] ?? [];
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-6">
@@ -197,6 +226,23 @@ export default function Theory() {
                 Lanjut ke Latihan
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
+            )}
+            {deeper.length > 0 && (
+              <div className="space-y-1.5 border-t border-[#d0d0d5] pt-4 text-sm dark:border-[#3b3b4f]">
+                <p className="font-bold text-[#0a0a23] dark:text-white">Pelajari lebih dalam</p>
+                <ul className="space-y-1">
+                  {deeper.map((bab) => (
+                    <li key={bab.id}>
+                      <Link
+                        to={`/materi/${bab.id}`}
+                        className="text-[#3b3b4f] underline hover:text-[#0a0a23] dark:text-[#d0d0d5] dark:hover:text-white"
+                      >
+                        {bab.judul}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             )}
           </div>
         </div>

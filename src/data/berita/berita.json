@@ -1,0 +1,1860 @@
+[
+ {
+  "id": "cuaca",
+  "level": "dasar",
+  "jenis": "Cuaca",
+  "judul": {
+   "ar": "أَمْطَارٌ غَزِيرَةٌ غَدًا فِي الْعَاصِمَةِ",
+   "ar_no_harakat": "أمطار غزيرة غدا في العاصمة",
+   "arti": "Besok hujan lebat di ibu kota",
+   "suara": "938e6458cb3e.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "قَالَتْ هَيْئَةُ الْأَرْصَادِ إِنَّ الْمَطَرَ سَيَنْزِلُ غَدًا فِي الْعَاصِمَةِ.",
+     "ar_no_harakat": "قالت هيئة الأرصاد إن المطر سينزل غدا في العاصمة.",
+     "arti": "Badan meteorologi mengatakan hujan akan turun besok di ibu kota.",
+     "suara": "b68ec1559d78.mp3"
+    },
+    {
+     "ar": "وَسَتَكُونُ الرِّيَاحُ قَوِيَّةً فِي الصَّبَاحِ.",
+     "ar_no_harakat": "وستكون الرياح قوية في الصباح.",
+     "arti": "Angin akan bertiup kencang pada pagi hari.",
+     "suara": "1334c2966d03.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "دَرَجَةُ الْحَرَارَةِ الْيَوْمَ عِشْرُونَ دَرَجَةً.",
+     "ar_no_harakat": "درجة الحرارة اليوم عشرون درجة.",
+     "arti": "Suhu hari ini dua puluh derajat.",
+     "suara": "a5e31b9ae993.mp3"
+    },
+    {
+     "ar": "وَطَلَبَتِ الْهَيْئَةُ مِنَ النَّاسِ حَمْلَ الْمِظَلَّاتِ.",
+     "ar_no_harakat": "وطلبت الهيئة من الناس حمل المظلات.",
+     "arti": "Badan itu meminta orang-orang membawa payung.",
+     "suara": "8fa57b552941.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "مَطَرٌ",
+    "ar_no_harakat": "مطر",
+    "arti": "hujan",
+    "akar": "مطر",
+    "suara": "85a9db2281b9.mp3"
+   },
+   {
+    "ar": "هَيْئَةُ الْأَرْصَادِ",
+    "ar_no_harakat": "هيئة الأرصاد",
+    "arti": "badan meteorologi",
+    "suara": "5119f1f4e232.mp3"
+   },
+   {
+    "ar": "رِيَاحٌ",
+    "ar_no_harakat": "رياح",
+    "arti": "angin (jamak)",
+    "akar": "روح",
+    "suara": "d0dcc983b292.mp3"
+   },
+   {
+    "ar": "دَرَجَةُ الْحَرَارَةِ",
+    "ar_no_harakat": "درجة الحرارة",
+    "arti": "suhu",
+    "suara": "8f45ca76a03f.mp3"
+   },
+   {
+    "ar": "مِظَلَّةٌ",
+    "ar_no_harakat": "مظلة",
+    "arti": "payung",
+    "akar": "ظلل",
+    "suara": "7e49f9f17b4f.mp3"
+   }
+  ]
+ },
+ {
+  "id": "olahraga",
+  "level": "dasar",
+  "jenis": "Olahraga",
+  "judul": {
+   "ar": "فَوْزُ فَرِيقِ النُّجُومِ فِي مُبَارَاةِ الْأَمْسِ",
+   "ar_no_harakat": "فوز فريق النجوم في مباراة الأمس",
+   "arti": "Tim An-Nujum menang dalam pertandingan kemarin",
+   "suara": "85628445968a.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "فَازَ فَرِيقُ النُّجُومِ أَمْسِ عَلَى فَرِيقِ الْبَحْرِ بِهَدَفَيْنِ مُقَابِلَ هَدَفٍ وَاحِدٍ.",
+     "ar_no_harakat": "فاز فريق النجوم أمس على فريق البحر بهدفين مقابل هدف واحد.",
+     "arti": "Tim An-Nujum kemarin mengalahkan tim Al-Bahr dengan dua gol lawan satu.",
+     "suara": "26641dc6e1e0.mp3"
+    },
+    {
+     "ar": "سَجَّلَ اللَّاعِبُ سَامِي الْهَدَفَ الْأَوَّلَ فِي الدَّقِيقَةِ الْعَاشِرَةِ.",
+     "ar_no_harakat": "سجل اللاعب سامي الهدف الأول في الدقيقة العاشرة.",
+     "arti": "Pemain bernama Sami mencetak gol pertama pada menit kesepuluh.",
+     "suara": "0e5e635aa3e7.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَحَضَرَ الْمُبَارَاةَ آلَافُ الْمُشَجِّعِينَ.",
+     "ar_no_harakat": "وحضر المباراة آلاف المشجعين.",
+     "arti": "Ribuan pendukung menghadiri pertandingan itu.",
+     "suara": "0b30233befd5.mp3"
+    },
+    {
+     "ar": "وَقَالَ الْمُدَرِّبُ إِنَّهُ سَعِيدٌ بِهَذَا الْفَوْزِ.",
+     "ar_no_harakat": "وقال المدرب إنه سعيد بهذا الفوز.",
+     "arti": "Sang pelatih berkata bahwa ia senang dengan kemenangan ini.",
+     "suara": "cc645805969b.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "فَازَ",
+    "ar_no_harakat": "فاز",
+    "arti": "menang",
+    "akar": "فوز",
+    "suara": "bd941df7cfef.mp3"
+   },
+   {
+    "ar": "فَرِيقٌ",
+    "ar_no_harakat": "فريق",
+    "arti": "tim",
+    "akar": "فرق",
+    "suara": "542b62da97b5.mp3"
+   },
+   {
+    "ar": "هَدَفٌ",
+    "ar_no_harakat": "هدف",
+    "arti": "gol; tujuan",
+    "akar": "هدف",
+    "suara": "98042b61d277.mp3"
+   },
+   {
+    "ar": "مُبَارَاةٌ",
+    "ar_no_harakat": "مباراة",
+    "arti": "pertandingan",
+    "akar": "بري",
+    "suara": "7749f6e19751.mp3"
+   },
+   {
+    "ar": "مُدَرِّبٌ",
+    "ar_no_harakat": "مدرب",
+    "arti": "pelatih",
+    "akar": "درب",
+    "suara": "cb18a662e3f5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "pendidikan",
+  "level": "dasar",
+  "jenis": "Pendidikan",
+  "judul": {
+   "ar": "مَدْرَسَةٌ جَدِيدَةٌ فِي حَيِّ السَّلَامِ",
+   "ar_no_harakat": "مدرسة جديدة في حي السلام",
+   "arti": "Sekolah baru di kampung As-Salam",
+   "suara": "d75ef7eaf56f.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "اِفْتَتَحَ وَزِيرُ التَّعْلِيمِ الْيَوْمَ مَدْرَسَةً جَدِيدَةً فِي حَيِّ السَّلَامِ.",
+     "ar_no_harakat": "افتتح وزير التعليم اليوم مدرسة جديدة في حي السلام.",
+     "arti": "Menteri Pendidikan hari ini meresmikan sekolah baru di kampung As-Salam.",
+     "suara": "3efe18fdac49.mp3"
+    },
+    {
+     "ar": "فِي الْمَدْرَسَةِ عِشْرُونَ فَصْلًا وَمَكْتَبَةٌ كَبِيرَةٌ.",
+     "ar_no_harakat": "في المدرسة عشرون فصلا ومكتبة كبيرة.",
+     "arti": "Di sekolah itu ada dua puluh kelas dan sebuah perpustakaan besar.",
+     "suara": "078a20bf1545.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَيَدْرُسُ فِيهَا خَمْسُمِائَةِ طَالِبٍ وَطَالِبَةٍ.",
+     "ar_no_harakat": "ويدرس فيها خمسمائة طالب وطالبة.",
+     "arti": "Lima ratus murid laki-laki dan perempuan belajar di sana.",
+     "suara": "81a754c8f247.mp3"
+    },
+    {
+     "ar": "وَشَكَرَ الْمُدِيرُ الْوَزِيرَ وَالْمُعَلِّمِينَ.",
+     "ar_no_harakat": "وشكر المدير الوزير والمعلمين.",
+     "arti": "Kepala sekolah berterima kasih kepada menteri dan para guru.",
+     "suara": "c8c3ba178698.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "اِفْتَتَحَ",
+    "ar_no_harakat": "افتتح",
+    "arti": "meresmikan, membuka",
+    "akar": "فتح",
+    "suara": "dc0a923e381f.mp3"
+   },
+   {
+    "ar": "وَزِيرٌ",
+    "ar_no_harakat": "وزير",
+    "arti": "menteri",
+    "akar": "وزر",
+    "suara": "a13d6297bef8.mp3"
+   },
+   {
+    "ar": "فَصْلٌ",
+    "ar_no_harakat": "فصل",
+    "arti": "kelas; musim",
+    "akar": "فصل",
+    "suara": "66ed8933ad57.mp3"
+   },
+   {
+    "ar": "مَكْتَبَةٌ",
+    "ar_no_harakat": "مكتبة",
+    "arti": "perpustakaan",
+    "akar": "كتب",
+    "suara": "93620b1195f5.mp3"
+   },
+   {
+    "ar": "طَالِبٌ",
+    "ar_no_harakat": "طالب",
+    "arti": "murid, mahasiswa",
+    "akar": "طلب",
+    "suara": "bea7c61ac7f5.mp3"
+   }
+  ]
+ },
+ {
+  "id": "kesehatan",
+  "level": "dasar",
+  "jenis": "Kesehatan",
+  "judul": {
+   "ar": "الْمَشْيُ كُلَّ يَوْمٍ مُفِيدٌ لِلْقَلْبِ",
+   "ar_no_harakat": "المشي كل يوم مفيد للقلب",
+   "arti": "Berjalan kaki setiap hari baik untuk jantung",
+   "suara": "f12bf7385a82.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "يَقُولُ الْأَطِبَّاءُ إِنَّ الْمَشْيَ نِصْفَ سَاعَةٍ كُلَّ يَوْمٍ يُفِيدُ الْقَلْبَ.",
+     "ar_no_harakat": "يقول الأطباء إن المشي نصف ساعة كل يوم يفيد القلب.",
+     "arti": "Para dokter mengatakan bahwa berjalan setengah jam setiap hari bermanfaat bagi jantung.",
+     "suara": "504c0705e7ea.mp3"
+    },
+    {
+     "ar": "وَيَنْصَحُونَ النَّاسَ بِشُرْبِ الْمَاءِ وَأَكْلِ الْفَاكِهَةِ.",
+     "ar_no_harakat": "وينصحون الناس بشرب الماء وأكل الفاكهة.",
+     "arti": "Mereka menasihati orang-orang agar minum air dan makan buah.",
+     "suara": "3332dbda32d4.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَقَالَتِ الطَّبِيبَةُ سَلْمَى إِنَّ النَّوْمَ الْجَيِّدَ مُهِمٌّ أَيْضًا.",
+     "ar_no_harakat": "وقالت الطبيبة سلمى إن النوم الجيد مهم أيضا.",
+     "arti": "Dokter Salma mengatakan bahwa tidur yang baik juga penting.",
+     "suara": "58dce89d6d72.mp3"
+    },
+    {
+     "ar": "وَسَيَزُورُ الْأَطِبَّاءُ الْمَدَارِسَ فِي الْأُسْبُوعِ الْقَادِمِ.",
+     "ar_no_harakat": "وسيزور الأطباء المدارس في الأسبوع القادم.",
+     "arti": "Para dokter akan mengunjungi sekolah-sekolah pekan depan.",
+     "suara": "6b8fc896945f.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "طَبِيبٌ",
+    "ar_no_harakat": "طبيب",
+    "arti": "dokter",
+    "akar": "طبب",
+    "suara": "0695f0f3810f.mp3"
+   },
+   {
+    "ar": "قَلْبٌ",
+    "ar_no_harakat": "قلب",
+    "arti": "jantung; hati",
+    "akar": "قلب",
+    "suara": "5bf7f07886ca.mp3"
+   },
+   {
+    "ar": "مُفِيدٌ",
+    "ar_no_harakat": "مفيد",
+    "arti": "bermanfaat",
+    "akar": "فيد",
+    "suara": "63134c371838.mp3"
+   },
+   {
+    "ar": "نَصَحَ",
+    "ar_no_harakat": "نصح",
+    "arti": "menasihati",
+    "akar": "نصح",
+    "suara": "ed197d338e56.mp3"
+   },
+   {
+    "ar": "نَوْمٌ",
+    "ar_no_harakat": "نوم",
+    "arti": "tidur",
+    "akar": "نوم",
+    "suara": "03c1a13da95a.mp3"
+   }
+  ]
+ },
+ {
+  "id": "lalu-lintas",
+  "level": "dasar",
+  "jenis": "Lalu Lintas",
+  "judul": {
+   "ar": "إِغْلَاقُ شَارِعِ النَّصْرِ ثَلَاثَةَ أَيَّامٍ",
+   "ar_no_harakat": "إغلاق شارع النصر ثلاثة أيام",
+   "arti": "Jalan An-Nashr ditutup tiga hari",
+   "suara": "c2ee3c694f20.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "أَعْلَنَتْ شُرْطَةُ الْمُرُورِ إِغْلَاقَ شَارِعِ النَّصْرِ مِنَ الْيَوْمِ إِلَى يَوْمِ الْخَمِيسِ.",
+     "ar_no_harakat": "أعلنت شرطة المرور إغلاق شارع النصر من اليوم إلى يوم الخميس.",
+     "arti": "Polisi lalu lintas mengumumkan penutupan Jalan An-Nashr dari hari ini sampai hari Kamis.",
+     "suara": "7b89fa3a0679.mp3"
+    },
+    {
+     "ar": "وَالسَّبَبُ هُوَ إِصْلَاحُ الطَّرِيقِ.",
+     "ar_no_harakat": "والسبب هو إصلاح الطريق.",
+     "arti": "Sebabnya adalah perbaikan jalan.",
+     "suara": "a182d6c29cba.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَسَتَسِيرُ الْحَافِلَاتُ فِي شَارِعِ الْمَطَارِ.",
+     "ar_no_harakat": "وستسير الحافلات في شارع المطار.",
+     "arti": "Bus-bus akan lewat Jalan Bandara.",
+     "suara": "97bcb8f42840.mp3"
+    },
+    {
+     "ar": "وَتَطْلُبُ الشُّرْطَةُ مِنَ السَّائِقِينَ الْخُرُوجَ مُبَكِّرًا.",
+     "ar_no_harakat": "وتطلب الشرطة من السائقين الخروج مبكرا.",
+     "arti": "Polisi meminta para pengemudi berangkat lebih awal.",
+     "suara": "d74e56d69665.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "أَعْلَنَ",
+    "ar_no_harakat": "أعلن",
+    "arti": "mengumumkan",
+    "akar": "علن",
+    "suara": "6480b9e43225.mp3"
+   },
+   {
+    "ar": "شُرْطَةٌ",
+    "ar_no_harakat": "شرطة",
+    "arti": "polisi",
+    "akar": "شرط",
+    "suara": "4a0e442430b4.mp3"
+   },
+   {
+    "ar": "طَرِيقٌ",
+    "ar_no_harakat": "طريق",
+    "arti": "jalan",
+    "akar": "طرق",
+    "suara": "ba6f825ddd71.mp3"
+   },
+   {
+    "ar": "حَافِلَةٌ",
+    "ar_no_harakat": "حافلة",
+    "arti": "bus",
+    "akar": "حفل",
+    "suara": "d79fd0842899.mp3"
+   },
+   {
+    "ar": "سَائِقٌ",
+    "ar_no_harakat": "سائق",
+    "arti": "pengemudi, sopir",
+    "akar": "سوق",
+    "suara": "ce1dbcba784c.mp3"
+   }
+  ]
+ },
+ {
+  "id": "kuliner",
+  "level": "dasar",
+  "jenis": "Kuliner",
+  "judul": {
+   "ar": "مِهْرَجَانُ الطَّعَامِ يَبْدَأُ يَوْمَ الْجُمُعَةِ",
+   "ar_no_harakat": "مهرجان الطعام يبدأ يوم الجمعة",
+   "arti": "Festival makanan dimulai hari Jumat",
+   "suara": "77f15d431909.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "يَبْدَأُ مِهْرَجَانُ الطَّعَامِ يَوْمَ الْجُمُعَةِ فِي الْحَدِيقَةِ الْكَبِيرَةِ.",
+     "ar_no_harakat": "يبدأ مهرجان الطعام يوم الجمعة في الحديقة الكبيرة.",
+     "arti": "Festival makanan dimulai hari Jumat di taman besar.",
+     "suara": "1f5f655efbcb.mp3"
+    },
+    {
+     "ar": "يُقَدِّمُ الطَّبَّاخُونَ أَطْبَاقًا مِنْ عَشْرِ دُوَلٍ.",
+     "ar_no_harakat": "يقدم الطباخون أطباقا من عشر دول.",
+     "arti": "Para juru masak menyajikan hidangan dari sepuluh negara.",
+     "suara": "ba0e0bf1fcdd.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَالدُّخُولُ مَجَّانِيٌّ لِلْأَطْفَالِ.",
+     "ar_no_harakat": "والدخول مجاني للأطفال.",
+     "arti": "Anak-anak masuk gratis.",
+     "suara": "402f356606fc.mp3"
+    },
+    {
+     "ar": "وَقَالَ طَبَّاخٌ مِنْ إِنْدُونِيسِيَا إِنَّهُ سَيُقَدِّمُ الْأَرُزَّ الْمَقْلِيَّ.",
+     "ar_no_harakat": "وقال طباخ من إندونيسيا إنه سيقدم الأرز المقلي.",
+     "arti": "Seorang juru masak dari Indonesia berkata bahwa ia akan menyajikan nasi goreng.",
+     "suara": "c5af7a9745ea.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "مِهْرَجَانٌ",
+    "ar_no_harakat": "مهرجان",
+    "arti": "festival",
+    "suara": "ef59707de6a7.mp3"
+   },
+   {
+    "ar": "طَعَامٌ",
+    "ar_no_harakat": "طعام",
+    "arti": "makanan",
+    "akar": "طعم",
+    "suara": "c0c6dea5f5c8.mp3"
+   },
+   {
+    "ar": "طَبَّاخٌ",
+    "ar_no_harakat": "طباخ",
+    "arti": "juru masak",
+    "akar": "طبخ",
+    "suara": "0284577955f1.mp3"
+   },
+   {
+    "ar": "طَبَقٌ",
+    "ar_no_harakat": "طبق",
+    "arti": "hidangan; piring",
+    "akar": "طبق",
+    "suara": "4cadde7ba0aa.mp3"
+   },
+   {
+    "ar": "مَجَّانِيٌّ",
+    "ar_no_harakat": "مجاني",
+    "arti": "gratis",
+    "akar": "مجن",
+    "suara": "dc0babc838b1.mp3"
+   }
+  ]
+ },
+ {
+  "id": "hewan",
+  "level": "dasar",
+  "jenis": "Dunia Hewan",
+  "judul": {
+   "ar": "وِلَادَةُ فِيلٍ صَغِيرٍ فِي حَدِيقَةِ الْحَيَوَانِ",
+   "ar_no_harakat": "ولادة فيل صغير في حديقة الحيوان",
+   "arti": "Seekor anak gajah lahir di kebun binatang",
+   "suara": "521afeff429f.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "وُلِدَ أَمْسِ فِيلٌ صَغِيرٌ فِي حَدِيقَةِ الْحَيَوَانِ.",
+     "ar_no_harakat": "ولد أمس فيل صغير في حديقة الحيوان.",
+     "arti": "Kemarin seekor anak gajah lahir di kebun binatang.",
+     "suara": "c84916066d26.mp3"
+    },
+    {
+     "ar": "وَزْنُهُ مِائَةُ كِيلُوغْرَامٍ، وَهُوَ بِصِحَّةٍ جَيِّدَةٍ.",
+     "ar_no_harakat": "وزنه مائة كيلوغرام، وهو بصحة جيدة.",
+     "arti": "Beratnya seratus kilogram, dan ia sehat.",
+     "suara": "50e5ddbe85b9.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَقَالَ الْحَارِسُ إِنَّ الْأُمَّ تُطْعِمُ صَغِيرَهَا وَتَحْمِيهِ.",
+     "ar_no_harakat": "وقال الحارس إن الأم تطعم صغيرها وتحميه.",
+     "arti": "Penjaga berkata bahwa sang induk memberi makan anaknya dan melindunginya.",
+     "suara": "9fd60e8a64cb.mp3"
+    },
+    {
+     "ar": "وَيُمْكِنُ لِلزُّوَّارِ رُؤْيَةُ الْفِيلِ بَعْدَ أُسْبُوعَيْنِ.",
+     "ar_no_harakat": "ويمكن للزوار رؤية الفيل بعد أسبوعين.",
+     "arti": "Pengunjung bisa melihat gajah itu dua pekan lagi.",
+     "suara": "ec7c53ee4aef.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "فِيلٌ",
+    "ar_no_harakat": "فيل",
+    "arti": "gajah",
+    "akar": "فيل",
+    "suara": "94d5c87f3a10.mp3"
+   },
+   {
+    "ar": "وُلِدَ",
+    "ar_no_harakat": "ولد",
+    "arti": "lahir, dilahirkan",
+    "akar": "ولد",
+    "suara": "2f1a9a396131.mp3"
+   },
+   {
+    "ar": "وَزْنٌ",
+    "ar_no_harakat": "وزن",
+    "arti": "berat",
+    "akar": "وزن",
+    "suara": "0616d4d25b9a.mp3"
+   },
+   {
+    "ar": "حَارِسٌ",
+    "ar_no_harakat": "حارس",
+    "arti": "penjaga",
+    "akar": "حرس",
+    "suara": "529c22bc2e92.mp3"
+   },
+   {
+    "ar": "زَائِرٌ",
+    "ar_no_harakat": "زائر",
+    "arti": "pengunjung",
+    "akar": "زور",
+    "suara": "e03d9e566f41.mp3"
+   }
+  ]
+ },
+ {
+  "id": "ekonomi",
+  "level": "menengah",
+  "jenis": "Ekonomi",
+  "judul": {
+   "ar": "اِنْخِفَاضُ أَسْعَارِ الْخُضَارِ فِي الْأَسْوَاقِ الْمَحَلِّيَّةِ",
+   "ar_no_harakat": "انخفاض أسعار الخضار في الأسواق المحلية",
+   "arti": "Harga sayur turun di pasar lokal",
+   "suara": "586bfca25c27.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "اِنْخَفَضَتْ أَسْعَارُ الْخُضَارِ فِي الْأَسْوَاقِ الْمَحَلِّيَّةِ بِنِسْبَةِ عَشَرَةٍ فِي الْمِائَةِ خِلَالَ هَذَا الشَّهْرِ.",
+     "ar_no_harakat": "انخفضت أسعار الخضار في الأسواق المحلية بنسبة عشرة في المائة خلال هذا الشهر.",
+     "arti": "Harga sayur di pasar lokal turun sepuluh persen selama bulan ini.",
+     "suara": "4059784a5c6a.mp3"
+    },
+    {
+     "ar": "وَأَرْجَعَ التُّجَّارُ ذَلِكَ إِلَى زِيَادَةِ الْإِنْتَاجِ وَتَحَسُّنِ الطَّقْسِ.",
+     "ar_no_harakat": "وأرجع التجار ذلك إلى زيادة الإنتاج وتحسن الطقس.",
+     "arti": "Para pedagang menyebut penyebabnya adalah naiknya produksi dan membaiknya cuaca.",
+     "suara": "cc0f30551fbd.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَقَالَ وَزِيرُ التِّجَارَةِ إِنَّ الْحُكُومَةَ تُرَاقِبُ الْأَسْوَاقَ يَوْمِيًّا.",
+     "ar_no_harakat": "وقال وزير التجارة إن الحكومة تراقب الأسواق يوميا.",
+     "arti": "Menteri Perdagangan mengatakan pemerintah memantau pasar setiap hari.",
+     "suara": "a77728566270.mp3"
+    },
+    {
+     "ar": "وَأَضَافَ أَنَّ الْمَخْزُونَ يَكْفِي حَاجَةَ السُّكَّانِ حَتَّى نِهَايَةِ الْعَامِ.",
+     "ar_no_harakat": "وأضاف أن المخزون يكفي حاجة السكان حتى نهاية العام.",
+     "arti": "Ia menambahkan bahwa persediaan cukup untuk kebutuhan penduduk sampai akhir tahun.",
+     "suara": "21559c67cd0c.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَرَحَّبَ الْمُسْتَهْلِكُونَ بِهَذَا الِانْخِفَاضِ بَعْدَ أَشْهُرٍ مِنَ الْغَلَاءِ.",
+     "ar_no_harakat": "ورحب المستهلكون بهذا الانخفاض بعد أشهر من الغلاء.",
+     "arti": "Para konsumen menyambut baik penurunan ini setelah berbulan-bulan harga mahal.",
+     "suara": "62f718835f43.mp3"
+    },
+    {
+     "ar": "لَكِنَّ بَعْضَ الْمُزَارِعِينَ يَخْشَوْنَ تَرَاجُعَ أَرْبَاحِهِمْ.",
+     "ar_no_harakat": "لكن بعض المزارعين يخشون تراجع أرباحهم.",
+     "arti": "Namun, sebagian petani khawatir keuntungan mereka menurun.",
+     "suara": "2d8902266dfa.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "اِنْخَفَضَ",
+    "ar_no_harakat": "انخفض",
+    "arti": "turun, menurun",
+    "akar": "خفض",
+    "suara": "6b556c439548.mp3"
+   },
+   {
+    "ar": "سِعْرٌ",
+    "ar_no_harakat": "سعر",
+    "arti": "harga",
+    "akar": "سعر",
+    "suara": "4395750e6c57.mp3"
+   },
+   {
+    "ar": "تَاجِرٌ",
+    "ar_no_harakat": "تاجر",
+    "arti": "pedagang",
+    "akar": "تجر",
+    "suara": "fc4ef479c13f.mp3"
+   },
+   {
+    "ar": "مَخْزُونٌ",
+    "ar_no_harakat": "مخزون",
+    "arti": "persediaan, stok",
+    "akar": "خزن",
+    "suara": "44b5f5db27e2.mp3"
+   },
+   {
+    "ar": "رِبْحٌ",
+    "ar_no_harakat": "ربح",
+    "arti": "keuntungan, laba",
+    "akar": "ربح",
+    "suara": "7bbf5348d51b.mp3"
+   }
+  ]
+ },
+ {
+  "id": "pariwisata",
+  "level": "menengah",
+  "jenis": "Pariwisata",
+  "judul": {
+   "ar": "الْجَزِيرَةُ الْخَضْرَاءُ تَسْتَقْبِلُ مِلْيُونَ سَائِحٍ",
+   "ar_no_harakat": "الجزيرة الخضراء تستقبل مليون سائح",
+   "arti": "Pulau Hijau menyambut satu juta wisatawan",
+   "suara": "232073056306.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "اِسْتَقْبَلَتِ الْجَزِيرَةُ الْخَضْرَاءُ مِلْيُونَ سَائِحٍ مُنْذُ بِدَايَةِ الْعَامِ.",
+     "ar_no_harakat": "استقبلت الجزيرة الخضراء مليون سائح منذ بداية العام.",
+     "arti": "Pulau Hijau telah menyambut satu juta wisatawan sejak awal tahun.",
+     "suara": "dbfbd875f044.mp3"
+    },
+    {
+     "ar": "وَهَذَا أَكْبَرُ عَدَدٍ فِي تَارِيخِ الْجَزِيرَةِ.",
+     "ar_no_harakat": "وهذا أكبر عدد في تاريخ الجزيرة.",
+     "arti": "Ini jumlah terbesar dalam sejarah pulau itu.",
+     "suara": "4da68df5f927.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَأَوْضَحَتْ هَيْئَةُ السِّيَاحَةِ أَنَّ مُعْظَمَ الزُّوَّارِ جَاؤُوا لِمُشَاهَدَةِ الشَّوَاطِئِ وَالْقِلَاعِ الْقَدِيمَةِ.",
+     "ar_no_harakat": "وأوضحت هيئة السياحة أن معظم الزوار جاؤوا لمشاهدة الشواطئ والقلاع القديمة.",
+     "arti": "Badan pariwisata menjelaskan bahwa kebanyakan pengunjung datang untuk melihat pantai dan benteng-benteng tua.",
+     "suara": "1aece2e4eb5c.mp3"
+    },
+    {
+     "ar": "وَتَعْمَلُ الْفَنَادِقُ الْآنَ بِكَامِلِ طَاقَتِهَا.",
+     "ar_no_harakat": "وتعمل الفنادق الآن بكامل طاقتها.",
+     "arti": "Hotel-hotel kini beroperasi dengan kapasitas penuh.",
+     "suara": "e0e5a97ebaa5.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَتُخَطِّطُ الْهَيْئَةُ لِبِنَاءِ مَطَارٍ جَدِيدٍ خِلَالَ ثَلَاثِ سَنَوَاتٍ.",
+     "ar_no_harakat": "وتخطط الهيئة لبناء مطار جديد خلال ثلاث سنوات.",
+     "arti": "Badan itu berencana membangun bandara baru dalam tiga tahun.",
+     "suara": "affb670a5a90.mp3"
+    },
+    {
+     "ar": "وَفِي الْوَقْتِ نَفْسِهِ، تُرِيدُ حِمَايَةَ الشَّوَاطِئِ مِنَ التَّلَوُّثِ.",
+     "ar_no_harakat": "وفي الوقت نفسه، تريد حماية الشواطئ من التلوث.",
+     "arti": "Pada saat yang sama, badan itu ingin melindungi pantai dari pencemaran.",
+     "suara": "0cf8f04859f9.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "سَائِحٌ",
+    "ar_no_harakat": "سائح",
+    "arti": "wisatawan",
+    "akar": "سيح",
+    "suara": "27e9cdc8d425.mp3"
+   },
+   {
+    "ar": "اِسْتَقْبَلَ",
+    "ar_no_harakat": "استقبل",
+    "arti": "menyambut, menerima",
+    "akar": "قبل",
+    "suara": "d4e886009e66.mp3"
+   },
+   {
+    "ar": "شَاطِئٌ",
+    "ar_no_harakat": "شاطئ",
+    "arti": "pantai",
+    "akar": "شطأ",
+    "suara": "4d753b258300.mp3"
+   },
+   {
+    "ar": "قَلْعَةٌ",
+    "ar_no_harakat": "قلعة",
+    "arti": "benteng",
+    "akar": "قلع",
+    "suara": "836c6d29a87b.mp3"
+   },
+   {
+    "ar": "فُنْدُقٌ",
+    "ar_no_harakat": "فندق",
+    "arti": "hotel",
+    "akar": "فندق",
+    "suara": "a4cfa534d966.mp3"
+   }
+  ]
+ },
+ {
+  "id": "teknologi",
+  "level": "menengah",
+  "jenis": "Teknologi",
+  "judul": {
+   "ar": "تَطْبِيقٌ جَدِيدٌ يُسَاعِدُ الْمَكْفُوفِينَ عَلَى الْقِرَاءَةِ",
+   "ar_no_harakat": "تطبيق جديد يساعد المكفوفين على القراءة",
+   "arti": "Aplikasi baru membantu tunanetra membaca",
+   "suara": "0a094883decf.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "أَطْلَقَتْ شَرِكَةٌ نَاشِئَةٌ تَطْبِيقًا يُسَاعِدُ الْمَكْفُوفِينَ عَلَى قِرَاءَةِ اللَّافِتَاتِ وَالْكُتُبِ.",
+     "ar_no_harakat": "أطلقت شركة ناشئة تطبيقا يساعد المكفوفين على قراءة اللافتات والكتب.",
+     "arti": "Sebuah perusahaan rintisan meluncurkan aplikasi yang membantu tunanetra membaca papan petunjuk dan buku.",
+     "suara": "35531fed5f28.mp3"
+    },
+    {
+     "ar": "وَيَسْتَخْدِمُ التَّطْبِيقُ كَامِيرَا الْهَاتِفِ ثُمَّ يُحَوِّلُ النَّصَّ إِلَى صَوْتٍ.",
+     "ar_no_harakat": "ويستخدم التطبيق كاميرا الهاتف ثم يحول النص إلى صوت.",
+     "arti": "Aplikasi itu memakai kamera ponsel, lalu mengubah teks menjadi suara.",
+     "suara": "bc8cebbed55e.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَقَالَتْ مُدِيرَةُ الشَّرِكَةِ إِنَّ الْفَرِيقَ عَمِلَ عَلَى الْمَشْرُوعِ عَامَيْنِ كَامِلَيْنِ.",
+     "ar_no_harakat": "وقالت مديرة الشركة إن الفريق عمل على المشروع عامين كاملين.",
+     "arti": "Direktur perusahaan itu mengatakan timnya mengerjakan proyek ini dua tahun penuh.",
+     "suara": "4eec2ef21238.mp3"
+    },
+    {
+     "ar": "وَجَرَّبَهُ أَكْثَرُ مِنْ مِائَتَيْ شَخْصٍ قَبْلَ إِطْلَاقِهِ.",
+     "ar_no_harakat": "وجربه أكثر من مائتي شخص قبل إطلاقه.",
+     "arti": "Lebih dari dua ratus orang mencobanya sebelum diluncurkan.",
+     "suara": "e5bb51ebf153.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَيَعْمَلُ التَّطْبِيقُ بِسِتِّ لُغَاتٍ مِنْ بَيْنِهَا الْعَرَبِيَّةُ وَالْإِنْدُونِيسِيَّةُ.",
+     "ar_no_harakat": "ويعمل التطبيق بست لغات من بينها العربية والإندونيسية.",
+     "arti": "Aplikasi itu tersedia dalam enam bahasa, di antaranya bahasa Arab dan Indonesia.",
+     "suara": "fa26d02c54f0.mp3"
+    },
+    {
+     "ar": "وَتَأْمُلُ الشَّرِكَةُ أَنْ تُضِيفَ لُغَاتٍ أُخْرَى فِي الْعَامِ الْمُقْبِلِ.",
+     "ar_no_harakat": "وتأمل الشركة أن تضيف لغات أخرى في العام المقبل.",
+     "arti": "Perusahaan berharap bisa menambah bahasa lain tahun depan.",
+     "suara": "9e468037b5b8.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "تَطْبِيقٌ",
+    "ar_no_harakat": "تطبيق",
+    "arti": "aplikasi; penerapan",
+    "akar": "طبق",
+    "suara": "30f1f7bf0c20.mp3"
+   },
+   {
+    "ar": "أَطْلَقَ",
+    "ar_no_harakat": "أطلق",
+    "arti": "meluncurkan; melepaskan",
+    "akar": "طلق",
+    "suara": "a6a241f4de37.mp3"
+   },
+   {
+    "ar": "حَوَّلَ",
+    "ar_no_harakat": "حول",
+    "arti": "mengubah",
+    "akar": "حول",
+    "suara": "9bd286e7ccae.mp3"
+   },
+   {
+    "ar": "مَكْفُوفٌ",
+    "ar_no_harakat": "مكفوف",
+    "arti": "tunanetra",
+    "akar": "كفف",
+    "suara": "0db817d589e7.mp3"
+   },
+   {
+    "ar": "مَشْرُوعٌ",
+    "ar_no_harakat": "مشروع",
+    "arti": "proyek",
+    "akar": "شرع",
+    "suara": "49725a44317a.mp3"
+   }
+  ]
+ },
+ {
+  "id": "budaya",
+  "level": "menengah",
+  "jenis": "Budaya",
+  "judul": {
+   "ar": "اِفْتِتَاحُ مَعْرِضِ الْكِتَابِ بِمُشَارَكَةِ ثَلَاثِينَ دَوْلَةً",
+   "ar_no_harakat": "افتتاح معرض الكتاب بمشاركة ثلاثين دولة",
+   "arti": "Pameran buku dibuka dengan peserta dari tiga puluh negara",
+   "suara": "8831cf4da13b.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "اُفْتُتِحَ مَسَاءَ أَمْسِ مَعْرِضُ الْكِتَابِ الدُّوَلِيُّ بِمُشَارَكَةِ ثَلَاثِينَ دَوْلَةً.",
+     "ar_no_harakat": "افتتح مساء أمس معرض الكتاب الدولي بمشاركة ثلاثين دولة.",
+     "arti": "Pameran buku internasional dibuka kemarin petang dengan diikuti tiga puluh negara.",
+     "suara": "21ba1d20017d.mp3"
+    },
+    {
+     "ar": "وَيَسْتَمِرُّ الْمَعْرِضُ عَشَرَةَ أَيَّامٍ.",
+     "ar_no_harakat": "ويستمر المعرض عشرة أيام.",
+     "arti": "Pameran berlangsung sepuluh hari.",
+     "suara": "b5f78e7f5a95.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَيَضُمُّ الْمَعْرِضُ أَكْثَرَ مِنْ مِائَةِ أَلْفِ كِتَابٍ فِي الْأَدَبِ وَالتَّارِيخِ وَالْعُلُومِ.",
+     "ar_no_harakat": "ويضم المعرض أكثر من مائة ألف كتاب في الأدب والتاريخ والعلوم.",
+     "arti": "Pameran ini memuat lebih dari seratus ribu buku sastra, sejarah, dan ilmu pengetahuan.",
+     "suara": "ce37d2e266dc.mp3"
+    },
+    {
+     "ar": "وَخُصِّصَتْ قَاعَةٌ كَامِلَةٌ لِكُتُبِ الْأَطْفَالِ.",
+     "ar_no_harakat": "وخصصت قاعة كاملة لكتب الأطفال.",
+     "arti": "Satu aula penuh dikhususkan untuk buku anak-anak.",
+     "suara": "5466a0c69f4b.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَيَلْتَقِي الْقُرَّاءُ كُلَّ مَسَاءٍ بِكَاتِبٍ مَعْرُوفٍ.",
+     "ar_no_harakat": "ويلتقي القراء كل مساء بكاتب معروف.",
+     "arti": "Setiap petang para pembaca bertemu dengan seorang penulis terkenal.",
+     "suara": "6fd6b9b2a96c.mp3"
+    },
+    {
+     "ar": "وَقَالَ أَحَدُ النَّاشِرِينَ إِنَّ الْكِتَابَ الْوَرَقِيَّ مَا زَالَ مَحْبُوبًا.",
+     "ar_no_harakat": "وقال أحد الناشرين إن الكتاب الورقي ما زال محبوبا.",
+     "arti": "Salah seorang penerbit mengatakan buku cetak masih disukai.",
+     "suara": "05a6377d781a.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "مَعْرِضٌ",
+    "ar_no_harakat": "معرض",
+    "arti": "pameran",
+    "akar": "عرض",
+    "suara": "823984bb6696.mp3"
+   },
+   {
+    "ar": "مُشَارَكَةٌ",
+    "ar_no_harakat": "مشاركة",
+    "arti": "keikutsertaan",
+    "akar": "شرك",
+    "suara": "78d51ba338c9.mp3"
+   },
+   {
+    "ar": "قَاعَةٌ",
+    "ar_no_harakat": "قاعة",
+    "arti": "aula, ruang besar",
+    "akar": "قوع",
+    "suara": "5ba7754b8c88.mp3"
+   },
+   {
+    "ar": "نَاشِرٌ",
+    "ar_no_harakat": "ناشر",
+    "arti": "penerbit",
+    "akar": "نشر",
+    "suara": "47c539780529.mp3"
+   },
+   {
+    "ar": "أَدَبٌ",
+    "ar_no_harakat": "أدب",
+    "arti": "sastra; sopan santun",
+    "akar": "أدب",
+    "suara": "27311e7da143.mp3"
+   }
+  ]
+ },
+ {
+  "id": "lingkungan",
+  "level": "menengah",
+  "jenis": "Lingkungan",
+  "judul": {
+   "ar": "حَمْلَةٌ لِزِرَاعَةِ عَشَرَةِ آلَافِ شَجَرَةٍ",
+   "ar_no_harakat": "حملة لزراعة عشرة آلاف شجرة",
+   "arti": "Gerakan menanam sepuluh ribu pohon",
+   "suara": "b48fc8ea8011.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "بَدَأَ مُتَطَوِّعُونَ حَمْلَةً لِزِرَاعَةِ عَشَرَةِ آلَافِ شَجَرَةٍ حَوْلَ الْمَدِينَةِ.",
+     "ar_no_harakat": "بدأ متطوعون حملة لزراعة عشرة آلاف شجرة حول المدينة.",
+     "arti": "Para relawan memulai gerakan menanam sepuluh ribu pohon di sekeliling kota.",
+     "suara": "74ad600c2789.mp3"
+    },
+    {
+     "ar": "وَتَهْدِفُ الْحَمْلَةُ إِلَى تَنْقِيَةِ الْهَوَاءِ وَتَخْفِيفِ الْحَرَارَةِ.",
+     "ar_no_harakat": "وتهدف الحملة إلى تنقية الهواء وتخفيف الحرارة.",
+     "arti": "Gerakan itu bertujuan membersihkan udara dan mengurangi panas.",
+     "suara": "9b7b8666b7a9.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَيُشَارِكُ فِي الْعَمَلِ طُلَّابُ الْجَامِعَاتِ وَسُكَّانُ الْأَحْيَاءِ الْقَرِيبَةِ.",
+     "ar_no_harakat": "ويشارك في العمل طلاب الجامعات وسكان الأحياء القريبة.",
+     "arti": "Mahasiswa dan warga kampung sekitar ikut bekerja.",
+     "suara": "acdb581af45a.mp3"
+    },
+    {
+     "ar": "وَقَدَّمَتِ الْبَلَدِيَّةُ الشَّتَلَاتِ وَالْمَاءَ مَجَّانًا.",
+     "ar_no_harakat": "وقدمت البلدية الشتلات والماء مجانا.",
+     "arti": "Pemerintah kota menyediakan bibit dan air secara gratis.",
+     "suara": "fadf31dd9698.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَحَذَّرَ خَبِيرٌ بِيئِيٌّ مِنْ أَنَّ الزِّرَاعَةَ وَحْدَهَا لَا تَكْفِي.",
+     "ar_no_harakat": "وحذر خبير بيئي من أن الزراعة وحدها لا تكفي.",
+     "arti": "Seorang pakar lingkungan mengingatkan bahwa menanam saja tidak cukup.",
+     "suara": "659fe408e8fa.mp3"
+    },
+    {
+     "ar": "وَدَعَا إِلَى تَقْلِيلِ اسْتِخْدَامِ الْبِلَاسْتِيكِ وَالسَّيَّارَاتِ.",
+     "ar_no_harakat": "ودعا إلى تقليل استخدام البلاستيك والسيارات.",
+     "arti": "Ia menyerukan agar pemakaian plastik dan mobil dikurangi.",
+     "suara": "203faa4df3c6.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "حَمْلَةٌ",
+    "ar_no_harakat": "حملة",
+    "arti": "gerakan, kampanye",
+    "akar": "حمل",
+    "suara": "028a26c2701c.mp3"
+   },
+   {
+    "ar": "مُتَطَوِّعٌ",
+    "ar_no_harakat": "متطوع",
+    "arti": "relawan",
+    "akar": "طوع",
+    "suara": "7bc67052b6cd.mp3"
+   },
+   {
+    "ar": "زِرَاعَةٌ",
+    "ar_no_harakat": "زراعة",
+    "arti": "penanaman; pertanian",
+    "akar": "زرع",
+    "suara": "2b6c00da921d.mp3"
+   },
+   {
+    "ar": "هَوَاءٌ",
+    "ar_no_harakat": "هواء",
+    "arti": "udara",
+    "akar": "هوي",
+    "suara": "541ead6bc068.mp3"
+   },
+   {
+    "ar": "حَذَّرَ",
+    "ar_no_harakat": "حذر",
+    "arti": "memperingatkan",
+    "akar": "حذر",
+    "suara": "90f048b32277.mp3"
+   }
+  ]
+ },
+ {
+  "id": "agama",
+  "level": "menengah",
+  "jenis": "Agama",
+  "judul": {
+   "ar": "وُصُولُ أُولَى رِحْلَاتِ الْحُجَّاجِ إِلَى الْمَطَارِ",
+   "ar_no_harakat": "وصول أولى رحلات الحجاج إلى المطار",
+   "arti": "Rombongan pertama jemaah haji tiba di bandara",
+   "suara": "0aa4eb1dcb91.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "وَصَلَتْ صَبَاحَ الْيَوْمِ أُولَى رِحْلَاتِ الْحُجَّاجِ إِلَى الْمَطَارِ.",
+     "ar_no_harakat": "وصلت صباح اليوم أولى رحلات الحجاج إلى المطار.",
+     "arti": "Pagi ini penerbangan pertama jemaah haji tiba di bandara.",
+     "suara": "d5a7becf1dde.mp3"
+    },
+    {
+     "ar": "وَاسْتَقْبَلَهُمُ الْمَسْؤُولُونَ بِالْوُرُودِ وَالْمَاءِ.",
+     "ar_no_harakat": "واستقبلهم المسؤولون بالورود والماء.",
+     "arti": "Para pejabat menyambut mereka dengan bunga mawar dan air.",
+     "suara": "9c1665edd319.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَأَكَّدَتْ وِزَارَةُ الْحَجِّ أَنَّ الْخِدْمَاتِ الصِّحِّيَّةَ جَاهِزَةٌ عَلَى مَدَارِ السَّاعَةِ.",
+     "ar_no_harakat": "وأكدت وزارة الحج أن الخدمات الصحية جاهزة على مدار الساعة.",
+     "arti": "Kementerian Haji menegaskan bahwa layanan kesehatan siap dua puluh empat jam.",
+     "suara": "4ebaca3e725e.mp3"
+    },
+    {
+     "ar": "وَوَزَّعَتْ كُتَيِّبَاتٍ إِرْشَادِيَّةً بِعِدَّةِ لُغَاتٍ.",
+     "ar_no_harakat": "ووزعت كتيبات إرشادية بعدة لغات.",
+     "arti": "Kementerian juga membagikan buku panduan dalam beberapa bahasa.",
+     "suara": "fdd2790ca9ed.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَقَالَ حَاجٌّ فِي السَّبْعِينَ مِنْ عُمْرِهِ إِنَّهُ انْتَظَرَ هَذِهِ الرِّحْلَةَ عِشْرِينَ عَامًا.",
+     "ar_no_harakat": "وقال حاج في السبعين من عمره إنه انتظر هذه الرحلة عشرين عاما.",
+     "arti": "Seorang jemaah haji berusia tujuh puluhan berkata bahwa ia menunggu perjalanan ini dua puluh tahun.",
+     "suara": "a56ab48d0a25.mp3"
+    },
+    {
+     "ar": "وَدَعَا اللَّهَ أَنْ يَتَقَبَّلَ مِنَ الْجَمِيعِ.",
+     "ar_no_harakat": "ودعا الله أن يتقبل من الجميع.",
+     "arti": "Ia berdoa kepada Allah agar menerima ibadah semuanya.",
+     "suara": "88f58c799e08.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "حَاجٌّ",
+    "ar_no_harakat": "حاج",
+    "arti": "jemaah haji",
+    "akar": "حجج",
+    "suara": "cbfaaf7d87d2.mp3"
+   },
+   {
+    "ar": "رِحْلَةٌ",
+    "ar_no_harakat": "رحلة",
+    "arti": "perjalanan; penerbangan",
+    "akar": "رحل",
+    "suara": "8ae1ab3f7f01.mp3"
+   },
+   {
+    "ar": "مَسْؤُولٌ",
+    "ar_no_harakat": "مسؤول",
+    "arti": "pejabat; yang bertanggung jawab",
+    "akar": "سأل",
+    "suara": "d81a11228483.mp3"
+   },
+   {
+    "ar": "خِدْمَةٌ",
+    "ar_no_harakat": "خدمة",
+    "arti": "layanan",
+    "akar": "خدم",
+    "suara": "a1e4a8dd0acc.mp3"
+   },
+   {
+    "ar": "وَزَّعَ",
+    "ar_no_harakat": "وزع",
+    "arti": "membagikan",
+    "akar": "وزع",
+    "suara": "85b60148db9b.mp3"
+   }
+  ]
+ },
+ {
+  "id": "pertanian",
+  "level": "menengah",
+  "jenis": "Pertanian",
+  "judul": {
+   "ar": "مَوْسِمُ حَصَادِ التَّمْرِ يُبَشِّرُ بِالْخَيْرِ",
+   "ar_no_harakat": "موسم حصاد التمر يبشر بالخير",
+   "arti": "Musim panen kurma membawa kabar baik",
+   "suara": "8b96968e0f23.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "بَدَأَ الْمُزَارِعُونَ حَصَادَ التَّمْرِ فِي وَاحَةِ النَّخِيلِ.",
+     "ar_no_harakat": "بدأ المزارعون حصاد التمر في واحة النخيل.",
+     "arti": "Para petani mulai memanen kurma di oasis An-Nakhil.",
+     "suara": "f4ab53e0b8b2.mp3"
+    },
+    {
+     "ar": "وَيَتَوَقَّعُونَ إِنْتَاجًا أَكْبَرَ مِنَ الْعَامِ الْمَاضِي.",
+     "ar_no_harakat": "ويتوقعون إنتاجا أكبر من العام الماضي.",
+     "arti": "Mereka memperkirakan hasil yang lebih besar daripada tahun lalu.",
+     "suara": "9cc4502e3a93.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَسَاعَدَتْ طَرِيقَةُ الرَّيِّ الْحَدِيثَةُ عَلَى تَوْفِيرِ نِصْفِ كَمِّيَّةِ الْمَاءِ.",
+     "ar_no_harakat": "وساعدت طريقة الري الحديثة على توفير نصف كمية الماء.",
+     "arti": "Cara pengairan modern membantu menghemat separuh jumlah air.",
+     "suara": "007914396d90.mp3"
+    },
+    {
+     "ar": "كَمَا قَلَّ عَدَدُ الْآفَاتِ الَّتِي تُصِيبُ الْأَشْجَارَ.",
+     "ar_no_harakat": "كما قل عدد الآفات التي تصيب الأشجار.",
+     "arti": "Hama yang menyerang pohon juga berkurang.",
+     "suara": "ea73841441d6.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَسَيُصَدَّرُ جُزْءٌ مِنَ الْمَحْصُولِ إِلَى الْخَارِجِ.",
+     "ar_no_harakat": "وسيصدر جزء من المحصول إلى الخارج.",
+     "arti": "Sebagian hasil panen akan diekspor ke luar negeri.",
+     "suara": "1e23c4289c88.mp3"
+    },
+    {
+     "ar": "أَمَّا الْبَاقِي فَسَيُبَاعُ فِي الْأَسْوَاقِ الْمَحَلِّيَّةِ قَبْلَ شَهْرِ رَمَضَانَ.",
+     "ar_no_harakat": "أما الباقي فسيباع في الأسواق المحلية قبل شهر رمضان.",
+     "arti": "Sisanya akan dijual di pasar lokal sebelum bulan Ramadan.",
+     "suara": "8c64e021a0dd.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "مَوْسِمٌ",
+    "ar_no_harakat": "موسم",
+    "arti": "musim",
+    "akar": "وسم",
+    "suara": "b581d366321c.mp3"
+   },
+   {
+    "ar": "حَصَادٌ",
+    "ar_no_harakat": "حصاد",
+    "arti": "panen",
+    "akar": "حصد",
+    "suara": "ac0ca064fd63.mp3"
+   },
+   {
+    "ar": "تَمْرٌ",
+    "ar_no_harakat": "تمر",
+    "arti": "kurma",
+    "akar": "تمر",
+    "suara": "e3cc90fa8e19.mp3"
+   },
+   {
+    "ar": "رَيٌّ",
+    "ar_no_harakat": "ري",
+    "arti": "pengairan, irigasi",
+    "akar": "روي",
+    "suara": "a9496b03b094.mp3"
+   },
+   {
+    "ar": "مَحْصُولٌ",
+    "ar_no_harakat": "محصول",
+    "arti": "hasil panen",
+    "akar": "حصل",
+    "suara": "a603167bb307.mp3"
+   }
+  ]
+ },
+ {
+  "id": "politik",
+  "level": "mahir",
+  "jenis": "Politik",
+  "judul": {
+   "ar": "إِقْبَالٌ وَاسِعٌ عَلَى صَنَادِيقِ الِاقْتِرَاعِ فِي الِانْتِخَابَاتِ الْمَحَلِّيَّةِ",
+   "ar_no_harakat": "إقبال واسع على صناديق الاقتراع في الانتخابات المحلية",
+   "arti": "Warga berbondong-bondong ke kotak suara dalam pemilu daerah",
+   "suara": "dcec133010f8.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "أَدْلَى النَّاخِبُونَ بِأَصْوَاتِهِمْ أَمْسِ فِي الِانْتِخَابَاتِ الْمَحَلِّيَّةِ وَسْطَ إِقْبَالٍ وَاسِعٍ مُنْذُ سَاعَاتِ الصَّبَاحِ الْأُولَى.",
+     "ar_no_harakat": "أدلى الناخبون بأصواتهم أمس في الانتخابات المحلية وسط إقبال واسع منذ ساعات الصباح الأولى.",
+     "arti": "Para pemilih kemarin memberikan suara dalam pemilu daerah, dan tempat pemungutan suara ramai sejak pagi.",
+     "suara": "5a9ef548605d.mp3"
+    },
+    {
+     "ar": "وَذَكَرَتِ اللَّجْنَةُ الْعُلْيَا لِلِانْتِخَابَاتِ أَنَّ نِسْبَةَ الْمُشَارَكَةِ تَجَاوَزَتْ سَبْعِينَ فِي الْمِائَةِ.",
+     "ar_no_harakat": "وذكرت اللجنة العليا للانتخابات أن نسبة المشاركة تجاوزت سبعين في المائة.",
+     "arti": "Komisi Tinggi Pemilu menyebutkan tingkat partisipasi melampaui tujuh puluh persen.",
+     "suara": "5d1ac0648830.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَتَنَافَسَ فِي هَذِهِ الْجَوْلَةِ مَا يَزِيدُ عَلَى أَلْفِ مُرَشَّحٍ يُمَثِّلُونَ أَحْزَابًا مُخْتَلِفَةً.",
+     "ar_no_harakat": "وتنافس في هذه الجولة ما يزيد على ألف مرشح يمثلون أحزابا مختلفة.",
+     "arti": "Lebih dari seribu calon yang mewakili berbagai partai bersaing dalam putaran ini.",
+     "suara": "5a89dbf0ab39.mp3"
+    },
+    {
+     "ar": "وَتَصَدَّرَتْ مِلَفَّاتُ الْبَطَالَةِ وَالْإِسْكَانِ بَرَامِجَهُمُ الِانْتِخَابِيَّةَ.",
+     "ar_no_harakat": "وتصدرت ملفات البطالة والإسكان برامجهم الانتخابية.",
+     "arti": "Masalah pengangguran dan perumahan menjadi isu utama program pemilu mereka.",
+     "suara": "6c153b7d6b9b.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَأَشَادَ الْمُرَاقِبُونَ بِسَيْرِ الْعَمَلِيَّةِ، وَإِنْ سَجَّلُوا بَعْضَ الْمُخَالَفَاتِ الْمَحْدُودَةِ.",
+     "ar_no_harakat": "وأشاد المراقبون بسير العملية، وإن سجلوا بعض المخالفات المحدودة.",
+     "arti": "Para pengamat memuji jalannya proses itu, meskipun mereka mencatat beberapa pelanggaran kecil.",
+     "suara": "09d6f635d94f.mp3"
+    },
+    {
+     "ar": "وَأَكَّدَتِ اللَّجْنَةُ أَنَّهَا سَتَنْظُرُ فِي جَمِيعِ الشَّكَاوَى قَبْلَ اعْتِمَادِ النَّتَائِجِ.",
+     "ar_no_harakat": "وأكدت اللجنة أنها ستنظر في جميع الشكاوى قبل اعتماد النتائج.",
+     "arti": "Komisi menegaskan akan memeriksa semua pengaduan sebelum mengesahkan hasilnya.",
+     "suara": "b5e2ed1d2785.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَمِنَ الْمُقَرَّرِ أَنْ تُعْلَنَ النَّتَائِجُ النِّهَائِيَّةُ مَطْلَعَ الْأُسْبُوعِ الْمُقْبِلِ.",
+     "ar_no_harakat": "ومن المقرر أن تعلن النتائج النهائية مطلع الأسبوع المقبل.",
+     "arti": "Hasil akhir dijadwalkan diumumkan awal pekan depan.",
+     "suara": "4c67c463da97.mp3"
+    },
+    {
+     "ar": "وَيَرَى مُحَلِّلُونَ أَنَّ الْمَجَالِسَ الْجَدِيدَةَ سَتُوَاجِهُ تَحَدِّيَاتٍ مَالِيَّةً صَعْبَةً.",
+     "ar_no_harakat": "ويرى محللون أن المجالس الجديدة ستواجه تحديات مالية صعبة.",
+     "arti": "Para analis menilai dewan-dewan yang baru akan menghadapi tantangan keuangan yang berat.",
+     "suara": "996e779779de.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "نَاخِبٌ",
+    "ar_no_harakat": "ناخب",
+    "arti": "pemilih",
+    "akar": "نخب",
+    "suara": "2cd276b2e933.mp3"
+   },
+   {
+    "ar": "أَدْلَى بِصَوْتِهِ",
+    "ar_no_harakat": "أدلى بصوته",
+    "arti": "memberikan suaranya",
+    "akar": "دلو",
+    "suara": "bf58c1dda699.mp3"
+   },
+   {
+    "ar": "مُرَشَّحٌ",
+    "ar_no_harakat": "مرشح",
+    "arti": "calon, kandidat",
+    "akar": "رشح",
+    "suara": "3a8c882e233e.mp3"
+   },
+   {
+    "ar": "حِزْبٌ",
+    "ar_no_harakat": "حزب",
+    "arti": "partai",
+    "akar": "حزب",
+    "suara": "48999accfb08.mp3"
+   },
+   {
+    "ar": "مُرَاقِبٌ",
+    "ar_no_harakat": "مراقب",
+    "arti": "pengamat, pemantau",
+    "akar": "رقب",
+    "suara": "0f76983749a7.mp3"
+   },
+   {
+    "ar": "مِنَ الْمُقَرَّرِ أَنْ",
+    "ar_no_harakat": "من المقرر أن",
+    "arti": "dijadwalkan bahwa",
+    "akar": "قرر",
+    "suara": "9ea5cca6d59e.mp3"
+   }
+  ]
+ },
+ {
+  "id": "diplomasi",
+  "level": "mahir",
+  "jenis": "Diplomasi & Perdamaian",
+  "judul": {
+   "ar": "اِتِّفَاقٌ عَلَى وَقْفِ إِطْلَاقِ النَّارِ بَعْدَ مُفَاوَضَاتٍ طَوِيلَةٍ",
+   "ar_no_harakat": "اتفاق على وقف إطلاق النار بعد مفاوضات طويلة",
+   "arti": "Gencatan senjata disepakati setelah perundingan panjang",
+   "suara": "eefab6b81e9d.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "تَوَصَّلَ الطَّرَفَانِ الْمُتَنَازِعَانِ إِلَى اتِّفَاقٍ عَلَى وَقْفِ إِطْلَاقِ النَّارِ بَعْدَ مُفَاوَضَاتٍ اسْتَمَرَّتْ أُسْبُوعَيْنِ.",
+     "ar_no_harakat": "توصل الطرفان المتنازعان إلى اتفاق على وقف إطلاق النار بعد مفاوضات استمرت أسبوعين.",
+     "arti": "Kedua pihak yang bertikai mencapai kesepakatan gencatan senjata setelah perundingan selama dua pekan.",
+     "suara": "5eabbcbd3cde.mp3"
+    },
+    {
+     "ar": "وَمِنَ الْمُنْتَظَرِ أَنْ يَدْخُلَ الِاتِّفَاقُ حَيِّزَ التَّنْفِيذِ عِنْدَ مُنْتَصَفِ اللَّيْلِ.",
+     "ar_no_harakat": "ومن المنتظر أن يدخل الاتفاق حيز التنفيذ عند منتصف الليل.",
+     "arti": "Kesepakatan itu diharapkan mulai berlaku pada tengah malam.",
+     "suara": "b25618c70bee.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَيَنُصُّ الِاتِّفَاقُ عَلَى انْسِحَابِ الْقُوَّاتِ مِنَ الْمَنَاطِقِ الْحُدُودِيَّةِ وَتَبَادُلِ الْأَسْرَى.",
+     "ar_no_harakat": "وينص الاتفاق على انسحاب القوات من المناطق الحدودية وتبادل الأسرى.",
+     "arti": "Kesepakatan itu menetapkan penarikan pasukan dari wilayah perbatasan dan pertukaran tawanan.",
+     "suara": "45851c33083d.mp3"
+    },
+    {
+     "ar": "كَمَا يَسْمَحُ بِدُخُولِ الْمُسَاعَدَاتِ الْإِنْسَانِيَّةِ دُونَ قُيُودٍ.",
+     "ar_no_harakat": "كما يسمح بدخول المساعدات الإنسانية دون قيود.",
+     "arti": "Kesepakatan itu juga mengizinkan bantuan kemanusiaan masuk tanpa pembatasan.",
+     "suara": "505de3e55e21.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَوَصَفَ الْوَسِيطُ الدُّوَلِيُّ الِاتِّفَاقَ بِأَنَّهُ خُطْوَةٌ أُولَى نَحْوَ سَلَامٍ دَائِمٍ.",
+     "ar_no_harakat": "ووصف الوسيط الدولي الاتفاق بأنه خطوة أولى نحو سلام دائم.",
+     "arti": "Penengah internasional menyebut kesepakatan itu sebagai langkah pertama menuju perdamaian abadi.",
+     "suara": "f853cd482734.mp3"
+    },
+    {
+     "ar": "غَيْرَ أَنَّهُ حَذَّرَ مِنْ أَنَّ أَيَّ خَرْقٍ قَدْ يُعِيدُ الْأَزْمَةَ إِلَى نُقْطَةِ الْبِدَايَةِ.",
+     "ar_no_harakat": "غير أنه حذر من أن أي خرق قد يعيد الأزمة إلى نقطة البداية.",
+     "arti": "Namun, ia mengingatkan bahwa pelanggaran apa pun bisa mengembalikan krisis ke titik awal.",
+     "suara": "8ddfff99dd08.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَرَحَّبَتْ عِدَّةُ عَوَاصِمَ بِالْإِعْلَانِ، وَدَعَتْ إِلَى اسْتِئْنَافِ الْحِوَارِ السِّيَاسِيِّ.",
+     "ar_no_harakat": "ورحبت عدة عواصم بالإعلان، ودعت إلى استئناف الحوار السياسي.",
+     "arti": "Beberapa ibu kota menyambut baik pengumuman itu dan menyerukan agar dialog politik dilanjutkan.",
+     "suara": "7bf0819bb07b.mp3"
+    },
+    {
+     "ar": "وَيَأْمُلُ النَّازِحُونَ أَنْ يَعُودُوا إِلَى بُيُوتِهِمْ قَبْلَ حُلُولِ الشِّتَاءِ.",
+     "ar_no_harakat": "ويأمل النازحون أن يعودوا إلى بيوتهم قبل حلول الشتاء.",
+     "arti": "Para pengungsi berharap bisa pulang ke rumah sebelum musim dingin tiba.",
+     "suara": "d5e1871b4193.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "وَقْفُ إِطْلَاقِ النَّارِ",
+    "ar_no_harakat": "وقف إطلاق النار",
+    "arti": "gencatan senjata",
+    "suara": "d11b9133e885.mp3"
+   },
+   {
+    "ar": "مُفَاوَضَاتٌ",
+    "ar_no_harakat": "مفاوضات",
+    "arti": "perundingan",
+    "akar": "فوض",
+    "suara": "f5c4e7af284d.mp3"
+   },
+   {
+    "ar": "اِنْسِحَابٌ",
+    "ar_no_harakat": "انسحاب",
+    "arti": "penarikan diri",
+    "akar": "سحب",
+    "suara": "632ad81fb522.mp3"
+   },
+   {
+    "ar": "وَسِيطٌ",
+    "ar_no_harakat": "وسيط",
+    "arti": "penengah, mediator",
+    "akar": "وسط",
+    "suara": "f788d3d6ff2f.mp3"
+   },
+   {
+    "ar": "أَزْمَةٌ",
+    "ar_no_harakat": "أزمة",
+    "arti": "krisis",
+    "akar": "أزم",
+    "suara": "caf04dbe4793.mp3"
+   },
+   {
+    "ar": "نَازِحٌ",
+    "ar_no_harakat": "نازح",
+    "arti": "pengungsi (dalam negeri)",
+    "akar": "نزح",
+    "suara": "65fb87e9c4c0.mp3"
+   }
+  ]
+ },
+ {
+  "id": "hukum",
+  "level": "mahir",
+  "jenis": "Hukum & Kriminal",
+  "judul": {
+   "ar": "الْمَحْكَمَةُ تُدِينُ ثَلَاثَةَ مُتَّهَمِينَ فِي قَضِيَّةِ احْتِيَالٍ",
+   "ar_no_harakat": "المحكمة تدين ثلاثة متهمين في قضية احتيال",
+   "arti": "Pengadilan memvonis bersalah tiga terdakwa kasus penipuan",
+   "suara": "780e7403e29a.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "أَصْدَرَتِ الْمَحْكَمَةُ الْجِنَائِيَّةُ أَمْسِ حُكْمًا بِإِدَانَةِ ثَلَاثَةِ مُتَّهَمِينَ فِي قَضِيَّةِ احْتِيَالٍ إِلِكْتْرُونِيٍّ.",
+     "ar_no_harakat": "أصدرت المحكمة الجنائية أمس حكما بإدانة ثلاثة متهمين في قضية احتيال إلكتروني.",
+     "arti": "Pengadilan pidana kemarin memutuskan tiga terdakwa bersalah dalam kasus penipuan daring.",
+     "suara": "6b2ea65a8372.mp3"
+    },
+    {
+     "ar": "وَقَضَتْ بِسَجْنِهِمْ خَمْسَ سَنَوَاتٍ وَإِلْزَامِهِمْ بِرَدِّ الْأَمْوَالِ.",
+     "ar_no_harakat": "وقضت بسجنهم خمس سنوات وإلزامهم برد الأموال.",
+     "arti": "Pengadilan menghukum mereka lima tahun penjara dan mewajibkan mereka mengembalikan uang itu.",
+     "suara": "caf38b650033.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَبِحَسَبِ لَائِحَةِ الِاتِّهَامِ، أَنْشَأَ الْمُتَّهَمُونَ مَوَاقِعَ وَهْمِيَّةً تُشْبِهُ مَوَاقِعَ الْمَصَارِفِ.",
+     "ar_no_harakat": "وبحسب لائحة الاتهام، أنشأ المتهمون مواقع وهمية تشبه مواقع المصارف.",
+     "arti": "Menurut surat dakwaan, para terdakwa membuat situs palsu yang mirip situs bank.",
+     "suara": "9e82ef65bb1c.mp3"
+    },
+    {
+     "ar": "وَتَمَكَّنُوا بِذَلِكَ مِنَ الْحُصُولِ عَلَى بَيَانَاتِ مِئَاتِ الضَّحَايَا.",
+     "ar_no_harakat": "وتمكنوا بذلك من الحصول على بيانات مئات الضحايا.",
+     "arti": "Dengan cara itu mereka berhasil memperoleh data ratusan korban.",
+     "suara": "769b31353e5e.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَنَفَى مُحَامِي الدِّفَاعِ التُّهَمَ الْمُوَجَّهَةَ إِلَى مُوَكِّلِيهِ، وَأَعْلَنَ عَزْمَهُ عَلَى اسْتِئْنَافِ الْحُكْمِ.",
+     "ar_no_harakat": "ونفى محامي الدفاع التهم الموجهة إلى موكليه، وأعلن عزمه على استئناف الحكم.",
+     "arti": "Pengacara pembela membantah tuduhan terhadap para kliennya dan menyatakan akan mengajukan banding.",
+     "suara": "cdc4bd8d1a46.mp3"
+    },
+    {
+     "ar": "أَمَّا النِّيَابَةُ الْعَامَّةُ فَاعْتَبَرَتِ الْحُكْمَ رَادِعًا.",
+     "ar_no_harakat": "أما النيابة العامة فاعتبرت الحكم رادعا.",
+     "arti": "Adapun kejaksaan menilai putusan itu menimbulkan efek jera.",
+     "suara": "3cacafa95aa8.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَنَصَحَتِ الشُّرْطَةُ الْمُوَاطِنِينَ بِعَدَمِ مُشَارَكَةِ كَلِمَاتِ الْمُرُورِ مَعَ أَيِّ جِهَةٍ.",
+     "ar_no_harakat": "ونصحت الشرطة المواطنين بعدم مشاركة كلمات المرور مع أي جهة.",
+     "arti": "Polisi menasihati warga agar tidak membagikan kata sandi kepada pihak mana pun.",
+     "suara": "dab06d84ca1d.mp3"
+    },
+    {
+     "ar": "وَخَصَّصَتْ رَقْمًا مَجَّانِيًّا لِلْإِبْلَاغِ عَنْ حَالَاتِ الِاحْتِيَالِ.",
+     "ar_no_harakat": "وخصصت رقما مجانيا للإبلاغ عن حالات الاحتيال.",
+     "arti": "Polisi menyediakan nomor bebas pulsa untuk melaporkan kasus penipuan.",
+     "suara": "95871bfb4778.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "مَحْكَمَةٌ",
+    "ar_no_harakat": "محكمة",
+    "arti": "pengadilan",
+    "akar": "حكم",
+    "suara": "3f5986fa8f07.mp3"
+   },
+   {
+    "ar": "مُتَّهَمٌ",
+    "ar_no_harakat": "متهم",
+    "arti": "terdakwa, tertuduh",
+    "akar": "وهم",
+    "suara": "46441798fe9f.mp3"
+   },
+   {
+    "ar": "اِحْتِيَالٌ",
+    "ar_no_harakat": "احتيال",
+    "arti": "penipuan",
+    "akar": "حيل",
+    "suara": "04488ad71a73.mp3"
+   },
+   {
+    "ar": "مُحَامٍ",
+    "ar_no_harakat": "محام",
+    "arti": "pengacara",
+    "akar": "حمي",
+    "suara": "2c2351dc8208.mp3"
+   },
+   {
+    "ar": "ضَحِيَّةٌ",
+    "ar_no_harakat": "ضحية",
+    "arti": "korban",
+    "akar": "ضحي",
+    "suara": "ab55961fce23.mp3"
+   },
+   {
+    "ar": "كَلِمَةُ الْمُرُورِ",
+    "ar_no_harakat": "كلمة المرور",
+    "arti": "kata sandi",
+    "suara": "20af3ba9f943.mp3"
+   }
+  ]
+ },
+ {
+  "id": "bencana",
+  "level": "mahir",
+  "jenis": "Bencana & Kemanusiaan",
+  "judul": {
+   "ar": "فِرَقُ الْإِنْقَاذِ تُوَاصِلُ الْبَحْثَ عَنِ الْمَفْقُودِينَ بَعْدَ الْفَيَضَانَاتِ",
+   "ar_no_harakat": "فرق الإنقاذ تواصل البحث عن المفقودين بعد الفيضانات",
+   "arti": "Tim penyelamat terus mencari orang hilang setelah banjir",
+   "suara": "922213805e45.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "تُوَاصِلُ فِرَقُ الْإِنْقَاذِ عَمَلَهَا لِلْيَوْمِ الثَّالِثِ عَلَى التَّوَالِي بَحْثًا عَنْ مَفْقُودِينَ جَرَفَتْهُمُ الْفَيَضَانَاتُ.",
+     "ar_no_harakat": "تواصل فرق الإنقاذ عملها لليوم الثالث على التوالي بحثا عن مفقودين جرفتهم الفيضانات.",
+     "arti": "Tim penyelamat terus bekerja untuk hari ketiga berturut-turut, mencari orang-orang yang hanyut terbawa banjir.",
+     "suara": "92cff987fdc5.mp3"
+    },
+    {
+     "ar": "وَأَسْفَرَتِ الْكَارِثَةُ عَنْ إِصَابَةِ الْعَشَرَاتِ وَتَشْرِيدِ آلَافِ الْأُسَرِ.",
+     "ar_no_harakat": "وأسفرت الكارثة عن إصابة العشرات وتشريد آلاف الأسر.",
+     "arti": "Bencana itu mengakibatkan puluhan orang terluka dan ribuan keluarga kehilangan tempat tinggal.",
+     "suara": "8dceca81b4e2.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَأَعْلَنَتِ الْحُكُومَةُ حَالَةَ الطَّوَارِئِ فِي الْمُحَافَظَاتِ الْمُتَضَرِّرَةِ.",
+     "ar_no_harakat": "وأعلنت الحكومة حالة الطوارئ في المحافظات المتضررة.",
+     "arti": "Pemerintah mengumumkan keadaan darurat di provinsi-provinsi yang terdampak.",
+     "suara": "2dc6e97ece68.mp3"
+    },
+    {
+     "ar": "وَنُقِلَ السُّكَّانُ إِلَى مَرَاكِزِ إِيوَاءٍ مُؤَقَّتَةٍ مُجَهَّزَةٍ بِالْغِذَاءِ وَالدَّوَاءِ.",
+     "ar_no_harakat": "ونقل السكان إلى مراكز إيواء مؤقتة مجهزة بالغذاء والدواء.",
+     "arti": "Penduduk dipindahkan ke tempat penampungan sementara yang dilengkapi makanan dan obat.",
+     "suara": "5ac2a9566845.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَعَرْقَلَ انْقِطَاعُ الطُّرُقِ وُصُولَ الْإِمْدَادَاتِ إِلَى الْقُرَى الْجَبَلِيَّةِ.",
+     "ar_no_harakat": "وعرقل انقطاع الطرق وصول الإمدادات إلى القرى الجبلية.",
+     "arti": "Jalan yang terputus menghambat pasokan sampai ke desa-desa pegunungan.",
+     "suara": "108b6096ce7c.mp3"
+    },
+    {
+     "ar": "وَلِذَلِكَ لَجَأَتِ الْفِرَقُ إِلَى الْمِرْوَحِيَّاتِ لِإِيصَالِ الْمُسَاعَدَاتِ.",
+     "ar_no_harakat": "ولذلك لجأت الفرق إلى المروحيات لإيصال المساعدات.",
+     "arti": "Karena itu tim memakai helikopter untuk mengantarkan bantuan.",
+     "suara": "d244d6135407.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَنَاشَدَتِ الْمُنَظَّمَاتُ الْإِنْسَانِيَّةُ الْمُتَبَرِّعِينَ تَقْدِيمَ الدَّعْمِ الْعَاجِلِ.",
+     "ar_no_harakat": "وناشدت المنظمات الإنسانية المتبرعين تقديم الدعم العاجل.",
+     "arti": "Organisasi kemanusiaan mengimbau para donatur untuk segera memberikan dukungan.",
+     "suara": "efa303f7115d.mp3"
+    },
+    {
+     "ar": "وَيُرَجِّحُ الْخُبَرَاءُ أَنْ تَسْتَغْرِقَ إِعَادَةُ الْإِعْمَارِ عَامًا كَامِلًا.",
+     "ar_no_harakat": "ويرجح الخبراء أن تستغرق إعادة الإعمار عاما كاملا.",
+     "arti": "Para pakar memperkirakan pembangunan kembali memakan waktu satu tahun penuh.",
+     "suara": "5bf8606efbc1.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "إِنْقَاذٌ",
+    "ar_no_harakat": "إنقاذ",
+    "arti": "penyelamatan",
+    "akar": "نقذ",
+    "suara": "6bc27530c28d.mp3"
+   },
+   {
+    "ar": "فَيَضَانٌ",
+    "ar_no_harakat": "فيضان",
+    "arti": "banjir",
+    "akar": "فيض",
+    "suara": "48e9deeacc42.mp3"
+   },
+   {
+    "ar": "كَارِثَةٌ",
+    "ar_no_harakat": "كارثة",
+    "arti": "bencana",
+    "akar": "كرث",
+    "suara": "a76c51ead538.mp3"
+   },
+   {
+    "ar": "أَسْفَرَ عَنْ",
+    "ar_no_harakat": "أسفر عن",
+    "arti": "mengakibatkan",
+    "akar": "سفر",
+    "suara": "85a520119ae6.mp3"
+   },
+   {
+    "ar": "حَالَةُ الطَّوَارِئِ",
+    "ar_no_harakat": "حالة الطوارئ",
+    "arti": "keadaan darurat",
+    "suara": "d9b95d81c31b.mp3"
+   },
+   {
+    "ar": "مُتَضَرِّرٌ",
+    "ar_no_harakat": "متضرر",
+    "arti": "terdampak",
+    "akar": "ضرر",
+    "suara": "722a04d71feb.mp3"
+   }
+  ]
+ },
+ {
+  "id": "sains",
+  "level": "mahir",
+  "jenis": "Sains & Antariksa",
+  "judul": {
+   "ar": "قَمَرٌ صِنَاعِيٌّ جَدِيدٌ لِدِرَاسَةِ تَغَيُّرِ الْمُنَاخِ",
+   "ar_no_harakat": "قمر صناعي جديد لدراسة تغير المناخ",
+   "arti": "Satelit baru untuk meneliti perubahan iklim",
+   "suara": "cb8897da4274.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "أَطْلَقَتْ وَكَالَةُ الْفَضَاءِ قَمَرًا صِنَاعِيًّا جَدِيدًا مُخَصَّصًا لِدِرَاسَةِ تَغَيُّرِ الْمُنَاخِ.",
+     "ar_no_harakat": "أطلقت وكالة الفضاء قمرا صناعيا جديدا مخصصا لدراسة تغير المناخ.",
+     "arti": "Badan antariksa meluncurkan satelit baru yang dikhususkan untuk meneliti perubahan iklim.",
+     "suara": "06683020ff44.mp3"
+    },
+    {
+     "ar": "وَانْفَصَلَ الْقَمَرُ عَنِ الصَّارُوخِ بِنَجَاحٍ بَعْدَ نِصْفِ سَاعَةٍ مِنَ الْإِقْلَاعِ.",
+     "ar_no_harakat": "وانفصل القمر عن الصاروخ بنجاح بعد نصف ساعة من الإقلاع.",
+     "arti": "Satelit itu berhasil berpisah dari roket setengah jam setelah lepas landas.",
+     "suara": "a1325e13785a.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَسَيَدُورُ الْقَمَرُ حَوْلَ الْأَرْضِ خَمْسَ عَشْرَةَ مَرَّةً يَوْمِيًّا عَلَى ارْتِفَاعِ سِتِّمِائَةِ كِيلُومِتْرٍ.",
+     "ar_no_harakat": "وسيدور القمر حول الأرض خمس عشرة مرة يوميا على ارتفاع ستمائة كيلومتر.",
+     "arti": "Satelit itu akan mengelilingi bumi lima belas kali sehari pada ketinggian enam ratus kilometer.",
+     "suara": "c093840ac790.mp3"
+    },
+    {
+     "ar": "وَتَلْتَقِطُ أَجْهِزَتُهُ صُوَرًا دَقِيقَةً لِلْجَلِيدِ وَالْغَابَاتِ وَالْمُحِيطَاتِ.",
+     "ar_no_harakat": "وتلتقط أجهزته صورا دقيقة للجليد والغابات والمحيطات.",
+     "arti": "Alat-alatnya mengambil gambar rinci dari es, hutan, dan samudra.",
+     "suara": "95425da19db0.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَأَوْضَحَ رَئِيسُ الْفَرِيقِ الْعِلْمِيِّ أَنَّ الْبَيَانَاتِ سَتُتَاحُ لِلْبَاحِثِينَ فِي جَمِيعِ أَنْحَاءِ الْعَالَمِ.",
+     "ar_no_harakat": "وأوضح رئيس الفريق العلمي أن البيانات ستتاح للباحثين في جميع أنحاء العالم.",
+     "arti": "Ketua tim ilmiah menjelaskan bahwa datanya akan tersedia bagi para peneliti di seluruh dunia.",
+     "suara": "d4cb8e8e074f.mp3"
+    },
+    {
+     "ar": "وَأَعْرَبَ عَنْ أَمَلِهِ فِي أَنْ تُسَاعِدَ عَلَى التَّنَبُّؤِ بِمَوْجَاتِ الْجَفَافِ.",
+     "ar_no_harakat": "وأعرب عن أمله في أن تساعد على التنبؤ بموجات الجفاف.",
+     "arti": "Ia berharap data itu membantu memperkirakan datangnya kekeringan.",
+     "suara": "33cb49c90035.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "وَبَلَغَتْ تَكْلِفَةُ الْمَشْرُوعِ ثَلَاثَمِائَةِ مِلْيُونِ دُولَارٍ، بِتَمْوِيلٍ مِنْ خَمْسِ دُوَلٍ.",
+     "ar_no_harakat": "وبلغت تكلفة المشروع ثلاثمائة مليون دولار، بتمويل من خمس دول.",
+     "arti": "Biaya proyek ini mencapai tiga ratus juta dolar, didanai oleh lima negara.",
+     "suara": "eb745142a9f0.mp3"
+    },
+    {
+     "ar": "وَيُتَوَقَّعُ أَنْ يَسْتَمِرَّ الْقَمَرُ فِي الْعَمَلِ عَشْرَ سَنَوَاتٍ.",
+     "ar_no_harakat": "ويتوقع أن يستمر القمر في العمل عشر سنوات.",
+     "arti": "Satelit itu diperkirakan akan terus bekerja selama sepuluh tahun.",
+     "suara": "3a5ce71114e8.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "قَمَرٌ صِنَاعِيٌّ",
+    "ar_no_harakat": "قمر صناعي",
+    "arti": "satelit (harfiah: bulan buatan)",
+    "suara": "f654c2dd7104.mp3"
+   },
+   {
+    "ar": "فَضَاءٌ",
+    "ar_no_harakat": "فضاء",
+    "arti": "antariksa",
+    "akar": "فضو",
+    "suara": "61c041f719fc.mp3"
+   },
+   {
+    "ar": "مُنَاخٌ",
+    "ar_no_harakat": "مناخ",
+    "arti": "iklim",
+    "akar": "نوخ",
+    "suara": "f3611e029814.mp3"
+   },
+   {
+    "ar": "صَارُوخٌ",
+    "ar_no_harakat": "صاروخ",
+    "arti": "roket",
+    "suara": "b015b8fed98e.mp3"
+   },
+   {
+    "ar": "بَيَانَاتٌ",
+    "ar_no_harakat": "بيانات",
+    "arti": "data",
+    "akar": "بين",
+    "suara": "600e10995cd0.mp3"
+   },
+   {
+    "ar": "جَفَافٌ",
+    "ar_no_harakat": "جفاف",
+    "arti": "kekeringan",
+    "akar": "جفف",
+    "suara": "2e1172992401.mp3"
+   }
+  ]
+ },
+ {
+  "id": "opini",
+  "level": "mahir",
+  "jenis": "Opini",
+  "judul": {
+   "ar": "هَلْ تُغْنِي الشَّاشَةُ عَنِ الْمُعَلِّمِ؟",
+   "ar_no_harakat": "هل تغني الشاشة عن المعلم؟",
+   "arti": "Bisakah layar menggantikan guru?",
+   "suara": "8b40f9a14d7f.mp3"
+  },
+  "paragraf": [
+   [
+    {
+     "ar": "كَثُرَ الْحَدِيثُ فِي الْآوِنَةِ الْأَخِيرَةِ عَنِ التَّعْلِيمِ الرَّقْمِيِّ، حَتَّى ظَنَّ بَعْضُنَا أَنَّ الشَّاشَةَ سَتَحُلُّ مَحَلَّ الْمُعَلِّمِ.",
+     "ar_no_harakat": "كثر الحديث في الآونة الأخيرة عن التعليم الرقمي، حتى ظن بعضنا أن الشاشة ستحل محل المعلم.",
+     "arti": "Belakangan ini banyak orang membicarakan pendidikan digital, sampai-sampai sebagian dari kita mengira layar akan menggantikan guru.",
+     "suara": "ff41a2761fc0.mp3"
+    },
+    {
+     "ar": "وَفِي رَأْيِي أَنَّ هَذَا الظَّنَّ بَعِيدٌ عَنِ الْوَاقِعِ.",
+     "ar_no_harakat": "وفي رأيي أن هذا الظن بعيد عن الواقع.",
+     "arti": "Menurut saya, sangkaan ini jauh dari kenyataan.",
+     "suara": "6dc2cd867d99.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "لَا شَكَّ فِي أَنَّ التِّقْنِيَةَ قَرَّبَتِ الْمَعْلُومَةَ مِنَ الطَّالِبِ وَخَفَّضَتِ التَّكَالِيفَ.",
+     "ar_no_harakat": "لا شك في أن التقنية قربت المعلومة من الطالب وخفضت التكاليف.",
+     "arti": "Tidak diragukan bahwa teknologi mendekatkan informasi kepada murid dan menurunkan biaya.",
+     "suara": "6f84652b8c8f.mp3"
+    },
+    {
+     "ar": "بَيْدَ أَنَّ الْمَعْلُومَةَ شَيْءٌ، وَالتَّرْبِيَةَ شَيْءٌ آخَرُ.",
+     "ar_no_harakat": "بيد أن المعلومة شيء، والتربية شيء آخر.",
+     "arti": "Akan tetapi, informasi adalah satu hal, dan pendidikan adalah hal lain.",
+     "suara": "00f4b1244305.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "فَالْمُعَلِّمُ لَا يَنْقُلُ الدَّرْسَ فَحَسْبُ، بَلْ يُشَجِّعُ الْمُتَرَدِّدَ وَيُصْغِي إِلَى الْحَزِينِ.",
+     "ar_no_harakat": "فالمعلم لا ينقل الدرس فحسب، بل يشجع المتردد ويصغي إلى الحزين.",
+     "arti": "Guru tidak hanya menyampaikan pelajaran, tetapi juga menyemangati yang ragu dan mendengarkan yang sedih.",
+     "suara": "afb3cc89d10c.mp3"
+    },
+    {
+     "ar": "وَهَذَا مَا تَعْجِزُ عَنْهُ أَذْكَى الْبَرَامِجِ.",
+     "ar_no_harakat": "وهذا ما تعجز عنه أذكى البرامج.",
+     "arti": "Inilah yang tidak mampu dilakukan oleh program secerdas apa pun.",
+     "suara": "c510a0631fd8.mp3"
+    }
+   ],
+   [
+    {
+     "ar": "خُلَاصَةُ الْقَوْلِ إِنَّ السُّؤَالَ لَيْسَ أَيَّهُمَا نَخْتَارُ، بَلْ كَيْفَ نَجْمَعُ بَيْنَهُمَا.",
+     "ar_no_harakat": "خلاصة القول إن السؤال ليس أيهما نختار، بل كيف نجمع بينهما.",
+     "arti": "Ringkasnya, pertanyaannya bukan mana yang kita pilih, melainkan bagaimana kita menggabungkan keduanya.",
+     "suara": "9c20bb1d901d.mp3"
+    },
+    {
+     "ar": "وَمَنْ أَحْسَنَ الْجَمْعَ بَيْنَهُمَا فَقَدْ كَسِبَ الْمُسْتَقْبَلَ.",
+     "ar_no_harakat": "ومن أحسن الجمع بينهما فقد كسب المستقبل.",
+     "arti": "Siapa yang pandai menggabungkan keduanya, dialah yang meraih masa depan.",
+     "suara": "d4fb44116032.mp3"
+    }
+   ]
+  ],
+  "kosakata": [
+   {
+    "ar": "رَأْيٌ",
+    "ar_no_harakat": "رأي",
+    "arti": "pendapat",
+    "akar": "رأي",
+    "suara": "42fd20edcf03.mp3"
+   },
+   {
+    "ar": "شَاشَةٌ",
+    "ar_no_harakat": "شاشة",
+    "arti": "layar",
+    "suara": "227a8a7bc501.mp3"
+   },
+   {
+    "ar": "حَلَّ مَحَلَّهُ",
+    "ar_no_harakat": "حل محله",
+    "arti": "menggantikannya",
+    "akar": "حلل",
+    "suara": "ee4852379840.mp3"
+   },
+   {
+    "ar": "بَيْدَ أَنَّ",
+    "ar_no_harakat": "بيد أن",
+    "arti": "akan tetapi",
+    "suara": "ff94280889bd.mp3"
+   },
+   {
+    "ar": "فَحَسْبُ",
+    "ar_no_harakat": "فحسب",
+    "arti": "saja, hanya",
+    "akar": "حسب",
+    "suara": "2c1468bc5283.mp3"
+   },
+   {
+    "ar": "أَصْغَى إِلَى",
+    "ar_no_harakat": "أصغى إلى",
+    "arti": "mendengarkan, menyimak",
+    "akar": "صغو",
+    "suara": "a064a6aac646.mp3"
+   }
+  ]
+ }
+]

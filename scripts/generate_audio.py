@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Generate the Arabic recordings in public/audio and src/data/audioManifest.json.
+"""Generate the Arabic recordings for the lessons, the news and the dictionary.
+
+- Lessons, long news text, glossary: public/audio/*.mp3, listed in src/data/audioManifest.json.
+- Short news, dialogues and the theory book (src/data/berita, src/data/materi):
+  public/audio/berita/*.mp3 and public/audio/materi/*.mp3. The file name is written next to each
+  text as "suara"; a text with "suara": null is not recorded.
+- Dictionary (src/data/kamus): public/audio/kamus/*.mp3. The file name is written into each
+  entry as "suara", so the main bundle does not have to carry a list of 7,000 recordings.
 
 Run again after adding or changing Arabic text:
 
@@ -11,9 +18,11 @@ To re-record a text, delete its file first.
 """
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
+from multiprocessing import Pool
 from pathlib import Path
 
 import numpy as np
@@ -22,8 +31,15 @@ from piper_tts import PiperVoice, SynthesisConfig
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public" / "audio"
 MANIFEST = ROOT / "src" / "data" / "audioManifest.json"
+KAMUS_OUT = OUT / "kamus"
+KAMUS_DATA = ROOT / "src" / "data" / "kamus"
+# Folders whose texts carry the file name of their own recording.
+READING = ("berita", "materi")
 CARRIER = "اِسْتَمِعْ إِلَى الْكَلِمَةِ التَّالِيَةِ، "
-ONE_LETTER = {"لِ": "li", "سَ": "sa"}
+ONE_LETTER = {
+    "لِ": "li", "لَ": "la", "سَ": "sa", "بِ": "bi", "كَ": "ka", "فَ": "fa", "وَ": "wa", "تَ": "ta",
+    "أَ": "ʔa", "آ": "ʔaː",
+}
 
 
 def split_sentences(text):
@@ -45,7 +61,7 @@ def collect(node, texts):
 def all_texts():
     texts = set()
     for path in (ROOT / "src" / "data").rglob("*.json"):
-        if path != MANIFEST:
+        if path != MANIFEST and path.parent.name not in READING:
             collect(json.loads(path.read_text(encoding="utf-8")), texts)
     for path in (ROOT / "src").rglob("*.tsx"):
         texts.update(re.findall(r"\bar: '([^']+)'", path.read_text(encoding="utf-8")))
@@ -71,7 +87,7 @@ def spoken_form(text):
 
 
 def after_carrier(samples, rate, letters):
-    """Cut off the carrier phrase and keep the word after its comma."""
+    """Cut off the carrier phrase. Return the word after its comma and the length of the pause."""
     frame = rate // 100  # 10 ms
     count = len(samples) // frame
     level = np.sqrt((samples[: count * frame].reshape(count, frame) ** 2).mean(axis=1))
@@ -79,12 +95,13 @@ def after_carrier(samples, rate, letters):
     gaps = np.diff(loud)
     # The comma falls about 3.2 s in. Pauses elsewhere are inside the phrase or are the
     # closed-mouth part of letters such as doubled k, so they must not be used as the cut.
-    gaps[(loud[:-1] < 308) | (loud[:-1] > 340)] = 0
+    gaps[(loud[:-1] < 290) | (loud[:-1] > 340)] = 0
     start = loud[gaps.argmax() + 1]
     # A word much longer than its letters means part of the phrase is still in it.
-    if gaps.max() < 9 or not 15 <= loud[-1] - start <= 25 + 14 * letters:
-        raise ValueError("no clear pause before the word")
-    return samples[max(0, start - 4) * frame : (loud[-1] + 15) * frame]
+    if not 15 <= loud[-1] - start <= 25 + 14 * letters:
+        return None, 0
+    lead = min(4, gaps.max() - 1)
+    return samples[(start - lead) * frame : (loud[-1] + 15) * frame], gaps.max()
 
 
 def synthesize(voice, text):
@@ -98,41 +115,113 @@ def synthesize(voice, text):
         return take(spoken_form(text), 1.0)
     # Alone, a short word comes out mumbled. Spoken at the end of a phrase it is clear,
     # so single words are recorded that way and the phrase is cut off. Takes differ a
-    # little, so try again when one has no clear pause.
-    letters = len(re.sub("[\u0640\u064b-\u0652]", "", text))
-    for _ in range(40):
+    # little, so try again when one has no clear pause. A doubled letter counts as two.
+    letters = len(re.sub("[\u0640\u064b-\u0650\u0652]", "", text))
+    best, longest = None, 0
+    for _ in range(8):
         samples, rate = take(CARRIER + spoken_form(text), 1.15)
-        try:
-            return after_carrier(samples, rate, letters), rate
-        except ValueError:
-            continue
-    # Some first sounds (sh) run straight on from the phrase; record those alone, slowly.
+        word, pause = after_carrier(samples, rate, letters)
+        if pause > longest:
+            best, longest = word, pause
+        if longest >= 9:
+            break
+    # Some first sounds (sh, z) follow the phrase almost at once. Their pause is short but
+    # falls in the same place in every take, so the longest one is still the right cut.
+    if longest >= 2:
+        return best, rate
     print(f"recorded alone, listen to it: {text}")
     return take(spoken_form(text), 1.25)
+
+
+def file_name(text):
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12] + ".mp3"
+
+
+def start_worker(model):
+    # One core each, so the workers do not fight over the machine.
+    cores = sorted(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else []
+    if cores:
+        os.sched_setaffinity(0, {cores[os.getpid() % len(cores)]})
+    global voice
+    voice = PiperVoice.load(model)
+
+
+def record(job):
+    text, path, bitrate = job
+    samples, rate = synthesize(voice, text)
+    # Write under a temporary name first: an interrupted run must not leave half a recording.
+    part = Path(f"{path}.part")
+    subprocess.run(
+        ["ffmpeg", "-loglevel", "error", "-y", "-f", "f32le", "-ar", str(rate), "-ac", "1", "-i", "-",
+         "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "22050", "-b:a", bitrate, "-f", "mp3", str(part)],
+        input=samples.astype("<f4").tobytes(), check=True,
+    )
+    part.rename(path)
+
+
+def dictionary_words():
+    """Add the recording's file name to every dictionary entry and return all words."""
+    words = set()
+    for path in sorted(KAMUS_DATA.glob("*.json")):
+        if path.name == "index.json":
+            continue
+        rows = json.loads(path.read_text(encoding="utf-8"))
+        for row in rows:
+            row["suara"] = file_name(row["ar"])
+            words.add(row["ar"])
+        lines = (json.dumps(row, ensure_ascii=False, separators=(",", ":")) for row in rows)
+        path.write_text("[\n" + ",\n".join(lines) + "\n]\n", encoding="utf-8")
+    return words
+
+
+def name_recordings(node, texts):
+    if isinstance(node, dict):
+        if "ar" in node and node.get("suara", "") is not None:
+            node["suara"] = file_name(node["ar"])
+            texts.add(node["ar"])
+        node = list(node.values())
+    if isinstance(node, list):
+        for value in node:
+            name_recordings(value, texts)
+
+
+def reading_texts(folder):
+    """Add the recording's file name to every text in src/data/<folder> and return the texts."""
+    texts = set()
+    for path in sorted((ROOT / "src" / "data" / folder).glob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        name_recordings(data, texts)
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return texts
 
 
 def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
-    voice = PiperVoice.load(sys.argv[1])
-    OUT.mkdir(parents=True, exist_ok=True)
-    manifest = {}
-    for text in all_texts():
-        name = hashlib.sha1(text.encode("utf-8")).hexdigest()[:12] + ".mp3"
-        manifest[text] = name
-        if (OUT / name).exists():
-            continue
-        samples, rate = synthesize(voice, text)
-        subprocess.run(
-            ["ffmpeg", "-loglevel", "error", "-y", "-f", "f32le", "-ar", str(rate), "-ac", "1", "-i", "-",
-             "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "22050", "-b:a", "48k", str(OUT / name)],
-            input=samples.astype("<f4").tobytes(), check=True,
-        )
-    for old in OUT.glob("*.mp3"):
-        if old.name not in manifest.values():
+    KAMUS_OUT.mkdir(parents=True, exist_ok=True)
+    texts, words = all_texts(), sorted(dictionary_words())
+    jobs = [(t, OUT / file_name(t), "48k") for t in texts]
+    readings = 0
+    for folder in READING:
+        (OUT / folder).mkdir(exist_ok=True)
+        found = sorted(reading_texts(folder))
+        readings += len(found)
+        jobs += [(t, OUT / folder / file_name(t), "48k") for t in found]
+    jobs += [(w, KAMUS_OUT / file_name(w), "32k") for w in words]
+    wanted = {path for _, path, _ in jobs}
+    with Pool(os.cpu_count(), start_worker, sys.argv[1:]) as pool:
+        todo = [job for job in jobs if not job[1].exists()]
+        for done, _ in enumerate(pool.imap_unordered(record, todo, chunksize=8), 1):
+            if done % 500 == 0:
+                print(f"{done}/{len(todo)}", flush=True)
+    for old in OUT.rglob("*.mp3"):
+        if old not in wanted:
             old.unlink()
-    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
-    print(f"{len(manifest)} recordings, {sum(f.stat().st_size for f in OUT.glob('*.mp3')) / 1e6:.1f} MB")
+    MANIFEST.write_text(
+        json.dumps({t: file_name(t) for t in texts}, ensure_ascii=False, indent=0) + "\n", encoding="utf-8"
+    )
+    size = sum(path.stat().st_size for path in wanted) / 1e6
+    print(f"{len(texts)} lesson, {readings} reading and {len(words)} dictionary recordings, {size:.1f} MB")
 
 
 if __name__ == "__main__":

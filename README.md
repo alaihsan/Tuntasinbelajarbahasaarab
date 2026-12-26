@@ -10,11 +10,13 @@ Tujuan aplikasi:
 ## Fitur
 
 - **Kurikulum 6 modul** dengan teori singkat, latihan interaktif, kuis penguasaan, dan proyek akhir (lihat daftar modul di bawah).
+- **Materi Lengkap** (`/materi`): 70 bab teori dalam 8 bagian, dari huruf hijaiyah, kalimat, i'rab, dan sharaf sampai bilangan, balaghah, dan bahasa berita. Setiap bab berisi inti satu kalimat, perumpamaan sehari-hari, tabel dan contoh bersuara, kesalahan umum, dan cek paham (211 soal). Bab yang sudah dipahami bisa ditandai.
 - **Tombol Harakat ON/OFF** di header, untuk berlatih membaca teks gundul seperti di koran.
 - **Audio pelafalan** per kata dan per kalimat, serta pemutar otomatis untuk teks berita. Rekamannya ada di dalam aplikasi, jadi tidak perlu memasang suara Arab di perangkat. Suara berhenti saat pindah halaman.
+- **Kamus Arab–Indonesia** (`/kamus`): 7.516 kata dari alif sampai ya, tersusun seperti direktori. Pilih huruf, lompat ke dua huruf pertama, saring menurut jenis kata, atau cari lewat arti, kata Arab (dengan atau tanpa harakat), dan akar. Setiap kata punya tombol suara.
 - **Glosarium** dengan akar kata. Mode *Per Akar* (default) mengelompokkan kata per akar dan menampilkan huruf intinya.
 - **Hafalan** (`/hafalan`): kartu kata dengan jadwal ulang. Kata yang lupa muncul lagi dalam sesi yang sama dan lebih sering di hari-hari berikutnya. Anda bisa memilih satu akar saja.
-- **Contoh Berita** 10 paragraf fiktif, dengan terjemahan Indonesia yang bisa ditampilkan.
+- **Berita & Dialog** (`/berita`): 20 jenis berita pendek dan 30 dialog, dibagi menurut level Dasar, Menengah, dan Mahir. Setiap baris punya tombol **Lihat terjemahan** dan **Putar dari sini**, dan setiap bacaan punya kosakata kunci dengan akarnya. Ada juga satu berita panjang 10 paragraf (`/berita/panjang`). Semua isinya fiktif dan ditulis AI.
 - **Progres belajar** disimpan di browser (localStorage). Tidak ada akun, dan progres tidak ikut ke perangkat lain.
 
 ## Daftar modul
@@ -43,6 +45,22 @@ Pemeriksaan kata kunci hanya **alat bantu**, bukan bukti bahwa Anda paham:
 - Data akar ditulis dari pengetahuan morfologi standar dan **perlu dicek ulang dengan kamus** (mis. Al-Ma'any atau Lisan al-Arab) sebelum dihafal.
 - Jadwal hafalan (Leitner): kotak 0 hingga 4, dengan jeda 0, 1, 3, 7, dan 14 hari. Lupa mengembalikan kartu ke kotak 0.
 
+## Kamus
+
+- Kata diurutkan menurut huruf pertamanya (bukan akarnya). Awalan `الـ` tidak dihitung.
+- **Sumber:** kata, harakat, jamak, mudhari', mashdar, dan sebagian besar akar diambil dari [Wiktionary](https://en.wiktionary.org/wiki/Category:Arabic_lemmas) berbahasa Inggris melalui [wiktextract](https://github.com/tatuylonen/wiktextract) (data 1 Oktober 2026). Kata dipilih menurut seberapa sering dipakai. Sekitar 240 kata lain ditambahkan sendiri: kosakata rumah, dapur, hewan, pakaian, dan ibadah, serta kata dari glosarium.
+- **Yang perlu Anda tahu:** arti Indonesianya ditulis AI berdasarkan arti Inggris di Wiktionary dan **belum diperiksa ahli bahasa**. Untuk hal penting, cocokkan dengan kamus cetak.
+- **Akar:** akar yang tidak cocok dengan huruf katanya dibuang. Sekitar 1.900 akar yang tidak ada di sumber diturunkan dari pola kata (wazan). Saat diuji pada 2.336 kata yang akarnya sudah diketahui, 99,6% hasilnya sama. Kata yang akarnya belum pasti tidak diberi akar.
+- **Lisensi data:** isi `src/data/kamus/` adalah turunan Wiktionary, jadi memakai lisensi [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.id), bukan lisensi kode aplikasi ini. Jika Anda menyebarkannya lagi, sebutkan sumbernya dan pakai lisensi yang sama.
+- **Mengubah atau menambah kata:** ubah berkas hurufnya, misalnya `src/data/kamus/ba.json`. Taruh kata di urutannya, isi `urut` dengan dua huruf pertamanya, dan sesuaikan `jumlah` di `index.json`. Lalu jalankan pembuat rekaman (lihat bagian Audio); kolom `suara` terisi otomatis.
+
+  | Kolom | Isi |
+  |---|---|
+  | `ar`, `arti` | kata berharakat; arti (`;` memisahkan arti berbeda, `,` memisahkan sinonim) |
+  | `jenis` | `isim`, `fiil`, `sifat`, `ket`, `harf`, `nama`, `frasa` |
+  | `akar`, `jamak`, `mudhari`, `masdar` | boleh kosong |
+  | `no` | peringkat sering dipakai; menentukan urutan hasil pencarian |
+
 ## Menjalankan proyek
 
 ```bash
@@ -59,24 +77,29 @@ src/
   data/
     curriculum/     modul 1-6 (JSON) dan penggabung di index.ts
     glossary.json   kosakata, kategori, dan akar kata
-    sampleNews.json teks berita 10 paragraf + terjemahan (translationId)
-  lib/              normalisasi Arab, pencocokan kata kunci, audio, jadwal hafalan
+    kamus/          kamus: satu berkas per huruf, index.json = daftar huruf
+    materi/         materi.json: 8 bagian, 70 bab teori
+    berita/         berita.json (20 berita pendek) dan dialog.json (30 dialog)
+    sampleNews.json berita panjang 10 paragraf + terjemahan (translationId)
+  lib/              normalisasi Arab, pencocokan kata kunci, audio, jadwal hafalan, pencarian kamus
   store/            progres (Zustand + localStorage), pengaturan, kartu hafalan
   pages/            halaman: Landing, Dashboard, Theory, Exercise, Quiz, Project, ...
   components/       komponen bersama (latihan, layout, teks Arab, ...)
-public/audio/       rekaman pelafalan (MP3)
+public/audio/       rekaman pelafalan (MP3); kamus/ untuk kata kamus, berita/ untuk berita dan dialog, materi/ untuk teori
 scripts/            pembuat rekaman audio
 netlify/functions/  endpoint umpan balik (stub)
 ```
 
 ## Catatan data
 
-- Setiap paragraf berita memakai `id` (mis. `p1`) untuk identitas dan `translationId` untuk terjemahan Indonesia.
+- Materi (`src/data/materi/materi.json`): setiap bab punya `inti`, `ibarat`, `bagian` (isi berjenis `teks`, `langkah`, `contoh`, atau `tabel`), `awas`, dan `soal`. **Ditulis AI dan belum diperiksa ahli**; cocokkan dengan kitab nahwu dan sharaf untuk hal yang penting.
+- Berita pendek dan dialog: `level` berisi `dasar`, `menengah`, atau `mahir`; setiap kalimat punya `ar`, `ar_no_harakat`, `arti`, dan `suara`. Untuk menambah bacaan, tambahkan entri baru, lalu jalankan pembuat rekaman; kolom `suara` diisi otomatis.
+- Setiap paragraf berita panjang memakai `id` (mis. `p1`) untuk identitas dan `translationId` untuk terjemahan Indonesia.
 - Latihan isian (`text-input`) dengan `requireHarakat: true` membandingkan jawaban **dengan harakat**. Dipakai di Modul 4 karena bentuk aktif dan pasif hanya berbeda pada harakat.
 
 ## Audio
 
-- Setiap teks Arab yang punya tombol suara memiliki rekaman MP3 di `public/audio/`. Daftarnya ada di `src/data/audioManifest.json` (teks berharakat -> nama berkas).
+- Setiap teks Arab yang punya tombol suara memiliki rekaman MP3 di `public/audio/`. Daftarnya ada di `src/data/audioManifest.json` (teks berharakat -> nama berkas). Rekaman kamus ada di `public/audio/kamus/` (sekitar 31 MB, diunduh satu per satu saat tombolnya ditekan), dan nama berkasnya ada di kolom `suara` setiap kata. Berita pendek dan dialog memakai cara yang sama, di `public/audio/berita/`, dan materi di `public/audio/materi/`. Teks dengan `"suara": null` sengaja tidak direkam (huruf lepas dan akar).
 - Rekaman dibuat oleh mesin suara [Piper](https://huggingface.co/rhasspy/piper-voices), suara `ar_JO-kareem-medium`, **bukan penutur asli**. Lisensi data suaranya tidak disebut jelas di kartu modelnya; periksa dulu sebelum memakai aplikasi ini secara komersial.
 - Setelah menambah atau mengubah teks Arab, buat ulang rekamannya (butuh `ffmpeg` dan berkas model dari tautan di atas):
 
@@ -98,6 +121,22 @@ netlify/functions/  endpoint umpan balik (stub)
 **Setiap kali ada merge ke `main`, README ini ikut diperbarui** (bagian Riwayat perubahan di bawah, dan bagian lain yang terdampak).
 
 ## Riwayat perubahan
+
+### PR #6: materi teori lengkap
+- Menu baru **Materi** (`/materi`): 70 bab dari alif sampai balaghah, dengan pencarian bab dan tanda sudah paham.
+- Halaman teori setiap modul kini punya tautan *Pelajari lebih dalam* ke bab yang sesuai.
+- Rekaman kata lebih jelas, terutama kata berawalan ش dan ز.
+
+### PR #6: berita dan dialog per level
+- Menu **Berita** kini berupa daftar: 20 jenis berita dan 30 dialog, dengan pilihan level. Berita 10 paragraf yang lama pindah ke `/berita/panjang`.
+- Setiap bacaan dibaca otomatis kalimat demi kalimat, dan suaranya berhenti saat pindah halaman.
+- Setiap baris di semua berita dan dialog punya tombol *Lihat terjemahan*; ada juga tombol untuk membuka semuanya sekaligus.
+- Kosakata kunci tersambung ke kamus lewat akar katanya.
+
+### PR #6: kamus Arab–Indonesia
+- Menu baru **Kamus** (`/kamus`): 7.516 kata, 28 huruf, pencarian Arab, Indonesia, dan akar, serta rekaman suara setiap kata.
+- Pembuat rekaman kini juga membuat suara kamus dan bekerja paralel.
+- Menu di layar tablet pindah ke baris kedua supaya enam menunya muat.
 
 ### PR #5: suara dari rekaman
 - Tombol suara memakai rekaman di dalam aplikasi, tidak lagi bergantung pada suara Arab di perangkat.
