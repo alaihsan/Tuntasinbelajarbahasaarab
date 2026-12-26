@@ -99,7 +99,7 @@ netlify/functions/  endpoint umpan balik (stub)
 
 ## Audio
 
-- Setiap teks Arab yang punya tombol suara memiliki rekaman MP3 di `public/audio/`. Daftarnya ada di `src/data/audioManifest.json` (teks berharakat -> nama berkas). Rekaman kamus ada di `public/audio/kamus/` (sekitar 32 MB, diunduh satu per satu saat tombolnya ditekan), dan nama berkasnya ada di kolom `suara` setiap kata. Berita pendek dan dialog memakai cara yang sama, di `public/audio/berita/`, dan materi di `public/audio/materi/`. Teks dengan `"suara": null` sengaja tidak direkam (huruf lepas dan akar).
+- Setiap teks Arab yang punya tombol suara memiliki rekaman MP3 di `public/audio/`. Daftarnya ada di `src/data/audioManifest.json` (teks berharakat -> nama berkas). Rekaman kamus ada di `public/audio/kamus/` (sekitar 31 MB, diunduh satu per satu saat tombolnya ditekan), dan nama berkasnya ada di kolom `suara` setiap kata. Berita pendek dan dialog memakai cara yang sama, di `public/audio/berita/`, dan materi di `public/audio/materi/`. Teks dengan `"suara": null` sengaja tidak direkam (huruf lepas dan akar).
 - Rekaman dibuat oleh mesin suara [Piper](https://huggingface.co/rhasspy/piper-voices), suara `ar_JO-kareem-medium`, **bukan penutur asli**. Lisensi data suaranya tidak disebut jelas di kartu modelnya; periksa dulu sebelum memakai aplikasi ini secara komersial.
 - Setelah menambah atau mengubah teks Arab, buat ulang rekamannya (butuh `ffmpeg` dan berkas model dari tautan di atas):
 
@@ -122,18 +122,18 @@ netlify/functions/  endpoint umpan balik (stub)
 
 ## Riwayat perubahan
 
-### Materi teori lengkap
+### PR #6: materi teori lengkap
 - Menu baru **Materi** (`/materi`): 70 bab dari alif sampai balaghah, dengan pencarian bab dan tanda sudah paham.
 - Halaman teori setiap modul kini punya tautan *Pelajari lebih dalam* ke bab yang sesuai.
 - Rekaman kata lebih jelas, terutama kata berawalan ش dan ز.
 
-### Berita dan dialog per level
+### PR #6: berita dan dialog per level
 - Menu **Berita** kini berupa daftar: 20 jenis berita dan 30 dialog, dengan pilihan level. Berita 10 paragraf yang lama pindah ke `/berita/panjang`.
 - Setiap bacaan dibaca otomatis kalimat demi kalimat, dan suaranya berhenti saat pindah halaman.
 - Setiap baris di semua berita dan dialog punya tombol *Lihat terjemahan*; ada juga tombol untuk membuka semuanya sekaligus.
 - Kosakata kunci tersambung ke kamus lewat akar katanya.
 
-### Kamus Arab–Indonesia
+### PR #6: kamus Arab–Indonesia
 - Menu baru **Kamus** (`/kamus`): 7.516 kata, 28 huruf, pencarian Arab, Indonesia, dan akar, serta rekaman suara setiap kata.
 - Pembuat rekaman kini juga membuat suara kamus dan bekerja paralel.
 - Menu di layar tablet pindah ke baris kedua supaya enam menunya muat.
