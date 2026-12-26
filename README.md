@@ -16,7 +16,7 @@ Tujuan aplikasi:
 - **Kamus Arab–Indonesia** (`/kamus`): 7.516 kata dari alif sampai ya, tersusun seperti direktori. Pilih huruf, lompat ke dua huruf pertama, saring menurut jenis kata, atau cari lewat arti, kata Arab (dengan atau tanpa harakat), dan akar. Setiap kata punya tombol suara.
 - **Glosarium** dengan akar kata. Mode *Per Akar* (default) mengelompokkan kata per akar dan menampilkan huruf intinya.
 - **Hafalan** (`/hafalan`): kartu kata dengan jadwal ulang. Kata yang lupa muncul lagi dalam sesi yang sama dan lebih sering di hari-hari berikutnya. Anda bisa memilih satu akar saja.
-- **Berita & Dialog** (`/berita`): 20 jenis berita pendek dan 30 dialog, dibagi menurut level Dasar, Menengah, dan Mahir. Setiap baris punya tombol **Lihat terjemahan** dan **Putar dari sini**, dan setiap bacaan punya kosakata kunci dengan akarnya. Ada juga satu berita panjang 10 paragraf (`/berita/panjang`). Semua isinya fiktif dan ditulis AI.
+- **Berita & Dialog** (`/berita`): 20 jenis berita pendek dan 30 dialog, dibagi menurut level Dasar, Menengah, dan Mahir. Setiap baris punya tombol **Lihat terjemahan**, **Per kata** (arti muncul di bawah setiap kata), dan **Putar dari sini**, dan setiap bacaan punya kosakata kunci dengan akarnya. Ada juga satu berita panjang 10 paragraf (`/berita/panjang`). Semua isinya fiktif dan ditulis AI.
 - **Progres belajar** disimpan di browser (localStorage). Tidak ada akun, dan progres tidak ikut ke perangkat lain.
 
 ## Daftar modul
@@ -93,8 +93,8 @@ netlify/functions/  endpoint umpan balik (stub)
 ## Catatan data
 
 - Materi (`src/data/materi/materi.json`): setiap bab punya `inti`, `ibarat`, `bagian` (isi berjenis `teks`, `langkah`, `contoh`, atau `tabel`), `awas`, dan `soal`. **Ditulis AI dan belum diperiksa ahli**; cocokkan dengan kitab nahwu dan sharaf untuk hal yang penting.
-- Berita pendek dan dialog: `level` berisi `dasar`, `menengah`, atau `mahir`; setiap kalimat punya `ar`, `ar_no_harakat`, `arti`, dan `suara`. Untuk menambah bacaan, tambahkan entri baru, lalu jalankan pembuat rekaman; kolom `suara` diisi otomatis.
-- Setiap paragraf berita panjang memakai `id` (mis. `p1`) untuk identitas dan `translationId` untuk terjemahan Indonesia.
+- Berita pendek dan dialog: `level` berisi `dasar`, `menengah`, atau `mahir`; setiap kalimat punya `ar`, `ar_no_harakat`, `arti`, `kata`, dan `suara`. `kata` berisi arti setiap kata menurut kalimatnya, satu untuk setiap kata yang dipisah spasi, jadi jumlahnya harus sama. Untuk menambah bacaan, tambahkan entri baru, lalu jalankan pembuat rekaman; kolom `suara` diisi otomatis.
+- Setiap paragraf berita panjang memakai `id` (mis. `p1`) untuk identitas dan `translationId` untuk terjemahan Indonesia. `kata` berisi arti per kata, satu daftar untuk setiap kalimat; untuk judul namanya `titleKata`.
 - Latihan isian (`text-input`) dengan `requireHarakat: true` membandingkan jawaban **dengan harakat**. Dipakai di Modul 4 karena bentuk aktif dan pasif hanya berbeda pada harakat.
 
 ## Audio
@@ -121,6 +121,11 @@ netlify/functions/  endpoint umpan balik (stub)
 **Setiap kali ada merge ke `main`, README ini ikut diperbarui** (bagian Riwayat perubahan di bawah, dan bagian lain yang terdampak).
 
 ## Riwayat perubahan
+
+### PR #7: terjemahan per kata
+- Setiap judul dan baris di semua berita dan dialog, termasuk berita panjang, punya tombol *Per kata*. Arti muncul tepat di bawah setiap kata Arab.
+- Tombol *Lihat semua per kata* membuka semuanya sekaligus.
+- Artinya ditulis menurut kalimatnya (409 kalimat dan judul, 2.619 kata). Ditulis AI dan belum diperiksa ahli bahasa.
 
 ### PR #6: materi teori lengkap
 - Menu baru **Materi** (`/materi`): 70 bab dari alif sampai balaghah, dengan pencarian bab dan tanda sudah paham.

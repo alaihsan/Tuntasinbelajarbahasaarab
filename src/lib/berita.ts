@@ -9,6 +9,8 @@ export type Level = 'dasar' | 'menengah' | 'mahir';
 /** One Arabic sentence, title or word with its Indonesian meaning. */
 export interface Kalimat extends ArabicPair {
   arti: string;
+  /** Meaning of each word in this sentence, one per space-separated word of `ar`. */
+  kata?: string[];
   /**
    * Recording under public/audio/berita, written by scripts/generate_audio.py. The long article
    * has none: its sentences are in the audio manifest.
@@ -67,7 +69,7 @@ export const BERITA_PANJANG: Berita = {
   id: 'panjang',
   level: 'mahir',
   jenis: 'Berita Panjang',
-  judul: { ...longArticle.title, arti: longArticle.titleId },
+  judul: { ...longArticle.title, arti: longArticle.titleId, kata: longArticle.titleKata },
   paragraf: longArticle.paragraphs.map((paragraph) => {
     const plain = splitArabicSentences(paragraph.ar_no_harakat);
     const meaning = splitArabicSentences(paragraph.translationId);
@@ -75,6 +77,7 @@ export const BERITA_PANJANG: Berita = {
       ar,
       ar_no_harakat: plain[i],
       arti: meaning[i],
+      kata: paragraph.kata[i],
     }));
   }),
   kosakata: [],

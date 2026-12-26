@@ -79,6 +79,8 @@ export interface ModuleProject {
 export interface NewsParagraph extends TheoryExample {
   /** Indonesian translation of this paragraph (kept separate from the paragraph id) */
   translationId: string;
+  /** Meaning of each word, one list per sentence. */
+  kata: string[][];
 }
 
 export interface SampleNewsArticle {
@@ -88,6 +90,8 @@ export interface SampleNewsArticle {
   dateline: ArabicPair;
   title: ArabicPair;
   titleId: string;
+  /** Meaning of each word of the title. */
+  titleKata: string[];
   paragraphs: NewsParagraph[];
   keyConcepts: string[];
 }

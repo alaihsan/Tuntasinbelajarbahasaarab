@@ -11,66 +11,386 @@
     "ar_no_harakat": "مجلس الوزراء يناقش خطة جديدة لتطوير النقل العام والمدارس"
   },
   "titleId": "Dewan Menteri Membahas Rencana Baru Pengembangan Transportasi Umum dan Sekolah",
+  "titleKata": [
+    "dewan",
+    "para menteri",
+    "membahas",
+    "rencana",
+    "baru",
+    "untuk mengembangkan",
+    "transportasi",
+    "umum",
+    "dan sekolah-sekolah"
+  ],
   "paragraphs": [
     {
       "id": "p1",
       "ar": "اِجْتَمَعَ مَجْلِسُ الْوُزَرَاءِ صَبَاحَ الْيَوْمِ فِي مَقَرِّ الْحُكُومَةِ لِبَحْثِ عَدَدٍ مِنَ الْقَضَايَا الْخَدَمِيَّةِ الْمُهِمَّةِ. وَرَكَّزَ الِاجْتِمَاعُ عَلَى تَحْسِينِ شَبَكَةِ النَّقْلِ الْعَامِّ وَرَفْعِ جَوْدَةِ التَّعْلِيمِ فِي الْمُدُنِ وَالْقُرَى.",
       "ar_no_harakat": "اجتمع مجلس الوزراء صباح اليوم في مقر الحكومة لبحث عدد من القضايا الخدمية المهمة. وركز الاجتماع على تحسين شبكة النقل العام ورفع جودة التعليم في المدن والقرى.",
-      "translationId": "Dewan Menteri bersidang pagi ini di kantor pemerintahan untuk membahas sejumlah urusan layanan publik yang penting. Pertemuan tersebut memusatkan perhatian pada perbaikan jaringan transportasi umum serta peningkatan mutu pendidikan di kota dan desa."
+      "translationId": "Dewan Menteri bersidang pagi ini di kantor pemerintahan untuk membahas sejumlah urusan layanan publik yang penting. Pertemuan tersebut memusatkan perhatian pada perbaikan jaringan transportasi umum serta peningkatan mutu pendidikan di kota dan desa.",
+      "kata": [
+        [
+          "bersidang, berkumpul",
+          "dewan",
+          "para menteri",
+          "pagi",
+          "hari ini",
+          "di",
+          "kantor pusat",
+          "pemerintah",
+          "untuk membahas",
+          "sejumlah",
+          "dari",
+          "persoalan (jamak)",
+          "layanan publik",
+          "yang penting"
+        ],
+        [
+          "dan berfokus",
+          "pertemuan itu",
+          "pada",
+          "memperbaiki",
+          "jaringan",
+          "transportasi",
+          "umum",
+          "dan meningkatkan",
+          "mutu",
+          "pendidikan",
+          "di",
+          "kota-kota",
+          "dan desa-desa"
+        ]
+      ]
     },
     {
       "id": "p2",
       "ar": "وَقَالَ رَئِيسُ الْحُكُومَةِ فِي بَيَانٍ مُقْتَضَبٍ بَعْدَ الْجَلْسَةِ إِنَّ تَطْوِيرَ الْمَوَاصَلَاتِ يُسَاعِدُ الْمُوَاطِنِينَ فِي حَيَاتِهِمُ الْيَوْمِيَّةِ. وَأَوْضَحَ أَنَّ الْخُطَّةَ تَسْتَهْدِفُ تَقْلِيلَ الِازْدِحَامِ الْمُرُورِيِّ فِي سَاعَاتِ الذُّرْوَةِ.",
       "ar_no_harakat": "وقال رئيس الحكومة في بيان مقتضب بعد الجلسة إن تطوير المواصلات يساعد المواطنين في حياتهم اليومية. وأوضح أن الخطة تستهدف تقليل الازدحام المروري في ساعات الذروة.",
-      "translationId": "Kepala pemerintahan menyampaikan dalam keterangan singkat seusai sidang bahwa pembenahan angkutan akan membantu aktivitas harian warga. Ia menjelaskan bahwa rencana ini ditujukan untuk mengurangi kemacetan lalu lintas pada jam sibuk."
+      "translationId": "Kepala pemerintahan menyampaikan dalam keterangan singkat seusai sidang bahwa pembenahan angkutan akan membantu aktivitas harian warga. Ia menjelaskan bahwa rencana ini ditujukan untuk mengurangi kemacetan lalu lintas pada jam sibuk.",
+      "kata": [
+        [
+          "dan berkata",
+          "kepala",
+          "pemerintah",
+          "dalam",
+          "pernyataan",
+          "singkat",
+          "setelah",
+          "sidang",
+          "bahwa",
+          "mengembangkan",
+          "angkutan (jamak)",
+          "membantu",
+          "warga negara (jamak)",
+          "dalam",
+          "kehidupan mereka",
+          "sehari-hari"
+        ],
+        [
+          "dan ia menjelaskan",
+          "bahwa",
+          "rencana itu",
+          "menargetkan",
+          "mengurangi",
+          "kepadatan",
+          "lalu lintas",
+          "pada",
+          "jam-jam",
+          "puncak (sibuk)"
+        ]
+      ]
     },
     {
       "id": "p3",
       "ar": "وَأَضَافَ وَزِيرُ النَّقْلِ أَنَّ الْوِزَارَةَ سَتَبْدَأُ بِتَجْدِيدِ الْمَحَطَّاتِ الْقَدِيمَةِ وَإِضَافَةِ حَافِلَاتٍ حَدِيثَةٍ تَعْمَلُ بِالْكَهْرَبَاءِ. كَمَا سَيَتِمُّ تَوْسِيعُ الْمَسَارَاتِ الَّتِي تَرْبِطُ بَيْنَ الْأَحْيَاءِ السَّكَنِيَّةِ وَمَرَاكِزِ الْعَمَلِ.",
       "ar_no_harakat": "وأضاف وزير النقل أن الوزارة ستبدأ بتجديد المحطات القديمة وإضافة حافلات حديثة تعمل بالكهرباء. كما سيتم توسيع المسارات التي تربط بين الأحياء السكنية ومراكز العمل.",
-      "translationId": "Menteri Perhubungan menambahkan bahwa kementeriannya akan mulai merenovasi halte-halte lama dan menambah bus baru bertenaga listrik. Selain itu, rute yang menghubungkan kawasan permukiman dengan pusat kerja juga akan diperluas."
+      "translationId": "Menteri Perhubungan menambahkan bahwa kementeriannya akan mulai merenovasi halte-halte lama dan menambah bus baru bertenaga listrik. Selain itu, rute yang menghubungkan kawasan permukiman dengan pusat kerja juga akan diperluas.",
+      "kata": [
+        [
+          "dan menambahkan",
+          "menteri",
+          "perhubungan",
+          "bahwa",
+          "kementerian",
+          "akan mulai",
+          "dengan memperbarui",
+          "halte-halte",
+          "yang lama",
+          "dan menambah",
+          "bus-bus",
+          "modern",
+          "yang bekerja",
+          "dengan listrik"
+        ],
+        [
+          "sebagaimana, juga",
+          "akan dilakukan",
+          "perluasan",
+          "jalur-jalur",
+          "yang",
+          "menghubungkan",
+          "antara",
+          "kawasan-kawasan",
+          "permukiman",
+          "dan pusat-pusat",
+          "kerja"
+        ]
+      ]
     },
     {
       "id": "p4",
       "ar": "وَفِي مِلَفِّ التَّعْلِيمِ، عَرَضَتْ وَزِيرَةُ التَّرْبِيَةِ تَقْرِيرًا حَوْلَ احْتِيَاجَاتِ الْمَدَارِسِ الْحُكُومِيَّةِ خِلَالَ الْعَامِ الْمُقْبِلِ. وَأَشَارَ التَّقْرِيرُ إِلَى ضَرُورَةِ تَدْرِيبِ الْمُعَلِّمِينَ وَتَجْهِيزِ الْمَكْتَبَاتِ بِالْكُتُبِ الدِّرَاسِيَّةِ الْجَدِيدَةِ.",
       "ar_no_harakat": "وفي ملف التعليم، عرضت وزيرة التربية تقريرا حول احتياجات المدارس الحكومية خلال العام المقبل. وأشار التقرير إلى ضرورة تدريب المعلمين وتجهيز المكتبات بالكتب الدراسية الجديدة.",
-      "translationId": "Pada sektor pendidikan, Menteri Pendidikan memaparkan laporan mengenai kebutuhan sekolah negeri untuk tahun depan. Laporan itu menyoroti perlunya pelatihan guru serta pengadaan buku pelajaran baru di perpustakaan sekolah."
+      "translationId": "Pada sektor pendidikan, Menteri Pendidikan memaparkan laporan mengenai kebutuhan sekolah negeri untuk tahun depan. Laporan itu menyoroti perlunya pelatihan guru serta pengadaan buku pelajaran baru di perpustakaan sekolah.",
+      "kata": [
+        [
+          "dan dalam",
+          "berkas (urusan)",
+          "pendidikan",
+          "memaparkan",
+          "menteri (pr)",
+          "pendidikan",
+          "laporan",
+          "tentang",
+          "kebutuhan (jamak)",
+          "sekolah-sekolah",
+          "negeri",
+          "selama",
+          "tahun",
+          "yang akan datang"
+        ],
+        [
+          "dan menyinggung",
+          "laporan itu",
+          "akan",
+          "perlunya",
+          "melatih",
+          "para guru",
+          "dan melengkapi",
+          "perpustakaan (jamak)",
+          "dengan buku-buku",
+          "pelajaran",
+          "yang baru"
+        ]
+      ]
     },
     {
       "id": "p5",
       "ar": "وَنَاقَشَ الْمُشَارِكُونَ كَيْفِيَّةَ تَمْوِيلِ هَذِهِ الْمَشَارِيعِ دُونَ زِيَادَةِ الْأَعْبَاءِ عَلَى الْأُسَرِ. وَأَكَّدَ وَزِيرُ الْمَالِيَّةِ أَنَّ الْمِيزَانِيَّةَ الْمُخَصَّصَةَ سَتُوزَّعُ بِشَكْلٍ تَدْرِيجِيٍّ عَلَى مَرَاحِلَ وَاضِحَةٍ.",
       "ar_no_harakat": "وناقش المشاركون كيفية تمويل هذه المشاريع دون زيادة الأعباء على الأسر. وأكد وزير المالية أن الميزانية المخصصة ستوزع بشكل تدريجي على مراحل واضحة.",
-      "translationId": "Para peserta rapat juga membahas cara pembiayaan proyek-proyek tersebut tanpa menambah beban rumah tangga. Menteri Keuangan memastikan bahwa anggaran yang dialokasikan akan disalurkan secara bertahap sesuai tahapan kerja yang jelas."
+      "translationId": "Para peserta rapat juga membahas cara pembiayaan proyek-proyek tersebut tanpa menambah beban rumah tangga. Menteri Keuangan memastikan bahwa anggaran yang dialokasikan akan disalurkan secara bertahap sesuai tahapan kerja yang jelas.",
+      "kata": [
+        [
+          "dan membahas",
+          "para peserta",
+          "cara",
+          "mendanai",
+          "ini",
+          "proyek-proyek",
+          "tanpa",
+          "menambah",
+          "beban (jamak)",
+          "atas",
+          "keluarga (jamak)"
+        ],
+        [
+          "dan menegaskan",
+          "menteri",
+          "keuangan",
+          "bahwa",
+          "anggaran",
+          "yang dialokasikan",
+          "akan dibagikan",
+          "dengan cara",
+          "bertahap",
+          "dalam",
+          "tahapan (jamak)",
+          "yang jelas"
+        ]
+      ]
     },
     {
       "id": "p6",
       "ar": "وَمِنْ جَانِبِهِمْ، طَالَبَ مُمَثِّلُو الْمَجَالِسِ الْمَحَلِّيَّةِ بِإِشْرَاكِ سُكَّانِ الْمَنَاطِقِ فِي تَحْدِيدِ الْأَوْلَوِيَّاتِ. وَذَكَرُوا أَنَّ بَعْضَ الْقُرَى لَا تَزَالُ تَحْتَاجُ إِلَى طُرُقٍ مُعَبَّدَةٍ وَمَرَاكِزَ صِحِّيَّةٍ قَرِيبَةٍ.",
       "ar_no_harakat": "ومن جانبهم، طالب ممثلو المجالس المحلية بإشراك سكان المناطق في تحديد الأولويات. وذكروا أن بعض القرى لا تزال تحتاج إلى طرق معبدة ومراكز صحية قريبة.",
-      "translationId": "Di pihak lain, perwakilan dewan daerah meminta agar warga setempat dilibatkan dalam menentukan prioritas pembangunan. Mereka menyebutkan bahwa sebagian desa masih membutuhkan jalan beraspal dan fasilitas kesehatan yang lebih dekat."
+      "translationId": "Di pihak lain, perwakilan dewan daerah meminta agar warga setempat dilibatkan dalam menentukan prioritas pembangunan. Mereka menyebutkan bahwa sebagian desa masih membutuhkan jalan beraspal dan fasilitas kesehatan yang lebih dekat.",
+      "kata": [
+        [
+          "dan dari",
+          "pihak mereka",
+          "menuntut",
+          "para wakil",
+          "dewan-dewan",
+          "daerah (lokal)",
+          "untuk melibatkan",
+          "penduduk",
+          "wilayah-wilayah",
+          "dalam",
+          "menentukan",
+          "prioritas (jamak)"
+        ],
+        [
+          "dan mereka menyebutkan",
+          "bahwa",
+          "sebagian",
+          "desa-desa",
+          "tidak",
+          "berhenti (= masih)",
+          "membutuhkan",
+          "akan",
+          "jalan-jalan",
+          "beraspal",
+          "dan pusat-pusat",
+          "kesehatan",
+          "yang dekat"
+        ]
+      ]
     },
     {
       "id": "p7",
       "ar": "وَرَحَّبَ عَدَدٌ مِنَ الْمُخْتَصِّينَ فِي التَّخْطِيطِ الْعُمْرَانِيِّ بِالتَّوَجُّهِ نَحْوَ النَّقْلِ الصَّدِيقِ لِلْبِيئَةِ. غَيْرَ أَنَّهُمْ نَبَّهُوا إِلَى أَنَّ نَجَاحَ الْمَشْرُوعِ يَعْتَمِدُ عَلَى الصِّيَانَةِ الْمُسْتَمِرَّةِ وَانْتِظَامِ الْمَوَاعِيدِ.",
       "ar_no_harakat": "ورحب عدد من المختصين في التخطيط العمراني بالتوجه نحو النقل الصديق للبيئة. غير أنهم نبهوا إلى أن نجاح المشروع يعتمد على الصيانة المستمرة وانتظام المواعيد.",
-      "translationId": "Sejumlah pengamat tata kota menyambut baik arah kebijakan menuju transportasi yang ramah lingkungan. Meski demikian, mereka mengingatkan bahwa keberhasilan program bergantung pada perawatan rutin dan ketepatan jadwal layanan."
+      "translationId": "Sejumlah pengamat tata kota menyambut baik arah kebijakan menuju transportasi yang ramah lingkungan. Meski demikian, mereka mengingatkan bahwa keberhasilan program bergantung pada perawatan rutin dan ketepatan jadwal layanan.",
+      "kata": [
+        [
+          "dan menyambut baik",
+          "sejumlah",
+          "dari",
+          "para ahli",
+          "dalam",
+          "perencanaan",
+          "kota (pembangunan)",
+          "akan arah kebijakan",
+          "menuju",
+          "transportasi",
+          "yang ramah (bersahabat)",
+          "dengan lingkungan"
+        ],
+        [
+          "selain, hanya saja",
+          "bahwa mereka",
+          "mengingatkan",
+          "akan",
+          "bahwa",
+          "keberhasilan",
+          "proyek itu",
+          "bergantung",
+          "pada",
+          "perawatan",
+          "yang terus-menerus",
+          "dan keteraturan",
+          "jadwal (jamak)"
+        ]
+      ]
     },
     {
       "id": "p8",
       "ar": "وَقَرَّرَ الْمَجْلِسُ تَشْكِيلَ لَجْنَةٍ فَنِّيَّةٍ مُشْتَرَكَةٍ لِمُتَابَعَةِ التَّنْفِيذِ وَتَقْدِيمِ تَقْرِيرٍ شَهْرِيٍّ عَنْ نِسْبَةِ الْإِنْجَازِ. وَسَتَضُمُّ اللَّجْنَةُ مُهَنْدِسِينَ وَمُدِيرِي مَدَارِسَ وَمُمَثِّلِينَ عَنِ الْبَلَدِيَّاتِ.",
       "ar_no_harakat": "وقرر المجلس تشكيل لجنة فنية مشتركة لمتابعة التنفيذ وتقديم تقرير شهري عن نسبة الإنجاز. وستضم اللجنة مهندسين ومديري مدارس وممثلين عن البلديات.",
-      "translationId": "Dewan memutuskan membentuk tim teknis gabungan untuk memantau pelaksanaan serta menyampaikan laporan bulanan mengenai capaian pekerjaan. Tim ini akan terdiri dari insinyur, kepala sekolah, dan perwakilan pemerintah kota."
+      "translationId": "Dewan memutuskan membentuk tim teknis gabungan untuk memantau pelaksanaan serta menyampaikan laporan bulanan mengenai capaian pekerjaan. Tim ini akan terdiri dari insinyur, kepala sekolah, dan perwakilan pemerintah kota.",
+      "kata": [
+        [
+          "dan memutuskan",
+          "dewan",
+          "pembentukan",
+          "panitia, tim",
+          "teknis",
+          "gabungan",
+          "untuk memantau",
+          "pelaksanaan",
+          "dan menyampaikan",
+          "laporan",
+          "bulanan",
+          "tentang",
+          "persentase",
+          "penyelesaian"
+        ],
+        [
+          "dan akan beranggotakan",
+          "tim itu",
+          "para insinyur",
+          "dan para kepala",
+          "sekolah (jamak)",
+          "dan para wakil",
+          "dari",
+          "pemerintah kota (jamak)"
+        ]
+      ]
     },
     {
       "id": "p9",
       "ar": "وَمِنَ الْمُقَرَّرِ أَنْ تَبْدَأَ الْمَرْحَلَةُ الْأُولَى مِنَ الْعَمَلِ فِي مَطْلَعِ الشَّهْرِ الْقَادِمِ بِتَجْرِبَةِ خَطَّيْنِ جَدِيدَيْنِ لِلْحَافِلَاتِ. وَبَعْدَ تَقْيِيمِ التَّجْرِبَةِ، سَيَتِمُّ تَعْمِيمُ النَّمُوذَجِ عَلَى بَقِيَّةِ الْمُحَافَظَاتِ.",
       "ar_no_harakat": "ومن المقرر أن تبدأ المرحلة الأولى من العمل في مطلع الشهر القادم بتجربة خطين جديدين للحافلات. وبعد تقييم التجربة، سيتم تعميم النموذج على بقية المحافظات.",
-      "translationId": "Tahap pertama pengerjaan dijadwalkan dimulai pada awal bulan depan melalui uji coba dua jalur bus baru. Setelah hasil uji coba ditinjau, pola yang sama akan diterapkan di wilayah lainnya."
+      "translationId": "Tahap pertama pengerjaan dijadwalkan dimulai pada awal bulan depan melalui uji coba dua jalur bus baru. Setelah hasil uji coba ditinjau, pola yang sama akan diterapkan di wilayah lainnya.",
+      "kata": [
+        [
+          "dan termasuk",
+          "yang dijadwalkan",
+          "bahwa",
+          "dimulai",
+          "tahap",
+          "pertama",
+          "dari",
+          "pekerjaan",
+          "pada",
+          "awal",
+          "bulan",
+          "yang akan datang",
+          "dengan mencoba",
+          "dua jalur",
+          "baru (dua)",
+          "untuk bus-bus"
+        ],
+        [
+          "dan setelah",
+          "penilaian",
+          "uji coba",
+          "akan dilakukan",
+          "penerapan secara luas",
+          "model, contoh",
+          "atas",
+          "sisa",
+          "provinsi-provinsi"
+        ]
+      ]
     },
     {
       "id": "p10",
       "ar": "وَفِي خِتَامِ الْجَلْسَةِ، دَعَا الْمَجْلِسُ الْمُؤَسَّسَاتِ الْمَعْنِيَّةَ إِلَى نَشْرِ تَفَاصِيلِ الْجَدْوَلِ الزَّمَنِيِّ لِلْجُمْهُورِ. وَتَأْمُلُ السُّلُطَاتُ أَنْ يُسْهِمَ هَذَا التَّنْسِيقُ فِي تَحْسِينِ الْخَدَمَاتِ الْأَسَاسِيَّةِ خِلَالَ السَّنَوَاتِ الْقَادِمَةِ.",
       "ar_no_harakat": "وفي ختام الجلسة، دعا المجلس المؤسسات المعنية إلى نشر تفاصيل الجدول الزمني للجمهور. وتأمل السلطات أن يسهم هذا التنسيق في تحسين الخدمات الأساسية خلال السنوات القادمة.",
-      "translationId": "Di akhir sidang, dewan meminta instansi terkait mempublikasikan rincian jadwal kerja kepada masyarakat. Pihak berwenang berharap koordinasi ini dapat memperbaiki layanan dasar dalam beberapa tahun mendatang."
+      "translationId": "Di akhir sidang, dewan meminta instansi terkait mempublikasikan rincian jadwal kerja kepada masyarakat. Pihak berwenang berharap koordinasi ini dapat memperbaiki layanan dasar dalam beberapa tahun mendatang.",
+      "kata": [
+        [
+          "dan pada",
+          "penutup",
+          "sidang",
+          "mengajak, meminta",
+          "dewan",
+          "lembaga-lembaga",
+          "yang terkait",
+          "untuk",
+          "menyebarluaskan",
+          "rincian (jamak)",
+          "jadwal, tabel",
+          "waktu",
+          "kepada masyarakat"
+        ],
+        [
+          "dan berharap",
+          "pihak berwenang (jamak)",
+          "agar",
+          "berperan",
+          "ini",
+          "koordinasi",
+          "dalam",
+          "memperbaiki",
+          "layanan-layanan",
+          "dasar",
+          "selama",
+          "tahun-tahun",
+          "yang akan datang"
+        ]
+      ]
     }
   ],
   "keyConcepts": [
