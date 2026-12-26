@@ -52,7 +52,7 @@ export default function Landing() {
           </Link>
           <Link to="/berita" className="btn-fcc-secondary px-6 py-3 text-base">
             <Newspaper className="h-4 w-4" aria-hidden="true" />
-            Baca Contoh Berita (10 Paragraf)
+            Baca Berita & Dialog
           </Link>
         </div>
       </section>

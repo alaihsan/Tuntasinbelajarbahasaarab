@@ -1,0 +1,2783 @@
+[
+ {
+  "id": "berkenalan",
+  "level": "dasar",
+  "tema": "Berkenalan",
+  "situasi": "Dua orang baru bertemu di kelas bahasa.",
+  "judul": {
+   "ar": "التَّعَارُفُ",
+   "ar_no_harakat": "التعارف",
+   "arti": "Perkenalan",
+   "suara": "fb00811ee8d4.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Ahmad",
+    "ar": "السَّلَامُ عَلَيْكُمْ! اِسْمِي أَحْمَدُ.",
+    "ar_no_harakat": "السلام عليكم! اسمي أحمد.",
+    "arti": "Assalamualaikum! Nama saya Ahmad.",
+    "suara": "1547afa39d05.mp3"
+   },
+   {
+    "siapa": "Salma",
+    "ar": "وَعَلَيْكُمُ السَّلَامُ! أَنَا سَلْمَى.",
+    "ar_no_harakat": "وعليكم السلام! أنا سلمى.",
+    "arti": "Waalaikumsalam! Saya Salma.",
+    "suara": "359420e885b9.mp3"
+   },
+   {
+    "siapa": "Ahmad",
+    "ar": "مِنْ أَيْنَ أَنْتِ يَا سَلْمَى؟",
+    "ar_no_harakat": "من أين أنت يا سلمى؟",
+    "arti": "Kamu dari mana, Salma?",
+    "suara": "829da8a8a035.mp3"
+   },
+   {
+    "siapa": "Salma",
+    "ar": "أَنَا مِنْ إِنْدُونِيسِيَا. وَأَنْتَ؟",
+    "ar_no_harakat": "أنا من إندونيسيا. وأنت؟",
+    "arti": "Saya dari Indonesia. Dan kamu?",
+    "suara": "392cd71c53e8.mp3"
+   },
+   {
+    "siapa": "Ahmad",
+    "ar": "أَنَا مِنَ الْأُرْدُنِّ.",
+    "ar_no_harakat": "أنا من الأردن.",
+    "arti": "Saya dari Yordania.",
+    "suara": "a2326f0d9c1a.mp3"
+   },
+   {
+    "siapa": "Salma",
+    "ar": "تَشَرَّفْتُ بِلِقَائِكَ.",
+    "ar_no_harakat": "تشرفت بلقائك.",
+    "arti": "Senang bertemu denganmu.",
+    "suara": "09c6ed9a7c58.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "اِسْمٌ",
+    "ar_no_harakat": "اسم",
+    "arti": "nama",
+    "akar": "سمو",
+    "suara": "8fd9878719ae.mp3"
+   },
+   {
+    "ar": "مِنْ أَيْنَ",
+    "ar_no_harakat": "من أين",
+    "arti": "dari mana",
+    "suara": "ef1e65ac8419.mp3"
+   },
+   {
+    "ar": "لِقَاءٌ",
+    "ar_no_harakat": "لقاء",
+    "arti": "pertemuan",
+    "akar": "لقي",
+    "suara": "e446db770970.mp3"
+   }
+  ]
+ },
+ {
+  "id": "kabar",
+  "level": "dasar",
+  "tema": "Menanyakan Kabar",
+  "situasi": "Dua teman berpapasan pada pagi hari.",
+  "judul": {
+   "ar": "كَيْفَ حَالُكَ؟",
+   "ar_no_harakat": "كيف حالك؟",
+   "arti": "Apa kabarmu?",
+   "suara": "0605021321aa.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Umar",
+    "ar": "صَبَاحُ الْخَيْرِ يَا خَالِدُ!",
+    "ar_no_harakat": "صباح الخير يا خالد!",
+    "arti": "Selamat pagi, Khalid!",
+    "suara": "657c6ba7e862.mp3"
+   },
+   {
+    "siapa": "Khalid",
+    "ar": "صَبَاحُ النُّورِ يَا عُمَرُ!",
+    "ar_no_harakat": "صباح النور يا عمر!",
+    "arti": "Selamat pagi juga, Umar!",
+    "suara": "451567f6d0ba.mp3"
+   },
+   {
+    "siapa": "Umar",
+    "ar": "كَيْفَ حَالُكَ الْيَوْمَ؟",
+    "ar_no_harakat": "كيف حالك اليوم؟",
+    "arti": "Apa kabarmu hari ini?",
+    "suara": "13d0bd4f1197.mp3"
+   },
+   {
+    "siapa": "Khalid",
+    "ar": "أَنَا بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ. وَكَيْفَ حَالُ أُسْرَتِكَ؟",
+    "ar_no_harakat": "أنا بخير، والحمد لله. وكيف حال أسرتك؟",
+    "arti": "Saya baik, alhamdulillah. Bagaimana kabar keluargamu?",
+    "suara": "c79386dfdf4b.mp3"
+   },
+   {
+    "siapa": "Umar",
+    "ar": "هُمْ بِخَيْرٍ، شُكْرًا لَكَ.",
+    "ar_no_harakat": "هم بخير، شكرا لك.",
+    "arti": "Mereka baik, terima kasih.",
+    "suara": "ea9c3dad8191.mp3"
+   },
+   {
+    "siapa": "Khalid",
+    "ar": "مَعَ السَّلَامَةِ، إِلَى اللِّقَاءِ!",
+    "ar_no_harakat": "مع السلامة، إلى اللقاء!",
+    "arti": "Selamat jalan, sampai jumpa!",
+    "suara": "d3114b55b44e.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "صَبَاحٌ",
+    "ar_no_harakat": "صباح",
+    "arti": "pagi",
+    "akar": "صبح",
+    "suara": "8e5c395e6860.mp3"
+   },
+   {
+    "ar": "بِخَيْرٍ",
+    "ar_no_harakat": "بخير",
+    "arti": "baik, sehat",
+    "akar": "خير",
+    "suara": "e75cf5735b6d.mp3"
+   },
+   {
+    "ar": "أُسْرَةٌ",
+    "ar_no_harakat": "أسرة",
+    "arti": "keluarga",
+    "akar": "أسر",
+    "suara": "83f81eaa37b7.mp3"
+   }
+  ]
+ },
+ {
+  "id": "keluarga",
+  "level": "dasar",
+  "tema": "Foto Keluarga",
+  "situasi": "Layla melihat foto di kamar Nur.",
+  "judul": {
+   "ar": "صُورَةُ الْأُسْرَةِ",
+   "ar_no_harakat": "صورة الأسرة",
+   "arti": "Foto keluarga",
+   "suara": "923ee44828a8.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Layla",
+    "ar": "هَلْ هَذِهِ صُورَةُ أُسْرَتِكِ يَا نُورُ؟",
+    "ar_no_harakat": "هل هذه صورة أسرتك يا نور؟",
+    "arti": "Apakah ini foto keluargamu, Nur?",
+    "suara": "950c15e381ed.mp3"
+   },
+   {
+    "siapa": "Nur",
+    "ar": "نَعَمْ، هَذَا أَبِي وَهَذِهِ أُمِّي.",
+    "ar_no_harakat": "نعم، هذا أبي وهذه أمي.",
+    "arti": "Ya, ini ayahku dan ini ibuku.",
+    "suara": "1fdbbd7f4fc3.mp3"
+   },
+   {
+    "siapa": "Layla",
+    "ar": "وَمَنْ هَذَا الْوَلَدُ؟",
+    "ar_no_harakat": "ومن هذا الولد؟",
+    "arti": "Lalu siapa anak laki-laki ini?",
+    "suara": "77a544c6dbec.mp3"
+   },
+   {
+    "siapa": "Nur",
+    "ar": "هَذَا أَخِي الصَّغِيرُ، اِسْمُهُ يُوسُفُ.",
+    "ar_no_harakat": "هذا أخي الصغير، اسمه يوسف.",
+    "arti": "Ini adikku, namanya Yusuf.",
+    "suara": "5e960d5a4bc5.mp3"
+   },
+   {
+    "siapa": "Layla",
+    "ar": "كَمْ عُمْرُهُ؟",
+    "ar_no_harakat": "كم عمره؟",
+    "arti": "Berapa umurnya?",
+    "suara": "3b9886a2ce0b.mp3"
+   },
+   {
+    "siapa": "Nur",
+    "ar": "عُمْرُهُ سَبْعُ سَنَوَاتٍ.",
+    "ar_no_harakat": "عمره سبع سنوات.",
+    "arti": "Umurnya tujuh tahun.",
+    "suara": "7688aad02cb3.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "صُورَةٌ",
+    "ar_no_harakat": "صورة",
+    "arti": "foto, gambar",
+    "akar": "صور",
+    "suara": "7625a86f5b09.mp3"
+   },
+   {
+    "ar": "وَلَدٌ",
+    "ar_no_harakat": "ولد",
+    "arti": "anak laki-laki",
+    "akar": "ولد",
+    "suara": "ef7a497be3d4.mp3"
+   },
+   {
+    "ar": "عُمْرٌ",
+    "ar_no_harakat": "عمر",
+    "arti": "umur",
+    "akar": "عمر",
+    "suara": "212bba69c990.mp3"
+   }
+  ]
+ },
+ {
+  "id": "pasar",
+  "level": "dasar",
+  "tema": "Membeli Buah",
+  "situasi": "Tawar-menawar di pasar.",
+  "judul": {
+   "ar": "فِي سُوقِ الْفَاكِهَةِ",
+   "ar_no_harakat": "في سوق الفاكهة",
+   "arti": "Di pasar buah",
+   "suara": "81532f68e4f2.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Pembeli",
+    "ar": "بِكَمْ كِيلُو التُّفَّاحِ؟",
+    "ar_no_harakat": "بكم كيلو التفاح؟",
+    "arti": "Berapa harga sekilo apel?",
+    "suara": "69e911c61d5c.mp3"
+   },
+   {
+    "siapa": "Penjual",
+    "ar": "بِعَشَرَةِ رِيَالَاتٍ.",
+    "ar_no_harakat": "بعشرة ريالات.",
+    "arti": "Sepuluh riyal.",
+    "suara": "c3acca417630.mp3"
+   },
+   {
+    "siapa": "Pembeli",
+    "ar": "هَذَا غَالٍ! هَلْ يُمْكِنُ بِثَمَانِيَةٍ؟",
+    "ar_no_harakat": "هذا غال! هل يمكن بثمانية؟",
+    "arti": "Ini mahal! Bisa delapan?",
+    "suara": "35ee35a440dc.mp3"
+   },
+   {
+    "siapa": "Penjual",
+    "ar": "حَسَنًا، بِثَمَانِيَةِ رِيَالَاتٍ.",
+    "ar_no_harakat": "حسنا، بثمانية ريالات.",
+    "arti": "Baiklah, delapan riyal.",
+    "suara": "789335809b89.mp3"
+   },
+   {
+    "siapa": "Pembeli",
+    "ar": "أُرِيدُ كِيلُوَيْنِ مِنْ فَضْلِكَ.",
+    "ar_no_harakat": "أريد كيلوين من فضلك.",
+    "arti": "Saya mau dua kilo, tolong.",
+    "suara": "a179aaf358df.mp3"
+   },
+   {
+    "siapa": "Penjual",
+    "ar": "تَفَضَّلْ، شُكْرًا لَكَ.",
+    "ar_no_harakat": "تفضل، شكرا لك.",
+    "arti": "Silakan, terima kasih.",
+    "suara": "c7bfc3c12aeb.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "بِكَمْ",
+    "ar_no_harakat": "بكم",
+    "arti": "berapa harganya",
+    "suara": "6a0ee121e8b4.mp3"
+   },
+   {
+    "ar": "تُفَّاحٌ",
+    "ar_no_harakat": "تفاح",
+    "arti": "apel",
+    "suara": "00e77058bd2b.mp3"
+   },
+   {
+    "ar": "غَالٍ",
+    "ar_no_harakat": "غال",
+    "arti": "mahal",
+    "akar": "غلو",
+    "suara": "2d1a1b533ebd.mp3"
+   }
+  ]
+ },
+ {
+  "id": "restoran",
+  "level": "dasar",
+  "tema": "Di Restoran",
+  "situasi": "Tamu memesan makan siang.",
+  "judul": {
+   "ar": "فِي الْمَطْعَمِ",
+   "ar_no_harakat": "في المطعم",
+   "arti": "Di restoran",
+   "suara": "1a68a6ef1363.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Pelayan",
+    "ar": "أَهْلًا وَسَهْلًا! مَاذَا تُرِيدُ أَنْ تَأْكُلَ؟",
+    "ar_no_harakat": "أهلا وسهلا! ماذا تريد أن تأكل؟",
+    "arti": "Selamat datang! Anda mau makan apa?",
+    "suara": "e4d21f897f02.mp3"
+   },
+   {
+    "siapa": "Tamu",
+    "ar": "أُرِيدُ دَجَاجًا مَعَ الْأَرُزِّ.",
+    "ar_no_harakat": "أريد دجاجا مع الأرز.",
+    "arti": "Saya mau ayam dengan nasi.",
+    "suara": "31a91806b9e3.mp3"
+   },
+   {
+    "siapa": "Pelayan",
+    "ar": "وَمَاذَا تَشْرَبُ؟",
+    "ar_no_harakat": "وماذا تشرب؟",
+    "arti": "Minumnya apa?",
+    "suara": "a883c74ec171.mp3"
+   },
+   {
+    "siapa": "Tamu",
+    "ar": "عَصِيرَ بُرْتُقَالٍ بِدُونِ سُكَّرٍ، مِنْ فَضْلِكَ.",
+    "ar_no_harakat": "عصير برتقال بدون سكر، من فضلك.",
+    "arti": "Jus jeruk tanpa gula, tolong.",
+    "suara": "921d9171ab2b.mp3"
+   },
+   {
+    "siapa": "Pelayan",
+    "ar": "هَلْ تُرِيدُ شَيْئًا آخَرَ؟",
+    "ar_no_harakat": "هل تريد شيئا آخر؟",
+    "arti": "Ada yang lain?",
+    "suara": "16ddc4838c7d.mp3"
+   },
+   {
+    "siapa": "Tamu",
+    "ar": "لَا، شُكْرًا. الْحِسَابُ لَوْ سَمَحْتَ.",
+    "ar_no_harakat": "لا، شكرا. الحساب لو سمحت.",
+    "arti": "Tidak, terima kasih. Tolong tagihannya.",
+    "suara": "919f21546001.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "مَطْعَمٌ",
+    "ar_no_harakat": "مطعم",
+    "arti": "restoran",
+    "akar": "طعم",
+    "suara": "dad00cffec5c.mp3"
+   },
+   {
+    "ar": "دَجَاجٌ",
+    "ar_no_harakat": "دجاج",
+    "arti": "ayam",
+    "akar": "دجج",
+    "suara": "98f3d9e24e13.mp3"
+   },
+   {
+    "ar": "حِسَابٌ",
+    "ar_no_harakat": "حساب",
+    "arti": "tagihan; hitungan",
+    "akar": "حسب",
+    "suara": "b988a692aee1.mp3"
+   }
+  ]
+ },
+ {
+  "id": "jalan",
+  "level": "dasar",
+  "tema": "Bertanya Arah",
+  "situasi": "Seorang musafir mencari masjid.",
+  "judul": {
+   "ar": "أَيْنَ الْمَسْجِدُ؟",
+   "ar_no_harakat": "أين المسجد؟",
+   "arti": "Di mana masjid?",
+   "suara": "390caab4f627.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Musafir",
+    "ar": "عَفْوًا، أَيْنَ الْمَسْجِدُ؟",
+    "ar_no_harakat": "عفوا، أين المسجد؟",
+    "arti": "Permisi, di mana masjid?",
+    "suara": "3949098fc802.mp3"
+   },
+   {
+    "siapa": "Warga",
+    "ar": "اِمْشِ إِلَى الْأَمَامِ، ثُمَّ اتَّجِهْ يَمِينًا.",
+    "ar_no_harakat": "امش إلى الأمام، ثم اتجه يمينا.",
+    "arti": "Jalan lurus ke depan, lalu belok kanan.",
+    "suara": "76c9d5b13689.mp3"
+   },
+   {
+    "siapa": "Musafir",
+    "ar": "هَلْ هُوَ بَعِيدٌ؟",
+    "ar_no_harakat": "هل هو بعيد؟",
+    "arti": "Apakah jauh?",
+    "suara": "66e314fc7cf4.mp3"
+   },
+   {
+    "siapa": "Warga",
+    "ar": "لَا، هُوَ قَرِيبٌ، خَمْسُ دَقَائِقَ مَشْيًا.",
+    "ar_no_harakat": "لا، هو قريب، خمس دقائق مشيا.",
+    "arti": "Tidak, dekat, lima menit berjalan kaki.",
+    "suara": "f1eb5c6fa662.mp3"
+   },
+   {
+    "siapa": "Musafir",
+    "ar": "شُكْرًا جَزِيلًا!",
+    "ar_no_harakat": "شكرا جزيلا!",
+    "arti": "Terima kasih banyak!",
+    "suara": "b5f6df4d4c1e.mp3"
+   },
+   {
+    "siapa": "Warga",
+    "ar": "عَفْوًا، بَارَكَ اللَّهُ فِيكَ.",
+    "ar_no_harakat": "عفوا، بارك الله فيك.",
+    "arti": "Sama-sama, semoga Allah memberkahi Anda.",
+    "suara": "da06e5181d76.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "مَسْجِدٌ",
+    "ar_no_harakat": "مسجد",
+    "arti": "masjid",
+    "akar": "سجد",
+    "suara": "f5e111bd990d.mp3"
+   },
+   {
+    "ar": "يَمِينًا",
+    "ar_no_harakat": "يمينا",
+    "arti": "ke kanan",
+    "akar": "يمن",
+    "suara": "1a06a1cb4928.mp3"
+   },
+   {
+    "ar": "قَرِيبٌ",
+    "ar_no_harakat": "قريب",
+    "arti": "dekat",
+    "akar": "قرب",
+    "suara": "2557e9764f77.mp3"
+   }
+  ]
+ },
+ {
+  "id": "jam",
+  "level": "dasar",
+  "tema": "Pukul Berapa?",
+  "situasi": "Dua murid bersiap ke sekolah.",
+  "judul": {
+   "ar": "كَمِ السَّاعَةُ؟",
+   "ar_no_harakat": "كم الساعة؟",
+   "arti": "Pukul berapa?",
+   "suara": "cfa3b554055e.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Fatimah",
+    "ar": "كَمِ السَّاعَةُ الْآنَ يَا مَرْيَمُ؟",
+    "ar_no_harakat": "كم الساعة الآن يا مريم؟",
+    "arti": "Pukul berapa sekarang, Maryam?",
+    "suara": "de633bf4baa4.mp3"
+   },
+   {
+    "siapa": "Maryam",
+    "ar": "السَّاعَةُ السَّابِعَةُ وَالنِّصْفُ.",
+    "ar_no_harakat": "الساعة السابعة والنصف.",
+    "arti": "Pukul setengah delapan.",
+    "suara": "c071fcacf15d.mp3"
+   },
+   {
+    "siapa": "Fatimah",
+    "ar": "مَتَى يَبْدَأُ الدَّرْسُ؟",
+    "ar_no_harakat": "متى يبدأ الدرس؟",
+    "arti": "Kapan pelajaran dimulai?",
+    "suara": "7917f3d99899.mp3"
+   },
+   {
+    "siapa": "Maryam",
+    "ar": "يَبْدَأُ فِي السَّاعَةِ الثَّامِنَةِ.",
+    "ar_no_harakat": "يبدأ في الساعة الثامنة.",
+    "arti": "Mulai pukul delapan.",
+    "suara": "e79d33c7dcab.mp3"
+   },
+   {
+    "siapa": "Fatimah",
+    "ar": "هَيَّا نَذْهَبْ إِلَى الْمَدْرَسَةِ!",
+    "ar_no_harakat": "هيا نذهب إلى المدرسة!",
+    "arti": "Ayo kita pergi ke sekolah!",
+    "suara": "2d1e58b0cc64.mp3"
+   },
+   {
+    "siapa": "Maryam",
+    "ar": "نَعَمْ، لَا أُرِيدُ أَنْ أَتَأَخَّرَ.",
+    "ar_no_harakat": "نعم، لا أريد أن أتأخر.",
+    "arti": "Ya, saya tidak mau terlambat.",
+    "suara": "968734e3382d.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "سَاعَةٌ",
+    "ar_no_harakat": "ساعة",
+    "arti": "jam",
+    "akar": "سوع",
+    "suara": "ac9b3059e0fc.mp3"
+   },
+   {
+    "ar": "دَرْسٌ",
+    "ar_no_harakat": "درس",
+    "arti": "pelajaran",
+    "akar": "درس",
+    "suara": "d13ac4ee73ac.mp3"
+   },
+   {
+    "ar": "تَأَخَّرَ",
+    "ar_no_harakat": "تأخر",
+    "arti": "terlambat",
+    "akar": "أخر",
+    "suara": "7289c9a315d1.mp3"
+   }
+  ]
+ },
+ {
+  "id": "kelas",
+  "level": "dasar",
+  "tema": "Bertanya di Kelas",
+  "situasi": "Murid menanyakan arti sebuah kata.",
+  "judul": {
+   "ar": "فِي الْفَصْلِ",
+   "ar_no_harakat": "في الفصل",
+   "arti": "Di kelas",
+   "suara": "f9e3e4afe71d.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Guru",
+    "ar": "اِفْتَحُوا الْكِتَابَ مِنْ فَضْلِكُمْ.",
+    "ar_no_harakat": "افتحوا الكتاب من فضلكم.",
+    "arti": "Tolong buka bukunya.",
+    "suara": "41fe1096d956.mp3"
+   },
+   {
+    "siapa": "Murid",
+    "ar": "يَا أُسْتَاذُ، مَا مَعْنَى كَلِمَةِ نَبَأٍ؟",
+    "ar_no_harakat": "يا أستاذ، ما معنى كلمة نبأ؟",
+    "arti": "Pak, apa arti kata naba'?",
+    "suara": "050e563b211f.mp3"
+   },
+   {
+    "siapa": "Guru",
+    "ar": "مَعْنَاهَا خَبَرٌ مُهِمٌّ.",
+    "ar_no_harakat": "معناها خبر مهم.",
+    "arti": "Artinya berita penting.",
+    "suara": "16cf5376ea92.mp3"
+   },
+   {
+    "siapa": "Murid",
+    "ar": "هَلْ يُمْكِنُ أَنْ تُعِيدَ مِنْ فَضْلِكَ؟",
+    "ar_no_harakat": "هل يمكن أن تعيد من فضلك؟",
+    "arti": "Bisa tolong diulang?",
+    "suara": "b7b7c725ad0c.mp3"
+   },
+   {
+    "siapa": "Guru",
+    "ar": "نَعَمْ، النَّبَأُ هُوَ الْخَبَرُ الْمُهِمُّ.",
+    "ar_no_harakat": "نعم، النبأ هو الخبر المهم.",
+    "arti": "Ya, naba' adalah berita yang penting.",
+    "suara": "958f8408aa8d.mp3"
+   },
+   {
+    "siapa": "Murid",
+    "ar": "فَهِمْتُ الْآنَ، شُكْرًا يَا أُسْتَاذُ.",
+    "ar_no_harakat": "فهمت الآن، شكرا يا أستاذ.",
+    "arti": "Sekarang saya paham, terima kasih, Pak.",
+    "suara": "3eb269e4be4a.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "مَعْنًى",
+    "ar_no_harakat": "معنى",
+    "arti": "arti, makna",
+    "akar": "عني",
+    "suara": "c8d86abfc959.mp3"
+   },
+   {
+    "ar": "نَبَأٌ",
+    "ar_no_harakat": "نبأ",
+    "arti": "berita penting",
+    "akar": "نبأ",
+    "suara": "079e2d4a06d7.mp3"
+   },
+   {
+    "ar": "فَهِمَ",
+    "ar_no_harakat": "فهم",
+    "arti": "memahami",
+    "akar": "فهم",
+    "suara": "9f50eaf32f77.mp3"
+   }
+  ]
+ },
+ {
+  "id": "cuaca-telepon",
+  "level": "dasar",
+  "tema": "Cuaca Lewat Telepon",
+  "situasi": "Dua teman di kota yang berbeda.",
+  "judul": {
+   "ar": "كَيْفَ الْجَوُّ عِنْدَكُمْ؟",
+   "ar_no_harakat": "كيف الجو عندكم؟",
+   "arti": "Bagaimana cuaca di tempatmu?",
+   "suara": "3c389bf32f98.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Hasan",
+    "ar": "كَيْفَ الْجَوُّ عِنْدَكُمْ؟",
+    "ar_no_harakat": "كيف الجو عندكم؟",
+    "arti": "Bagaimana cuaca di tempatmu?",
+    "suara": "3c389bf32f98.mp3"
+   },
+   {
+    "siapa": "Ali",
+    "ar": "الْجَوُّ بَارِدٌ وَالْمَطَرُ يَنْزِلُ.",
+    "ar_no_harakat": "الجو بارد والمطر ينزل.",
+    "arti": "Cuacanya dingin dan hujan turun.",
+    "suara": "eace05879897.mp3"
+   },
+   {
+    "siapa": "Hasan",
+    "ar": "عِنْدَنَا الشَّمْسُ حَارَّةٌ جِدًّا.",
+    "ar_no_harakat": "عندنا الشمس حارة جدا.",
+    "arti": "Di tempat kami mataharinya sangat panas.",
+    "suara": "8213b8d0b230.mp3"
+   },
+   {
+    "siapa": "Ali",
+    "ar": "هَلْ تَذْهَبُ إِلَى الْبَحْرِ؟",
+    "ar_no_harakat": "هل تذهب إلى البحر؟",
+    "arti": "Apakah kamu pergi ke laut?",
+    "suara": "e979034e98b3.mp3"
+   },
+   {
+    "siapa": "Hasan",
+    "ar": "نَعَمْ، أَذْهَبُ مَعَ أَصْدِقَائِي غَدًا.",
+    "ar_no_harakat": "نعم، أذهب مع أصدقائي غدا.",
+    "arti": "Ya, saya pergi bersama teman-teman besok.",
+    "suara": "a234ce427910.mp3"
+   },
+   {
+    "siapa": "Ali",
+    "ar": "رِحْلَةً سَعِيدَةً!",
+    "ar_no_harakat": "رحلة سعيدة!",
+    "arti": "Selamat jalan-jalan!",
+    "suara": "fce0590c764e.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "جَوٌّ",
+    "ar_no_harakat": "جو",
+    "arti": "cuaca, udara",
+    "akar": "جوو",
+    "suara": "335a56d41bbe.mp3"
+   },
+   {
+    "ar": "بَارِدٌ",
+    "ar_no_harakat": "بارد",
+    "arti": "dingin",
+    "akar": "برد",
+    "suara": "b42bf8999be2.mp3"
+   },
+   {
+    "ar": "شَمْسٌ",
+    "ar_no_harakat": "شمس",
+    "arti": "matahari",
+    "akar": "شمس",
+    "suara": "90fac5bf0987.mp3"
+   }
+  ]
+ },
+ {
+  "id": "koran",
+  "level": "dasar",
+  "tema": "Kakek Membaca Koran",
+  "situasi": "Seorang cucu bertanya tentang berita.",
+  "judul": {
+   "ar": "أَخْبَارُ الْيَوْمِ",
+   "ar_no_harakat": "أخبار اليوم",
+   "arti": "Berita hari ini",
+   "suara": "4b5d305208ae.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Cucu",
+    "ar": "مَاذَا تَقْرَأُ يَا جَدِّي؟",
+    "ar_no_harakat": "ماذا تقرأ يا جدي؟",
+    "arti": "Kakek membaca apa?",
+    "suara": "27fd211ed850.mp3"
+   },
+   {
+    "siapa": "Kakek",
+    "ar": "أَقْرَأُ أَخْبَارَ الْيَوْمِ فِي الْجَرِيدَةِ.",
+    "ar_no_harakat": "أقرأ أخبار اليوم في الجريدة.",
+    "arti": "Kakek membaca berita hari ini di koran.",
+    "suara": "6bff4c1fb524.mp3"
+   },
+   {
+    "siapa": "Cucu",
+    "ar": "هَلْ هُنَاكَ خَبَرٌ جَمِيلٌ؟",
+    "ar_no_harakat": "هل هناك خبر جميل؟",
+    "arti": "Apakah ada berita bagus?",
+    "suara": "0838d547ca32.mp3"
+   },
+   {
+    "siapa": "Kakek",
+    "ar": "نَعَمْ، فَازَ فَرِيقُنَا أَمْسِ!",
+    "ar_no_harakat": "نعم، فاز فريقنا أمس!",
+    "arti": "Ya, tim kita menang kemarin!",
+    "suara": "f7bfe36ae452.mp3"
+   },
+   {
+    "siapa": "Cucu",
+    "ar": "حَقًّا؟ مَنْ سَجَّلَ الْهَدَفَ؟",
+    "ar_no_harakat": "حقا؟ من سجل الهدف؟",
+    "arti": "Benarkah? Siapa yang mencetak gol?",
+    "suara": "79c46de60d4b.mp3"
+   },
+   {
+    "siapa": "Kakek",
+    "ar": "سَجَّلَهُ اللَّاعِبُ سَامِي.",
+    "ar_no_harakat": "سجله اللاعب سامي.",
+    "arti": "Yang mencetaknya pemain bernama Sami.",
+    "suara": "8e6a378eef04.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "خَبَرٌ",
+    "ar_no_harakat": "خبر",
+    "arti": "berita",
+    "akar": "خبر",
+    "suara": "f8ee8713c055.mp3"
+   },
+   {
+    "ar": "جَرِيدَةٌ",
+    "ar_no_harakat": "جريدة",
+    "arti": "koran",
+    "akar": "جرد",
+    "suara": "373715359bf5.mp3"
+   },
+   {
+    "ar": "جَدٌّ",
+    "ar_no_harakat": "جد",
+    "arti": "kakek",
+    "akar": "جدد",
+    "suara": "7d7c9320b882.mp3"
+   }
+  ]
+ },
+ {
+  "id": "dokter",
+  "level": "menengah",
+  "tema": "Di Klinik",
+  "situasi": "Pasien memeriksakan diri ke dokter.",
+  "judul": {
+   "ar": "عِنْدَ الطَّبِيبِ",
+   "ar_no_harakat": "عند الطبيب",
+   "arti": "Di tempat dokter",
+   "suara": "a0117b9da6d0.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Dokter",
+    "ar": "مَا الَّذِي يُؤْلِمُكَ؟",
+    "ar_no_harakat": "ما الذي يؤلمك؟",
+    "arti": "Apa yang sakit?",
+    "suara": "5e9d08979369.mp3"
+   },
+   {
+    "siapa": "Pasien",
+    "ar": "عِنْدِي صُدَاعٌ وَحَرَارَةٌ مُنْذُ يَوْمَيْنِ.",
+    "ar_no_harakat": "عندي صداع وحرارة منذ يومين.",
+    "arti": "Saya sakit kepala dan demam sejak dua hari lalu.",
+    "suara": "ed56ce74a776.mp3"
+   },
+   {
+    "siapa": "Dokter",
+    "ar": "هَلْ تَسْعُلُ فِي اللَّيْلِ؟",
+    "ar_no_harakat": "هل تسعل في الليل؟",
+    "arti": "Apakah Anda batuk pada malam hari?",
+    "suara": "d746bc4abee6.mp3"
+   },
+   {
+    "siapa": "Pasien",
+    "ar": "نَعَمْ، وَلَا أَسْتَطِيعُ النَّوْمَ جَيِّدًا.",
+    "ar_no_harakat": "نعم، ولا أستطيع النوم جيدا.",
+    "arti": "Ya, dan saya tidak bisa tidur nyenyak.",
+    "suara": "5d66b7812d73.mp3"
+   },
+   {
+    "siapa": "Dokter",
+    "ar": "اِفْتَحْ فَمَكَ مِنْ فَضْلِكَ. عِنْدَكَ الْتِهَابٌ بَسِيطٌ فِي الْحَلْقِ.",
+    "ar_no_harakat": "افتح فمك من فضلك. عندك التهاب بسيط في الحلق.",
+    "arti": "Tolong buka mulut Anda. Ada radang ringan di tenggorokan.",
+    "suara": "aa45bc93aa56.mp3"
+   },
+   {
+    "siapa": "Pasien",
+    "ar": "هَلْ أَحْتَاجُ إِلَى دَوَاءٍ؟",
+    "ar_no_harakat": "هل أحتاج إلى دواء؟",
+    "arti": "Apakah saya perlu obat?",
+    "suara": "0c3b18256253.mp3"
+   },
+   {
+    "siapa": "Dokter",
+    "ar": "نَعَمْ، خُذْ هَذَا الدَّوَاءَ ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ بَعْدَ الطَّعَامِ.",
+    "ar_no_harakat": "نعم، خذ هذا الدواء ثلاث مرات في اليوم بعد الطعام.",
+    "arti": "Ya, minum obat ini tiga kali sehari sesudah makan.",
+    "suara": "cf87e3d6510c.mp3"
+   },
+   {
+    "siapa": "Pasien",
+    "ar": "شُكْرًا يَا دُكْتُورُ، سَأَفْعَلُ ذَلِكَ.",
+    "ar_no_harakat": "شكرا يا دكتور، سأفعل ذلك.",
+    "arti": "Terima kasih, Dok, akan saya lakukan.",
+    "suara": "f4ab3303fc7c.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "صُدَاعٌ",
+    "ar_no_harakat": "صداع",
+    "arti": "sakit kepala",
+    "akar": "صدع",
+    "suara": "a9d6a919ada3.mp3"
+   },
+   {
+    "ar": "دَوَاءٌ",
+    "ar_no_harakat": "دواء",
+    "arti": "obat",
+    "akar": "دوي",
+    "suara": "7cd767af6b40.mp3"
+   },
+   {
+    "ar": "اِلْتِهَابٌ",
+    "ar_no_harakat": "التهاب",
+    "arti": "radang",
+    "akar": "لهب",
+    "suara": "e8383405fe23.mp3"
+   },
+   {
+    "ar": "سَعَلَ",
+    "ar_no_harakat": "سعل",
+    "arti": "batuk",
+    "akar": "سعل",
+    "suara": "457062599c33.mp3"
+   }
+  ]
+ },
+ {
+  "id": "hotel",
+  "level": "menengah",
+  "tema": "Masuk Hotel",
+  "situasi": "Tamu melapor di meja resepsionis.",
+  "judul": {
+   "ar": "فِي الْفُنْدُقِ",
+   "ar_no_harakat": "في الفندق",
+   "arti": "Di hotel",
+   "suara": "0bed70e31384.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Tamu",
+    "ar": "مَسَاءُ الْخَيْرِ، عِنْدِي حَجْزٌ بِاسْمِ فَارِسٍ.",
+    "ar_no_harakat": "مساء الخير، عندي حجز باسم فارس.",
+    "arti": "Selamat malam, saya punya pesanan kamar atas nama Faris.",
+    "suara": "0b7ea4da1ab1.mp3"
+   },
+   {
+    "siapa": "Resepsionis",
+    "ar": "أَهْلًا بِكَ. هَلْ يُمْكِنُنِي أَنْ أَرَى جَوَازَ سَفَرِكَ؟",
+    "ar_no_harakat": "أهلا بك. هل يمكنني أن أرى جواز سفرك؟",
+    "arti": "Selamat datang. Bolehkah saya melihat paspor Anda?",
+    "suara": "1e725d4227b5.mp3"
+   },
+   {
+    "siapa": "Tamu",
+    "ar": "تَفَضَّلْ. هَلِ الْفَطُورُ مَشْمُولٌ فِي السِّعْرِ؟",
+    "ar_no_harakat": "تفضل. هل الفطور مشمول في السعر؟",
+    "arti": "Silakan. Apakah sarapan sudah termasuk dalam harga?",
+    "suara": "6c9c7a5da0e5.mp3"
+   },
+   {
+    "siapa": "Resepsionis",
+    "ar": "نَعَمْ، يُقَدَّمُ الْفَطُورُ مِنَ السَّاعَةِ السَّابِعَةِ حَتَّى الْعَاشِرَةِ.",
+    "ar_no_harakat": "نعم، يقدم الفطور من الساعة السابعة حتى العاشرة.",
+    "arti": "Ya, sarapan disajikan dari pukul tujuh sampai pukul sepuluh.",
+    "suara": "846b36db00e4.mp3"
+   },
+   {
+    "siapa": "Tamu",
+    "ar": "رَائِعٌ. وَهَلْ يُوجَدُ إِنْتَرْنِتْ فِي الْغُرْفَةِ؟",
+    "ar_no_harakat": "رائع. وهل يوجد إنترنت في الغرفة؟",
+    "arti": "Bagus. Apakah ada internet di kamar?",
+    "suara": "05c27e3ae5be.mp3"
+   },
+   {
+    "siapa": "Resepsionis",
+    "ar": "بِالتَّأْكِيدِ، كَلِمَةُ الْمُرُورِ مَكْتُوبَةٌ عَلَى الْبِطَاقَةِ.",
+    "ar_no_harakat": "بالتأكيد، كلمة المرور مكتوبة على البطاقة.",
+    "arti": "Tentu, kata sandinya tertulis di kartu.",
+    "suara": "cef0e92b3a0d.mp3"
+   },
+   {
+    "siapa": "Tamu",
+    "ar": "فِي أَيِّ طَابَقٍ غُرْفَتِي؟",
+    "ar_no_harakat": "في أي طابق غرفتي؟",
+    "arti": "Kamar saya di lantai berapa?",
+    "suara": "2269ad1e8651.mp3"
+   },
+   {
+    "siapa": "Resepsionis",
+    "ar": "فِي الطَّابَقِ الرَّابِعِ، وَالْمِصْعَدُ عَلَى الْيَسَارِ.",
+    "ar_no_harakat": "في الطابق الرابع، والمصعد على اليسار.",
+    "arti": "Di lantai empat, liftnya di sebelah kiri.",
+    "suara": "138a3598771c.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "حَجْزٌ",
+    "ar_no_harakat": "حجز",
+    "arti": "pemesanan",
+    "akar": "حجز",
+    "suara": "d50a297e11cb.mp3"
+   },
+   {
+    "ar": "جَوَازُ سَفَرٍ",
+    "ar_no_harakat": "جواز سفر",
+    "arti": "paspor",
+    "suara": "2f59c224097d.mp3"
+   },
+   {
+    "ar": "طَابَقٌ",
+    "ar_no_harakat": "طابق",
+    "arti": "lantai (gedung)",
+    "akar": "طبق",
+    "suara": "3f7eeceb995c.mp3"
+   },
+   {
+    "ar": "مِصْعَدٌ",
+    "ar_no_harakat": "مصعد",
+    "arti": "lift",
+    "akar": "صعد",
+    "suara": "31814282414c.mp3"
+   }
+  ]
+ },
+ {
+  "id": "bandara",
+  "level": "menengah",
+  "tema": "Di Bandara",
+  "situasi": "Penumpang melapor sebelum terbang.",
+  "judul": {
+   "ar": "فِي الْمَطَارِ",
+   "ar_no_harakat": "في المطار",
+   "arti": "Di bandara",
+   "suara": "e6fbe8a467f5.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Petugas",
+    "ar": "إِلَى أَيْنَ تُسَافِرُ الْيَوْمَ؟",
+    "ar_no_harakat": "إلى أين تسافر اليوم؟",
+    "arti": "Anda bepergian ke mana hari ini?",
+    "suara": "0c9918e9a11d.mp3"
+   },
+   {
+    "siapa": "Penumpang",
+    "ar": "أُسَافِرُ إِلَى الْقَاهِرَةِ.",
+    "ar_no_harakat": "أسافر إلى القاهرة.",
+    "arti": "Saya pergi ke Kairo.",
+    "suara": "b3e03abe6e4b.mp3"
+   },
+   {
+    "siapa": "Petugas",
+    "ar": "كَمْ حَقِيبَةً مَعَكَ؟",
+    "ar_no_harakat": "كم حقيبة معك؟",
+    "arti": "Berapa tas yang Anda bawa?",
+    "suara": "87d44557f391.mp3"
+   },
+   {
+    "siapa": "Penumpang",
+    "ar": "حَقِيبَةٌ كَبِيرَةٌ وَاحِدَةٌ وَحَقِيبَةُ يَدٍ.",
+    "ar_no_harakat": "حقيبة كبيرة واحدة وحقيبة يد.",
+    "arti": "Satu koper besar dan satu tas tangan.",
+    "suara": "3364625b55f5.mp3"
+   },
+   {
+    "siapa": "Petugas",
+    "ar": "هَلْ تُفَضِّلُ مَقْعَدًا بِجَانِبِ النَّافِذَةِ؟",
+    "ar_no_harakat": "هل تفضل مقعدا بجانب النافذة؟",
+    "arti": "Apakah Anda lebih suka kursi dekat jendela?",
+    "suara": "d04674999d65.mp3"
+   },
+   {
+    "siapa": "Penumpang",
+    "ar": "نَعَمْ، إِذَا كَانَ ذَلِكَ مُمْكِنًا. هَلِ الرِّحْلَةُ فِي مَوْعِدِهَا؟",
+    "ar_no_harakat": "نعم، إذا كان ذلك ممكنا. هل الرحلة في موعدها؟",
+    "arti": "Ya, kalau bisa. Apakah penerbangannya tepat waktu?",
+    "suara": "9db3a7f0e1c2.mp3"
+   },
+   {
+    "siapa": "Petugas",
+    "ar": "لِلْأَسَفِ، تَأَخَّرَتْ نِصْفَ سَاعَةٍ بِسَبَبِ الطَّقْسِ.",
+    "ar_no_harakat": "للأسف، تأخرت نصف ساعة بسبب الطقس.",
+    "arti": "Sayangnya, terlambat setengah jam karena cuaca.",
+    "suara": "b47262b4583c.mp3"
+   },
+   {
+    "siapa": "Penumpang",
+    "ar": "لَا مُشْكِلَةَ، سَأَنْتَظِرُ فِي الْمَقْهَى.",
+    "ar_no_harakat": "لا مشكلة، سأنتظر في المقهى.",
+    "arti": "Tidak masalah, saya akan menunggu di kafe.",
+    "suara": "5f20250759a5.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "سَافَرَ",
+    "ar_no_harakat": "سافر",
+    "arti": "bepergian",
+    "akar": "سفر",
+    "suara": "97153b5c2c85.mp3"
+   },
+   {
+    "ar": "حَقِيبَةٌ",
+    "ar_no_harakat": "حقيبة",
+    "arti": "tas, koper",
+    "akar": "حقب",
+    "suara": "b003ecf6acba.mp3"
+   },
+   {
+    "ar": "مَقْعَدٌ",
+    "ar_no_harakat": "مقعد",
+    "arti": "kursi",
+    "akar": "قعد",
+    "suara": "6aa65af03983.mp3"
+   },
+   {
+    "ar": "مَوْعِدٌ",
+    "ar_no_harakat": "موعد",
+    "arti": "jadwal, janji",
+    "akar": "وعد",
+    "suara": "e7c5ea7539f9.mp3"
+   }
+  ]
+ },
+ {
+  "id": "lamaran",
+  "level": "menengah",
+  "tema": "Wawancara Kerja",
+  "situasi": "Huda melamar kerja di koran.",
+  "judul": {
+   "ar": "مُقَابَلَةُ عَمَلٍ",
+   "ar_no_harakat": "مقابلة عمل",
+   "arti": "Wawancara kerja",
+   "suara": "8da5be8d9f57.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Manajer",
+    "ar": "أَهْلًا بِكِ يَا هُدَى. حَدِّثِينِي عَنْ نَفْسِكِ.",
+    "ar_no_harakat": "أهلا بك يا هدى. حدثيني عن نفسك.",
+    "arti": "Selamat datang, Huda. Ceritakan tentang diri Anda.",
+    "suara": "d5d98685fd9e.mp3"
+   },
+   {
+    "siapa": "Huda",
+    "ar": "تَخَرَّجْتُ فِي كُلِّيَّةِ الْإِعْلَامِ قَبْلَ عَامَيْنِ.",
+    "ar_no_harakat": "تخرجت في كلية الإعلام قبل عامين.",
+    "arti": "Saya lulus dari fakultas media dua tahun lalu.",
+    "suara": "d07b8c0f23ee.mp3"
+   },
+   {
+    "siapa": "Manajer",
+    "ar": "هَلْ لَدَيْكِ خِبْرَةٌ فِي الْعَمَلِ الصَّحَفِيِّ؟",
+    "ar_no_harakat": "هل لديك خبرة في العمل الصحفي؟",
+    "arti": "Apakah Anda punya pengalaman kerja jurnalistik?",
+    "suara": "4a0be3dd60f7.mp3"
+   },
+   {
+    "siapa": "Huda",
+    "ar": "نَعَمْ، عَمِلْتُ فِي مَوْقِعٍ إِخْبَارِيٍّ لِمُدَّةِ سَنَةٍ.",
+    "ar_no_harakat": "نعم، عملت في موقع إخباري لمدة سنة.",
+    "arti": "Ya, saya bekerja di situs berita selama setahun.",
+    "suara": "60fb4d440e32.mp3"
+   },
+   {
+    "siapa": "Manajer",
+    "ar": "لِمَاذَا تَرْغَبِينَ فِي الْعَمَلِ مَعَنَا؟",
+    "ar_no_harakat": "لماذا ترغبين في العمل معنا؟",
+    "arti": "Mengapa Anda ingin bekerja bersama kami?",
+    "suara": "1525523cd0d2.mp3"
+   },
+   {
+    "siapa": "Huda",
+    "ar": "لِأَنَّ جَرِيدَتَكُمْ مَعْرُوفَةٌ بِدِقَّتِهَا.",
+    "ar_no_harakat": "لأن جريدتكم معروفة بدقتها.",
+    "arti": "Karena koran Anda dikenal teliti.",
+    "suara": "2039f8acb1d0.mp3"
+   },
+   {
+    "siapa": "Manajer",
+    "ar": "مَتَى يُمْكِنُكِ أَنْ تَبْدَئِي؟",
+    "ar_no_harakat": "متى يمكنك أن تبدئي؟",
+    "arti": "Kapan Anda bisa mulai?",
+    "suara": "c52e96a53077.mp3"
+   },
+   {
+    "siapa": "Huda",
+    "ar": "أَسْتَطِيعُ أَنْ أَبْدَأَ مِنْ أَوَّلِ الشَّهْرِ الْقَادِمِ.",
+    "ar_no_harakat": "أستطيع أن أبدأ من أول الشهر القادم.",
+    "arti": "Saya bisa mulai dari awal bulan depan.",
+    "suara": "6713494f19fb.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "خِبْرَةٌ",
+    "ar_no_harakat": "خبرة",
+    "arti": "pengalaman",
+    "akar": "خبر",
+    "suara": "812c8586b8a9.mp3"
+   },
+   {
+    "ar": "تَخَرَّجَ",
+    "ar_no_harakat": "تخرج",
+    "arti": "lulus",
+    "akar": "خرج",
+    "suara": "c580f1e6e8e9.mp3"
+   },
+   {
+    "ar": "رَغِبَ فِي",
+    "ar_no_harakat": "رغب في",
+    "arti": "ingin",
+    "akar": "رغب",
+    "suara": "06f4456d35d7.mp3"
+   },
+   {
+    "ar": "مَوْقِعٌ",
+    "ar_no_harakat": "موقع",
+    "arti": "situs; lokasi",
+    "akar": "وقع",
+    "suara": "7e1d4cfc68c9.mp3"
+   }
+  ]
+ },
+ {
+  "id": "kehilangan",
+  "level": "menengah",
+  "tema": "Ponsel Hilang",
+  "situasi": "Seorang warga melapor ke polisi.",
+  "judul": {
+   "ar": "فِي مَرْكَزِ الشُّرْطَةِ",
+   "ar_no_harakat": "في مركز الشرطة",
+   "arti": "Di kantor polisi",
+   "suara": "1fb70655e646.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Polisi",
+    "ar": "كَيْفَ أُسَاعِدُكَ؟",
+    "ar_no_harakat": "كيف أساعدك؟",
+    "arti": "Ada yang bisa saya bantu?",
+    "suara": "20b5cf902288.mp3"
+   },
+   {
+    "siapa": "Warga",
+    "ar": "فَقَدْتُ هَاتِفِي فِي الْحَافِلَةِ هَذَا الصَّبَاحَ.",
+    "ar_no_harakat": "فقدت هاتفي في الحافلة هذا الصباح.",
+    "arti": "Saya kehilangan ponsel di bus tadi pagi.",
+    "suara": "23f1a5e6c3aa.mp3"
+   },
+   {
+    "siapa": "Polisi",
+    "ar": "مَا رَقْمُ الْحَافِلَةِ؟",
+    "ar_no_harakat": "ما رقم الحافلة؟",
+    "arti": "Nomor berapa busnya?",
+    "suara": "486bca1e23a2.mp3"
+   },
+   {
+    "siapa": "Warga",
+    "ar": "أَظُنُّ أَنَّهَا الْحَافِلَةُ رَقْمُ عِشْرِينَ.",
+    "ar_no_harakat": "أظن أنها الحافلة رقم عشرين.",
+    "arti": "Saya kira bus nomor dua puluh.",
+    "suara": "d05f452328e8.mp3"
+   },
+   {
+    "siapa": "Polisi",
+    "ar": "صِفْ لِي الْهَاتِفَ مِنْ فَضْلِكَ.",
+    "ar_no_harakat": "صف لي الهاتف من فضلك.",
+    "arti": "Tolong gambarkan ponselnya.",
+    "suara": "d76ca0141c39.mp3"
+   },
+   {
+    "siapa": "Warga",
+    "ar": "لَوْنُهُ أَسْوَدُ، وَعَلَيْهِ غِطَاءٌ أَزْرَقُ.",
+    "ar_no_harakat": "لونه أسود، وعليه غطاء أزرق.",
+    "arti": "Warnanya hitam, dan memakai penutup biru.",
+    "suara": "3c185290dc8d.mp3"
+   },
+   {
+    "siapa": "Polisi",
+    "ar": "اِمْلَأْ هَذَا النَّمُوذَجَ، وَسَنَتَّصِلُ بِكَ إِذَا وَجَدْنَاهُ.",
+    "ar_no_harakat": "املأ هذا النموذج، وسنتصل بك إذا وجدناه.",
+    "arti": "Isi formulir ini, kami akan menghubungi Anda jika menemukannya.",
+    "suara": "d55786c15aa6.mp3"
+   },
+   {
+    "siapa": "Warga",
+    "ar": "أَشْكُرُكَ عَلَى مُسَاعَدَتِكَ.",
+    "ar_no_harakat": "أشكرك على مساعدتك.",
+    "arti": "Terima kasih atas bantuan Anda.",
+    "suara": "94ffe27b67d6.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "فَقَدَ",
+    "ar_no_harakat": "فقد",
+    "arti": "kehilangan",
+    "akar": "فقد",
+    "suara": "0e0e0b57e240.mp3"
+   },
+   {
+    "ar": "هَاتِفٌ",
+    "ar_no_harakat": "هاتف",
+    "arti": "telepon, ponsel",
+    "akar": "هتف",
+    "suara": "049971f0fef1.mp3"
+   },
+   {
+    "ar": "وَصَفَ",
+    "ar_no_harakat": "وصف",
+    "arti": "menggambarkan",
+    "akar": "وصف",
+    "suara": "29af431312f3.mp3"
+   },
+   {
+    "ar": "نَمُوذَجٌ",
+    "ar_no_harakat": "نموذج",
+    "arti": "formulir; contoh",
+    "suara": "e77185eb22f0.mp3"
+   }
+  ]
+ },
+ {
+  "id": "harga",
+  "level": "menengah",
+  "tema": "Membahas Berita Harga",
+  "situasi": "Suami istri membicarakan harga sayur.",
+  "judul": {
+   "ar": "خَبَرٌ عَنِ الْأَسْعَارِ",
+   "ar_no_harakat": "خبر عن الأسعار",
+   "arti": "Berita tentang harga",
+   "suara": "1a958044af0e.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Karim",
+    "ar": "هَلْ سَمِعْتِ خَبَرَ انْخِفَاضِ الْأَسْعَارِ؟",
+    "ar_no_harakat": "هل سمعت خبر انخفاض الأسعار؟",
+    "arti": "Sudah dengar berita harga turun?",
+    "suara": "ebe481a79a7a.mp3"
+   },
+   {
+    "siapa": "Rania",
+    "ar": "نَعَمْ، قَرَأْتُهُ عَلَى الْإِنْتَرْنِتْ صَبَاحَ الْيَوْمِ.",
+    "ar_no_harakat": "نعم، قرأته على الإنترنت صباح اليوم.",
+    "arti": "Sudah, aku membacanya di internet tadi pagi.",
+    "suara": "24ec0e19e08c.mp3"
+   },
+   {
+    "siapa": "Karim",
+    "ar": "يَقُولُونَ إِنَّ الْخُضَارَ أَرْخَصُ الْآنَ.",
+    "ar_no_harakat": "يقولون إن الخضار أرخص الآن.",
+    "arti": "Katanya sayur sekarang lebih murah.",
+    "suara": "66d8e4f025ce.mp3"
+   },
+   {
+    "siapa": "Rania",
+    "ar": "لَكِنَّ اللَّحْمَ مَا زَالَ غَالِيًا.",
+    "ar_no_harakat": "لكن اللحم ما زال غاليا.",
+    "arti": "Tapi daging masih mahal.",
+    "suara": "457f12643664.mp3"
+   },
+   {
+    "siapa": "Karim",
+    "ar": "لِنَذْهَبْ إِلَى السُّوقِ وَنَرَ بِأَنْفُسِنَا.",
+    "ar_no_harakat": "لنذهب إلى السوق ونر بأنفسنا.",
+    "arti": "Ayo ke pasar dan kita lihat sendiri.",
+    "suara": "692d727f8f87.mp3"
+   },
+   {
+    "siapa": "Rania",
+    "ar": "فِكْرَةٌ جَيِّدَةٌ! سَأَكْتُبُ قَائِمَةَ الْمُشْتَرَيَاتِ.",
+    "ar_no_harakat": "فكرة جيدة! سأكتب قائمة المشتريات.",
+    "arti": "Ide bagus! Aku tulis daftar belanjanya.",
+    "suara": "ca69bb424e59.mp3"
+   },
+   {
+    "siapa": "Karim",
+    "ar": "لَا تَنْسَيْ أَنْ تُضِيفِي الزَّيْتَ وَالسُّكَّرَ.",
+    "ar_no_harakat": "لا تنسي أن تضيفي الزيت والسكر.",
+    "arti": "Jangan lupa tambahkan minyak dan gula.",
+    "suara": "39001d20b016.mp3"
+   },
+   {
+    "siapa": "Rania",
+    "ar": "حَسَنًا، وَأَنْتَ أَحْضِرِ الْأَكْيَاسَ.",
+    "ar_no_harakat": "حسنا، وأنت أحضر الأكياس.",
+    "arti": "Baik, dan kamu bawa kantongnya.",
+    "suara": "4d56f74d4970.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "اِنْخِفَاضٌ",
+    "ar_no_harakat": "انخفاض",
+    "arti": "penurunan",
+    "akar": "خفض",
+    "suara": "a9d935bf7a60.mp3"
+   },
+   {
+    "ar": "أَرْخَصُ",
+    "ar_no_harakat": "أرخص",
+    "arti": "lebih murah",
+    "akar": "رخص",
+    "suara": "96948a6be0fe.mp3"
+   },
+   {
+    "ar": "قَائِمَةٌ",
+    "ar_no_harakat": "قائمة",
+    "arti": "daftar",
+    "akar": "قوم",
+    "suara": "bae3b8e6b459.mp3"
+   },
+   {
+    "ar": "لَحْمٌ",
+    "ar_no_harakat": "لحم",
+    "arti": "daging",
+    "akar": "لحم",
+    "suara": "d2450a0fa763.mp3"
+   }
+  ]
+ },
+ {
+  "id": "apartemen",
+  "level": "menengah",
+  "tema": "Menyewa Apartemen",
+  "situasi": "Calon penyewa menelepon pemilik.",
+  "judul": {
+   "ar": "شَقَّةٌ لِلْإِيجَارِ",
+   "ar_no_harakat": "شقة للإيجار",
+   "arti": "Apartemen disewakan",
+   "suara": "8a5028dd75e3.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Penyewa",
+    "ar": "قَرَأْتُ إِعْلَانَكَ عَنِ الشَّقَّةِ. هَلْ مَا زَالَتْ مُتَاحَةً؟",
+    "ar_no_harakat": "قرأت إعلانك عن الشقة. هل ما زالت متاحة؟",
+    "arti": "Saya membaca iklan apartemen Anda. Apakah masih tersedia?",
+    "suara": "34dea78eeed2.mp3"
+   },
+   {
+    "siapa": "Pemilik",
+    "ar": "نَعَمْ، فِيهَا غُرْفَتَانِ وَصَالَةٌ وَاسِعَةٌ.",
+    "ar_no_harakat": "نعم، فيها غرفتان وصالة واسعة.",
+    "arti": "Ya, ada dua kamar dan ruang tamu yang luas.",
+    "suara": "2415a39f30b6.mp3"
+   },
+   {
+    "siapa": "Penyewa",
+    "ar": "كَمِ الْإِيجَارُ فِي الشَّهْرِ؟",
+    "ar_no_harakat": "كم الإيجار في الشهر؟",
+    "arti": "Berapa sewanya sebulan?",
+    "suara": "5184d274c479.mp3"
+   },
+   {
+    "siapa": "Pemilik",
+    "ar": "ثَلَاثَةُ آلَافٍ، وَالْمَاءُ مَشْمُولٌ.",
+    "ar_no_harakat": "ثلاثة آلاف، والماء مشمول.",
+    "arti": "Tiga ribu, sudah termasuk air.",
+    "suara": "902bf8a427f9.mp3"
+   },
+   {
+    "siapa": "Penyewa",
+    "ar": "هَلْ هِيَ قَرِيبَةٌ مِنْ مَحَطَّةِ الْمِتْرُو؟",
+    "ar_no_harakat": "هل هي قريبة من محطة المترو؟",
+    "arti": "Apakah dekat dengan stasiun metro?",
+    "suara": "666059cb99fc.mp3"
+   },
+   {
+    "siapa": "Pemilik",
+    "ar": "عَلَى بُعْدِ عَشْرِ دَقَائِقَ سَيْرًا عَلَى الْأَقْدَامِ.",
+    "ar_no_harakat": "على بعد عشر دقائق سيرا على الأقدام.",
+    "arti": "Sepuluh menit berjalan kaki.",
+    "suara": "a2e2c0b02f9a.mp3"
+   },
+   {
+    "siapa": "Penyewa",
+    "ar": "أَوَدُّ أَنْ أَرَاهَا قَبْلَ أَنْ أُقَرِّرَ.",
+    "ar_no_harakat": "أود أن أراها قبل أن أقرر.",
+    "arti": "Saya ingin melihatnya sebelum memutuskan.",
+    "suara": "cec534927ecc.mp3"
+   },
+   {
+    "siapa": "Pemilik",
+    "ar": "تَعَالَ غَدًا بَعْدَ صَلَاةِ الْعَصْرِ.",
+    "ar_no_harakat": "تعال غدا بعد صلاة العصر.",
+    "arti": "Datanglah besok setelah salat asar.",
+    "suara": "9665b17d7087.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "إِعْلَانٌ",
+    "ar_no_harakat": "إعلان",
+    "arti": "iklan; pengumuman",
+    "akar": "علن",
+    "suara": "d14ea1b70afc.mp3"
+   },
+   {
+    "ar": "شَقَّةٌ",
+    "ar_no_harakat": "شقة",
+    "arti": "apartemen",
+    "akar": "شقق",
+    "suara": "61abe244c887.mp3"
+   },
+   {
+    "ar": "إِيجَارٌ",
+    "ar_no_harakat": "إيجار",
+    "arti": "sewa",
+    "akar": "أجر",
+    "suara": "96aa1f9ea370.mp3"
+   },
+   {
+    "ar": "مَحَطَّةٌ",
+    "ar_no_harakat": "محطة",
+    "arti": "stasiun, halte",
+    "akar": "حطط",
+    "suara": "763bce79de2f.mp3"
+   }
+  ]
+ },
+ {
+  "id": "undangan",
+  "level": "menengah",
+  "tema": "Mengundang Teman",
+  "situasi": "Samir menelepon Walid.",
+  "judul": {
+   "ar": "دَعْوَةٌ إِلَى حَفْلٍ",
+   "ar_no_harakat": "دعوة إلى حفل",
+   "arti": "Undangan pesta",
+   "suara": "38fbe2365188.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Samir",
+    "ar": "السَّلَامُ عَلَيْكُمْ. هَلْ أَنْتَ مَشْغُولٌ يَوْمَ السَّبْتِ؟",
+    "ar_no_harakat": "السلام عليكم. هل أنت مشغول يوم السبت؟",
+    "arti": "Assalamualaikum. Apakah kamu sibuk hari Sabtu?",
+    "suara": "93b596ec870f.mp3"
+   },
+   {
+    "siapa": "Walid",
+    "ar": "وَعَلَيْكُمُ السَّلَامُ. لَا، لِمَاذَا تَسْأَلُ؟",
+    "ar_no_harakat": "وعليكم السلام. لا، لماذا تسأل؟",
+    "arti": "Waalaikumsalam. Tidak, kenapa kamu bertanya?",
+    "suara": "3e735ac1ebd5.mp3"
+   },
+   {
+    "siapa": "Samir",
+    "ar": "أُرِيدُ أَنْ أَدْعُوَكَ إِلَى حَفْلِ تَخَرُّجِ أُخْتِي.",
+    "ar_no_harakat": "أريد أن أدعوك إلى حفل تخرج أختي.",
+    "arti": "Saya ingin mengundangmu ke pesta wisuda saudari saya.",
+    "suara": "dd5750cb101c.mp3"
+   },
+   {
+    "siapa": "Walid",
+    "ar": "أَلْفُ مَبْرُوكٍ! أَيْنَ سَيَكُونُ الْحَفْلُ؟",
+    "ar_no_harakat": "ألف مبروك! أين سيكون الحفل؟",
+    "arti": "Selamat ya! Di mana pestanya?",
+    "suara": "6bbe6fc20d73.mp3"
+   },
+   {
+    "siapa": "Samir",
+    "ar": "فِي قَاعَةِ الزُّهُورِ فِي السَّاعَةِ السَّادِسَةِ مَسَاءً.",
+    "ar_no_harakat": "في قاعة الزهور في الساعة السادسة مساء.",
+    "arti": "Di Aula Az-Zuhur, pukul enam petang.",
+    "suara": "a7bd2b035c72.mp3"
+   },
+   {
+    "siapa": "Walid",
+    "ar": "هَلْ يُمْكِنُنِي أَنْ أُحْضِرَ زَوْجَتِي؟",
+    "ar_no_harakat": "هل يمكنني أن أحضر زوجتي؟",
+    "arti": "Boleh saya mengajak istri saya?",
+    "suara": "5d7874773a39.mp3"
+   },
+   {
+    "siapa": "Samir",
+    "ar": "طَبْعًا، الدَّعْوَةُ لِلْجَمِيعِ.",
+    "ar_no_harakat": "طبعا، الدعوة للجميع.",
+    "arti": "Tentu, undangannya untuk semua.",
+    "suara": "20de4e8e6811.mp3"
+   },
+   {
+    "siapa": "Walid",
+    "ar": "شُكْرًا عَلَى الدَّعْوَةِ، سَنَحْضُرُ إِنْ شَاءَ اللَّهُ.",
+    "ar_no_harakat": "شكرا على الدعوة، سنحضر إن شاء الله.",
+    "arti": "Terima kasih atas undangannya, kami akan hadir insyaallah.",
+    "suara": "35cf91feed99.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "دَعْوَةٌ",
+    "ar_no_harakat": "دعوة",
+    "arti": "undangan; ajakan",
+    "akar": "دعو",
+    "suara": "342fd8ee8acd.mp3"
+   },
+   {
+    "ar": "حَفْلٌ",
+    "ar_no_harakat": "حفل",
+    "arti": "pesta, acara",
+    "akar": "حفل",
+    "suara": "c8f66a2ec573.mp3"
+   },
+   {
+    "ar": "مَشْغُولٌ",
+    "ar_no_harakat": "مشغول",
+    "arti": "sibuk",
+    "akar": "شغل",
+    "suara": "2424f2364a9d.mp3"
+   },
+   {
+    "ar": "أَحْضَرَ",
+    "ar_no_harakat": "أحضر",
+    "arti": "membawa, mengajak",
+    "akar": "حضر",
+    "suara": "a49f9b8ec618.mp3"
+   }
+  ]
+ },
+ {
+  "id": "belajar",
+  "level": "menengah",
+  "tema": "Cara Belajar Bahasa Arab",
+  "situasi": "Dina bertanya rahasia Farid.",
+  "judul": {
+   "ar": "كَيْفَ تَعَلَّمْتَ الْعَرَبِيَّةَ؟",
+   "ar_no_harakat": "كيف تعلمت العربية؟",
+   "arti": "Bagaimana kamu belajar bahasa Arab?",
+   "suara": "afe7d63dfc34.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Dina",
+    "ar": "كَيْفَ تَعَلَّمْتَ الْعَرَبِيَّةَ بِهَذِهِ السُّرْعَةِ؟",
+    "ar_no_harakat": "كيف تعلمت العربية بهذه السرعة؟",
+    "arti": "Bagaimana kamu bisa belajar bahasa Arab secepat ini?",
+    "suara": "ee169d44d359.mp3"
+   },
+   {
+    "siapa": "Farid",
+    "ar": "أَقْرَأُ خَبَرًا قَصِيرًا كُلَّ يَوْمٍ.",
+    "ar_no_harakat": "أقرأ خبرا قصيرا كل يوم.",
+    "arti": "Aku membaca satu berita pendek setiap hari.",
+    "suara": "932f21421e98.mp3"
+   },
+   {
+    "siapa": "Dina",
+    "ar": "أَلَيْسَ ذَلِكَ صَعْبًا عَلَى الْمُبْتَدِئِينَ؟",
+    "ar_no_harakat": "أليس ذلك صعبا على المبتدئين؟",
+    "arti": "Bukankah itu sulit bagi pemula?",
+    "suara": "4ce497fa243d.mp3"
+   },
+   {
+    "siapa": "Farid",
+    "ar": "كَانَ صَعْبًا فِي الْبِدَايَةِ، ثُمَّ أَصْبَحَ سَهْلًا.",
+    "ar_no_harakat": "كان صعبا في البداية، ثم أصبح سهلا.",
+    "arti": "Awalnya sulit, lalu menjadi mudah.",
+    "suara": "e68f73721930.mp3"
+   },
+   {
+    "siapa": "Dina",
+    "ar": "وَمَاذَا تَفْعَلُ بِالْكَلِمَاتِ الْجَدِيدَةِ؟",
+    "ar_no_harakat": "وماذا تفعل بالكلمات الجديدة؟",
+    "arti": "Apa yang kamu lakukan dengan kata-kata baru?",
+    "suara": "7633b70aa80d.mp3"
+   },
+   {
+    "siapa": "Farid",
+    "ar": "أَبْحَثُ عَنْ جِذْرِ الْكَلِمَةِ ثُمَّ أَكْتُبُهَا فِي دَفْتَرِي.",
+    "ar_no_harakat": "أبحث عن جذر الكلمة ثم أكتبها في دفتري.",
+    "arti": "Aku mencari akar katanya, lalu menulisnya di buku catatanku.",
+    "suara": "77e90847d6af.mp3"
+   },
+   {
+    "siapa": "Dina",
+    "ar": "هَلْ تَحْفَظُ كُلَّ الْكَلِمَاتِ؟",
+    "ar_no_harakat": "هل تحفظ كل الكلمات؟",
+    "arti": "Apakah kamu menghafal semua kata?",
+    "suara": "dbb51311c7d1.mp3"
+   },
+   {
+    "siapa": "Farid",
+    "ar": "لَا، أَخْتَارُ خَمْسَ كَلِمَاتٍ فَقَطْ كُلَّ يَوْمٍ.",
+    "ar_no_harakat": "لا، أختار خمس كلمات فقط كل يوم.",
+    "arti": "Tidak, aku hanya memilih lima kata setiap hari.",
+    "suara": "8347c9ae0216.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "جِذْرٌ",
+    "ar_no_harakat": "جذر",
+    "arti": "akar",
+    "akar": "جذر",
+    "suara": "d0a6c1a5e56a.mp3"
+   },
+   {
+    "ar": "مُبْتَدِئٌ",
+    "ar_no_harakat": "مبتدئ",
+    "arti": "pemula",
+    "akar": "بدأ",
+    "suara": "db2b63f36214.mp3"
+   },
+   {
+    "ar": "حَفِظَ",
+    "ar_no_harakat": "حفظ",
+    "arti": "menghafal; menjaga",
+    "akar": "حفظ",
+    "suara": "dff27d912092.mp3"
+   },
+   {
+    "ar": "دَفْتَرٌ",
+    "ar_no_harakat": "دفتر",
+    "arti": "buku catatan",
+    "suara": "cf38915bbf53.mp3"
+   }
+  ]
+ },
+ {
+  "id": "redaksi",
+  "level": "menengah",
+  "tema": "Di Ruang Redaksi",
+  "situasi": "Redaktur bertanya kepada wartawati.",
+  "judul": {
+   "ar": "فِي غُرْفَةِ الْأَخْبَارِ",
+   "ar_no_harakat": "في غرفة الأخبار",
+   "arti": "Di ruang redaksi",
+   "suara": "0eb0a2b975fa.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Redaktur",
+    "ar": "مَا أَهَمُّ خَبَرٍ لَدَيْنَا الْيَوْمَ؟",
+    "ar_no_harakat": "ما أهم خبر لدينا اليوم؟",
+    "arti": "Apa berita terpenting kita hari ini?",
+    "suara": "8845c79097e0.mp3"
+   },
+   {
+    "siapa": "Wartawati",
+    "ar": "حَرِيقٌ فِي مَصْنَعٍ قُرْبَ الْمِينَاءِ.",
+    "ar_no_harakat": "حريق في مصنع قرب الميناء.",
+    "arti": "Kebakaran di pabrik dekat pelabuhan.",
+    "suara": "1d66e81429ca.mp3"
+   },
+   {
+    "siapa": "Redaktur",
+    "ar": "هَلْ هُنَاكَ إِصَابَاتٌ؟",
+    "ar_no_harakat": "هل هناك إصابات؟",
+    "arti": "Apakah ada korban luka?",
+    "suara": "fb9ea6b2b3a6.mp3"
+   },
+   {
+    "siapa": "Wartawati",
+    "ar": "ثَلَاثَةُ جَرْحَى، وَحَالَتُهُمْ مُسْتَقِرَّةٌ.",
+    "ar_no_harakat": "ثلاثة جرحى، وحالتهم مستقرة.",
+    "arti": "Tiga orang luka, dan keadaan mereka stabil.",
+    "suara": "52745296a3a2.mp3"
+   },
+   {
+    "siapa": "Redaktur",
+    "ar": "مَنْ أَكَّدَ هَذِهِ الْمَعْلُومَاتِ؟",
+    "ar_no_harakat": "من أكد هذه المعلومات؟",
+    "arti": "Siapa yang memastikan informasi ini?",
+    "suara": "b22391c334ec.mp3"
+   },
+   {
+    "siapa": "Wartawati",
+    "ar": "أَكَّدَهَا الْمُتَحَدِّثُ بِاسْمِ الدِّفَاعِ الْمَدَنِيِّ.",
+    "ar_no_harakat": "أكدها المتحدث باسم الدفاع المدني.",
+    "arti": "Juru bicara pertahanan sipil yang memastikannya.",
+    "suara": "c2c8e525add3.mp3"
+   },
+   {
+    "siapa": "Redaktur",
+    "ar": "مُمْتَازٌ. اُكْتُبِي الْخَبَرَ وَأَرْسِلِي الصُّوَرَ قَبْلَ الظُّهْرِ.",
+    "ar_no_harakat": "ممتاز. اكتبي الخبر وأرسلي الصور قبل الظهر.",
+    "arti": "Bagus sekali. Tulis beritanya dan kirim fotonya sebelum zuhur.",
+    "suara": "2246e2a9534c.mp3"
+   },
+   {
+    "siapa": "Wartawati",
+    "ar": "سَيَكُونُ جَاهِزًا خِلَالَ سَاعَةٍ.",
+    "ar_no_harakat": "سيكون جاهزا خلال ساعة.",
+    "arti": "Akan siap dalam satu jam.",
+    "suara": "bb1c2ff182f1.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "حَرِيقٌ",
+    "ar_no_harakat": "حريق",
+    "arti": "kebakaran",
+    "akar": "حرق",
+    "suara": "9bf70ed98d20.mp3"
+   },
+   {
+    "ar": "إِصَابَةٌ",
+    "ar_no_harakat": "إصابة",
+    "arti": "cedera; korban luka",
+    "akar": "صوب",
+    "suara": "323ed9c84d08.mp3"
+   },
+   {
+    "ar": "أَكَّدَ",
+    "ar_no_harakat": "أكد",
+    "arti": "memastikan, menegaskan",
+    "akar": "أكد",
+    "suara": "3cb52e3d8889.mp3"
+   },
+   {
+    "ar": "مُتَحَدِّثٌ بِاسْمِ",
+    "ar_no_harakat": "متحدث باسم",
+    "arti": "juru bicara",
+    "akar": "حدث",
+    "suara": "48663d813eca.mp3"
+   }
+  ]
+ },
+ {
+  "id": "menteri",
+  "level": "mahir",
+  "tema": "Wawancara dengan Menteri",
+  "situasi": "Penyiar bertanya tentang undang-undang baru.",
+  "judul": {
+   "ar": "قَانُونُ الْعَمَلِ الْجَدِيدُ",
+   "ar_no_harakat": "قانون العمل الجديد",
+   "arti": "Undang-undang ketenagakerjaan yang baru",
+   "suara": "92738a7fec1b.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Penyiar",
+    "ar": "مَعَالِيَ الْوَزِيرِ، مَا الْهَدَفُ مِنْ قَانُونِ الْعَمَلِ الْجَدِيدِ؟",
+    "ar_no_harakat": "معالي الوزير، ما الهدف من قانون العمل الجديد؟",
+    "arti": "Yang terhormat Bapak Menteri, apa tujuan undang-undang ketenagakerjaan yang baru?",
+    "suara": "fa1c7ee641df.mp3"
+   },
+   {
+    "siapa": "Menteri",
+    "ar": "الْهَدَفُ الْأَسَاسِيُّ هُوَ حِمَايَةُ حُقُوقِ الْعُمَّالِ وَتَشْجِيعُ الِاسْتِثْمَارِ مَعًا.",
+    "ar_no_harakat": "الهدف الأساسي هو حماية حقوق العمال وتشجيع الاستثمار معا.",
+    "arti": "Tujuan utamanya adalah melindungi hak pekerja sekaligus mendorong investasi.",
+    "suara": "ab5146320e3a.mp3"
+   },
+   {
+    "siapa": "Penyiar",
+    "ar": "لَكِنَّ النِّقَابَاتِ تَرَى أَنَّ الْقَانُونَ يَمِيلُ إِلَى أَصْحَابِ الشَّرِكَاتِ.",
+    "ar_no_harakat": "لكن النقابات ترى أن القانون يميل إلى أصحاب الشركات.",
+    "arti": "Namun serikat pekerja menilai undang-undang ini berpihak kepada pemilik perusahaan.",
+    "suara": "92c7f5ea8d64.mp3"
+   },
+   {
+    "siapa": "Menteri",
+    "ar": "أَتَفَهَّمُ هَذَا الْقَلَقَ، وَقَدْ دَعَوْنَا النِّقَابَاتِ إِلَى جَلْسَةِ حِوَارٍ.",
+    "ar_no_harakat": "أتفهم هذا القلق، وقد دعونا النقابات إلى جلسة حوار.",
+    "arti": "Saya memahami kekhawatiran ini, dan kami sudah mengundang serikat pekerja untuk berdialog.",
+    "suara": "ac495ec3c76e.mp3"
+   },
+   {
+    "siapa": "Penyiar",
+    "ar": "هَلْ أَنْتُمْ مُسْتَعِدُّونَ لِتَعْدِيلِ بَعْضِ الْمَوَادِّ؟",
+    "ar_no_harakat": "هل أنتم مستعدون لتعديل بعض المواد؟",
+    "arti": "Apakah Anda siap mengubah beberapa pasal?",
+    "suara": "582f0632bf7f.mp3"
+   },
+   {
+    "siapa": "Menteri",
+    "ar": "نَعَمْ، مَا دَامَ التَّعْدِيلُ يَخْدُمُ الْمَصْلَحَةَ الْعَامَّةَ.",
+    "ar_no_harakat": "نعم، ما دام التعديل يخدم المصلحة العامة.",
+    "arti": "Ya, selama perubahan itu melayani kepentingan umum.",
+    "suara": "12f641a62eb3.mp3"
+   },
+   {
+    "siapa": "Penyiar",
+    "ar": "وَمَتَى يُعْرَضُ الْقَانُونُ عَلَى الْبَرْلَمَانِ؟",
+    "ar_no_harakat": "ومتى يعرض القانون على البرلمان؟",
+    "arti": "Kapan undang-undang ini diajukan ke parlemen?",
+    "suara": "cc183fac58ad.mp3"
+   },
+   {
+    "siapa": "Menteri",
+    "ar": "مِنَ الْمُتَوَقَّعِ أَنْ يُعْرَضَ فِي الدَّوْرَةِ الْمُقْبِلَةِ.",
+    "ar_no_harakat": "من المتوقع أن يعرض في الدورة المقبلة.",
+    "arti": "Diperkirakan akan diajukan pada masa sidang mendatang.",
+    "suara": "537e3600992a.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "نِقَابَةٌ",
+    "ar_no_harakat": "نقابة",
+    "arti": "serikat pekerja",
+    "akar": "نقب",
+    "suara": "18e9b003b5b4.mp3"
+   },
+   {
+    "ar": "اِسْتِثْمَارٌ",
+    "ar_no_harakat": "استثمار",
+    "arti": "investasi",
+    "akar": "ثمر",
+    "suara": "79cd36029aa6.mp3"
+   },
+   {
+    "ar": "تَعْدِيلٌ",
+    "ar_no_harakat": "تعديل",
+    "arti": "perubahan, amendemen",
+    "akar": "عدل",
+    "suara": "cb7779a7b325.mp3"
+   },
+   {
+    "ar": "مَا دَامَ",
+    "ar_no_harakat": "ما دام",
+    "arti": "selama",
+    "akar": "دوم",
+    "suara": "1ff26f30212a.mp3"
+   }
+  ]
+ },
+ {
+  "id": "konferensi-pers",
+  "level": "mahir",
+  "tema": "Konferensi Pers",
+  "situasi": "Wartawan mendesak juru bicara pemerintah.",
+  "judul": {
+   "ar": "فِي الْمُؤْتَمَرِ الصَّحَفِيِّ",
+   "ar_no_harakat": "في المؤتمر الصحفي",
+   "arti": "Dalam konferensi pers",
+   "suara": "8150919d4282.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Wartawan",
+    "ar": "هَلْ يُمْكِنُكُمْ تَأْكِيدُ الْأَنْبَاءِ عَنِ اسْتِقَالَةِ رَئِيسِ الْوُزَرَاءِ؟",
+    "ar_no_harakat": "هل يمكنكم تأكيد الأنباء عن استقالة رئيس الوزراء؟",
+    "arti": "Bisakah Anda memastikan kabar pengunduran diri perdana menteri?",
+    "suara": "ae7c9a1ff149.mp3"
+   },
+   {
+    "siapa": "Juru bicara",
+    "ar": "لَا أَسَاسَ لِهَذِهِ الْأَنْبَاءِ مِنَ الصِّحَّةِ.",
+    "ar_no_harakat": "لا أساس لهذه الأنباء من الصحة.",
+    "arti": "Kabar itu tidak benar sama sekali.",
+    "suara": "65cff062e1d7.mp3"
+   },
+   {
+    "siapa": "Wartawan",
+    "ar": "إِذَنْ لِمَاذَا أُلْغِيَ اجْتِمَاعُ الْيَوْمِ؟",
+    "ar_no_harakat": "إذن لماذا ألغي اجتماع اليوم؟",
+    "arti": "Kalau begitu, mengapa rapat hari ini dibatalkan?",
+    "suara": "f8376e27adad.mp3"
+   },
+   {
+    "siapa": "Juru bicara",
+    "ar": "أُجِّلَ الِاجْتِمَاعُ لِأَسْبَابٍ تَنْظِيمِيَّةٍ، وَلَمْ يُلْغَ.",
+    "ar_no_harakat": "أجل الاجتماع لأسباب تنظيمية، ولم يلغ.",
+    "arti": "Rapat itu ditunda karena alasan teknis, bukan dibatalkan.",
+    "suara": "0e917b29d439.mp3"
+   },
+   {
+    "siapa": "Wartawan",
+    "ar": "مَصَادِرُ مُطَّلِعَةٌ تَتَحَدَّثُ عَنْ خِلَافَاتٍ دَاخِلَ الْحُكُومَةِ.",
+    "ar_no_harakat": "مصادر مطلعة تتحدث عن خلافات داخل الحكومة.",
+    "arti": "Sumber yang mengetahui hal ini berbicara tentang perselisihan di dalam pemerintah.",
+    "suara": "ac6d90bae4f1.mp3"
+   },
+   {
+    "siapa": "Juru bicara",
+    "ar": "اِخْتِلَافُ الْآرَاءِ أَمْرٌ طَبِيعِيٌّ فِي أَيِّ حُكُومَةٍ.",
+    "ar_no_harakat": "اختلاف الآراء أمر طبيعي في أي حكومة.",
+    "arti": "Perbedaan pendapat itu wajar dalam pemerintahan mana pun.",
+    "suara": "e77c7d24bf8f.mp3"
+   },
+   {
+    "siapa": "Wartawan",
+    "ar": "هَلْ سَيَصْدُرُ بَيَانٌ رَسْمِيٌّ بِهَذَا الشَّأْنِ؟",
+    "ar_no_harakat": "هل سيصدر بيان رسمي بهذا الشأن؟",
+    "arti": "Apakah akan ada pernyataan resmi tentang hal ini?",
+    "suara": "34be793abaeb.mp3"
+   },
+   {
+    "siapa": "Juru bicara",
+    "ar": "سَيَصْدُرُ بَيَانٌ مُفَصَّلٌ مَسَاءَ الْيَوْمِ.",
+    "ar_no_harakat": "سيصدر بيان مفصل مساء اليوم.",
+    "arti": "Pernyataan yang rinci akan keluar petang ini.",
+    "suara": "a88e6b31b249.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "اِسْتِقَالَةٌ",
+    "ar_no_harakat": "استقالة",
+    "arti": "pengunduran diri",
+    "akar": "قيل",
+    "suara": "4e474d25e722.mp3"
+   },
+   {
+    "ar": "أَلْغَى",
+    "ar_no_harakat": "ألغى",
+    "arti": "membatalkan",
+    "akar": "لغو",
+    "suara": "33cfce01bc0b.mp3"
+   },
+   {
+    "ar": "بَيَانٌ",
+    "ar_no_harakat": "بيان",
+    "arti": "pernyataan",
+    "akar": "بين",
+    "suara": "481c7cb57643.mp3"
+   },
+   {
+    "ar": "لَا أَسَاسَ لَهُ مِنَ الصِّحَّةِ",
+    "ar_no_harakat": "لا أساس له من الصحة",
+    "arti": "tidak benar sama sekali",
+    "suara": "4d83b6a700fe.mp3"
+   }
+  ]
+ },
+ {
+  "id": "laporan-langsung",
+  "level": "mahir",
+  "tema": "Laporan Langsung",
+  "situasi": "Studio berbicara dengan koresponden di lokasi banjir.",
+  "judul": {
+   "ar": "مُبَاشِرٌ مِنْ مَوْقِعِ الْفَيَضَانِ",
+   "ar_no_harakat": "مباشر من موقع الفيضان",
+   "arti": "Langsung dari lokasi banjir",
+   "suara": "c79e999a189c.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Penyiar",
+    "ar": "مُرَاسِلَتُنَا مُنَى مَعَنَا مُبَاشَرَةً. كَيْفَ يَبْدُو الْوَضْعُ الْآنَ؟",
+    "ar_no_harakat": "مراسلتنا منى معنا مباشرة. كيف يبدو الوضع الآن؟",
+    "arti": "Koresponden kami, Muna, bersama kami secara langsung. Bagaimana keadaannya sekarang?",
+    "suara": "90063e22aea3.mp3"
+   },
+   {
+    "siapa": "Muna",
+    "ar": "الْوَضْعُ صَعْبٌ، فَقَدْ غَمَرَتِ الْمِيَاهُ مُعْظَمَ شَوَارِعِ الْبَلْدَةِ.",
+    "ar_no_harakat": "الوضع صعب، فقد غمرت المياه معظم شوارع البلدة.",
+    "arti": "Keadaannya sulit, air sudah merendam sebagian besar jalan di kota kecil ini.",
+    "suara": "a9b99acf2acd.mp3"
+   },
+   {
+    "siapa": "Penyiar",
+    "ar": "وَمَاذَا عَنِ السُّكَّانِ؟",
+    "ar_no_harakat": "وماذا عن السكان؟",
+    "arti": "Bagaimana dengan penduduk?",
+    "suara": "4d0254e930ef.mp3"
+   },
+   {
+    "siapa": "Muna",
+    "ar": "أُجْلِيَ نَحْوُ أَلْفَيْ شَخْصٍ إِلَى مَدَارِسَ آمِنَةٍ.",
+    "ar_no_harakat": "أجلي نحو ألفي شخص إلى مدارس آمنة.",
+    "arti": "Sekitar dua ribu orang dievakuasi ke sekolah-sekolah yang aman.",
+    "suara": "b17704301bc1.mp3"
+   },
+   {
+    "siapa": "Penyiar",
+    "ar": "هَلْ مَا زَالَ هُنَاكَ مُحَاصَرُونَ؟",
+    "ar_no_harakat": "هل ما زال هناك محاصرون؟",
+    "arti": "Apakah masih ada yang terjebak?",
+    "suara": "73e731b19aab.mp3"
+   },
+   {
+    "siapa": "Muna",
+    "ar": "نَعَمْ، وَتُحَاوِلُ فِرَقُ الْإِنْقَاذِ الْوُصُولَ إِلَيْهِمْ بِالْقَوَارِبِ.",
+    "ar_no_harakat": "نعم، وتحاول فرق الإنقاذ الوصول إليهم بالقوارب.",
+    "arti": "Ya, tim penyelamat berusaha mencapai mereka dengan perahu.",
+    "suara": "479fbf448c9a.mp3"
+   },
+   {
+    "siapa": "Penyiar",
+    "ar": "مَا تَوَقُّعَاتُ الْأَرْصَادِ لِلسَّاعَاتِ الْمُقْبِلَةِ؟",
+    "ar_no_harakat": "ما توقعات الأرصاد للساعات المقبلة؟",
+    "arti": "Apa perkiraan cuaca untuk beberapa jam ke depan?",
+    "suara": "901f6fcd58fd.mp3"
+   },
+   {
+    "siapa": "Muna",
+    "ar": "يُتَوَقَّعُ أَنْ تَتَرَاجَعَ حِدَّةُ الْأَمْطَارِ بَعْدَ مُنْتَصَفِ اللَّيْلِ.",
+    "ar_no_harakat": "يتوقع أن تتراجع حدة الأمطار بعد منتصف الليل.",
+    "arti": "Hujan diperkirakan akan mereda setelah tengah malam.",
+    "suara": "ff4f11c0b1d2.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "مُرَاسِلٌ",
+    "ar_no_harakat": "مراسل",
+    "arti": "koresponden",
+    "akar": "رسل",
+    "suara": "ac413cc167a4.mp3"
+   },
+   {
+    "ar": "غَمَرَ",
+    "ar_no_harakat": "غمر",
+    "arti": "merendam",
+    "akar": "غمر",
+    "suara": "40730ff2ae99.mp3"
+   },
+   {
+    "ar": "مُحَاصَرٌ",
+    "ar_no_harakat": "محاصر",
+    "arti": "terjebak, terkepung",
+    "akar": "حصر",
+    "suara": "5fd80c6d0c8b.mp3"
+   },
+   {
+    "ar": "قَارِبٌ",
+    "ar_no_harakat": "قارب",
+    "arti": "perahu",
+    "akar": "قرب",
+    "suara": "544fdd7de4ef.mp3"
+   }
+  ]
+ },
+ {
+  "id": "kecerdasan-buatan",
+  "level": "mahir",
+  "tema": "AI di Ruang Berita",
+  "situasi": "Dua wartawan berdebat.",
+  "judul": {
+   "ar": "الذَّكَاءُ الِاصْطِنَاعِيُّ وَالصَّحَافَةُ",
+   "ar_no_harakat": "الذكاء الاصطناعي والصحافة",
+   "arti": "Kecerdasan buatan dan jurnalistik",
+   "suara": "a92701b91e06.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Nadia",
+    "ar": "يُمْكِنُ لِلذَّكَاءِ الِاصْطِنَاعِيِّ أَنْ يَكْتُبَ الْأَخْبَارَ أَسْرَعَ مِنَّا.",
+    "ar_no_harakat": "يمكن للذكاء الاصطناعي أن يكتب الأخبار أسرع منا.",
+    "arti": "Kecerdasan buatan bisa menulis berita lebih cepat daripada kita.",
+    "suara": "ffd13a572e65.mp3"
+   },
+   {
+    "siapa": "Basim",
+    "ar": "السُّرْعَةُ لَا تَعْنِي الدِّقَّةَ، فَمَنْ يَتَحَمَّلُ مَسْؤُولِيَّةَ الْخَطَأِ؟",
+    "ar_no_harakat": "السرعة لا تعني الدقة، فمن يتحمل مسؤولية الخطأ؟",
+    "arti": "Cepat tidak berarti akurat. Siapa yang bertanggung jawab kalau salah?",
+    "suara": "9818cc2d905c.mp3"
+   },
+   {
+    "siapa": "Nadia",
+    "ar": "الصَّحَفِيُّ يُرَاجِعُ النَّصَّ قَبْلَ النَّشْرِ طَبْعًا.",
+    "ar_no_harakat": "الصحفي يراجع النص قبل النشر طبعا.",
+    "arti": "Tentu wartawan memeriksa teksnya sebelum terbit.",
+    "suara": "d6e4eca0c486.mp3"
+   },
+   {
+    "siapa": "Basim",
+    "ar": "وَمَاذَا لَوِ اسْتَغْنَتِ الصُّحُفُ عَنِ الْمُرَاجِعِينَ لِتَوْفِيرِ الْمَالِ؟",
+    "ar_no_harakat": "وماذا لو استغنت الصحف عن المراجعين لتوفير المال؟",
+    "arti": "Bagaimana kalau koran tidak lagi memakai pemeriksa demi menghemat uang?",
+    "suara": "b4393be05743.mp3"
+   },
+   {
+    "siapa": "Nadia",
+    "ar": "هَذَا خَطَرٌ حَقِيقِيٌّ، وَلَا بُدَّ مِنْ قَوَاعِدَ وَاضِحَةٍ.",
+    "ar_no_harakat": "هذا خطر حقيقي، ولا بد من قواعد واضحة.",
+    "arti": "Itu bahaya yang nyata, dan harus ada aturan yang jelas.",
+    "suara": "7bc45a5dfd7f.mp3"
+   },
+   {
+    "siapa": "Basim",
+    "ar": "أَتَّفِقُ مَعَكِ. يَجِبُ إِخْبَارُ الْقَارِئِ بِطَرِيقَةِ إِعْدَادِ الْخَبَرِ.",
+    "ar_no_harakat": "أتفق معك. يجب إخبار القارئ بطريقة إعداد الخبر.",
+    "arti": "Aku setuju denganmu. Pembaca harus diberi tahu bagaimana berita itu dibuat.",
+    "suara": "1f6d25f76035.mp3"
+   },
+   {
+    "siapa": "Nadia",
+    "ar": "إِذَنِ الْمُشْكِلَةُ لَيْسَتْ فِي الْأَدَاةِ، بَلْ فِي طَرِيقَةِ اسْتِخْدَامِهَا.",
+    "ar_no_harakat": "إذن المشكلة ليست في الأداة، بل في طريقة استخدامها.",
+    "arti": "Jadi masalahnya bukan pada alatnya, melainkan pada cara memakainya.",
+    "suara": "5c682b6212a8.mp3"
+   },
+   {
+    "siapa": "Basim",
+    "ar": "بِالضَّبْطِ، وَهُنَا يَأْتِي دَوْرُ أَخْلَاقِيَّاتِ الْمِهْنَةِ.",
+    "ar_no_harakat": "بالضبط، وهنا يأتي دور أخلاقيات المهنة.",
+    "arti": "Tepat, dan di sinilah etika profesi berperan.",
+    "suara": "19438be9fc32.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "دِقَّةٌ",
+    "ar_no_harakat": "دقة",
+    "arti": "ketepatan, akurasi",
+    "akar": "دقق",
+    "suara": "fe53d7e67bb3.mp3"
+   },
+   {
+    "ar": "مَسْؤُولِيَّةٌ",
+    "ar_no_harakat": "مسؤولية",
+    "arti": "tanggung jawab",
+    "akar": "سأل",
+    "suara": "a1251e64e5fe.mp3"
+   },
+   {
+    "ar": "اِسْتَغْنَى عَنْ",
+    "ar_no_harakat": "استغنى عن",
+    "arti": "tidak lagi membutuhkan",
+    "akar": "غني",
+    "suara": "c0372e99c663.mp3"
+   },
+   {
+    "ar": "أَخْلَاقِيَّاتُ الْمِهْنَةِ",
+    "ar_no_harakat": "أخلاقيات المهنة",
+    "arti": "etika profesi",
+    "suara": "c997292c7103.mp3"
+   }
+  ]
+ },
+ {
+  "id": "negosiasi",
+  "level": "mahir",
+  "tema": "Negosiasi Dagang",
+  "situasi": "Pembeli dan pemasok membahas kontrak.",
+  "judul": {
+   "ar": "مُفَاوَضَاتٌ تِجَارِيَّةٌ",
+   "ar_no_harakat": "مفاوضات تجارية",
+   "arti": "Negosiasi dagang",
+   "suara": "40b33f8ba0d3.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Pembeli",
+    "ar": "عَرْضُكُمْ جَيِّدٌ، غَيْرَ أَنَّ السِّعْرَ أَعْلَى مِنْ مِيزَانِيَّتِنَا.",
+    "ar_no_harakat": "عرضكم جيد، غير أن السعر أعلى من ميزانيتنا.",
+    "arti": "Tawaran Anda bagus, hanya saja harganya melebihi anggaran kami.",
+    "suara": "d4a3e8299b2b.mp3"
+   },
+   {
+    "siapa": "Pemasok",
+    "ar": "يُمْكِنُنَا مَنْحُكُمْ خَصْمًا إِذَا زَادَتِ الْكَمِّيَّةُ.",
+    "ar_no_harakat": "يمكننا منحكم خصما إذا زادت الكمية.",
+    "arti": "Kami bisa memberi potongan harga jika jumlahnya ditambah.",
+    "suara": "b596b1b000f7.mp3"
+   },
+   {
+    "siapa": "Pembeli",
+    "ar": "كَمْ تَبْلُغُ نِسْبَةُ الْخَصْمِ عِنْدَ طَلَبِ أَلْفِ قِطْعَةٍ؟",
+    "ar_no_harakat": "كم تبلغ نسبة الخصم عند طلب ألف قطعة؟",
+    "arti": "Berapa persen potongannya untuk pesanan seribu buah?",
+    "suara": "68793d1427c5.mp3"
+   },
+   {
+    "siapa": "Pemasok",
+    "ar": "سَبْعَةٌ فِي الْمِائَةِ، مَعَ تَحَمُّلِنَا تَكَالِيفَ الشَّحْنِ.",
+    "ar_no_harakat": "سبعة في المائة، مع تحملنا تكاليف الشحن.",
+    "arti": "Tujuh persen, dan biaya kirim kami tanggung.",
+    "suara": "6b9f3952cec7.mp3"
+   },
+   {
+    "siapa": "Pembeli",
+    "ar": "وَمَا مُدَّةُ التَّسْلِيمِ؟",
+    "ar_no_harakat": "وما مدة التسليم؟",
+    "arti": "Berapa lama pengirimannya?",
+    "suara": "cc0cf72be466.mp3"
+   },
+   {
+    "siapa": "Pemasok",
+    "ar": "ثَلَاثُونَ يَوْمًا مِنْ تَارِيخِ تَوْقِيعِ الْعَقْدِ.",
+    "ar_no_harakat": "ثلاثون يوما من تاريخ توقيع العقد.",
+    "arti": "Tiga puluh hari sejak tanggal penandatanganan kontrak.",
+    "suara": "5238feb1d954.mp3"
+   },
+   {
+    "siapa": "Pembeli",
+    "ar": "نَحْتَاجُ إِلَى ضَمَانٍ مَكْتُوبٍ فِي حَالِ التَّأْخِيرِ.",
+    "ar_no_harakat": "نحتاج إلى ضمان مكتوب في حال التأخير.",
+    "arti": "Kami perlu jaminan tertulis kalau terjadi keterlambatan.",
+    "suara": "498b85927752.mp3"
+   },
+   {
+    "siapa": "Pemasok",
+    "ar": "لَا مَانِعَ لَدَيْنَا، سَنُضِيفُ بَنْدًا بِذَلِكَ إِلَى الْعَقْدِ.",
+    "ar_no_harakat": "لا مانع لدينا، سنضيف بندا بذلك إلى العقد.",
+    "arti": "Kami tidak keberatan, kami akan menambahkan pasal tentang itu ke dalam kontrak.",
+    "suara": "eb66870955ae.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "خَصْمٌ",
+    "ar_no_harakat": "خصم",
+    "arti": "potongan harga; lawan",
+    "akar": "خصم",
+    "suara": "681695a8b778.mp3"
+   },
+   {
+    "ar": "مِيزَانِيَّةٌ",
+    "ar_no_harakat": "ميزانية",
+    "arti": "anggaran",
+    "akar": "وزن",
+    "suara": "e5ab1a17a667.mp3"
+   },
+   {
+    "ar": "عَقْدٌ",
+    "ar_no_harakat": "عقد",
+    "arti": "kontrak",
+    "akar": "عقد",
+    "suara": "18529f6d2b87.mp3"
+   },
+   {
+    "ar": "تَسْلِيمٌ",
+    "ar_no_harakat": "تسليم",
+    "arti": "penyerahan",
+    "akar": "سلم",
+    "suara": "4c10001d8786.mp3"
+   }
+  ]
+ },
+ {
+  "id": "pengacara",
+  "level": "mahir",
+  "tema": "Konsultasi Hukum",
+  "situasi": "Klien menerima surat dari pengadilan.",
+  "judul": {
+   "ar": "اِسْتِشَارَةٌ قَانُونِيَّةٌ",
+   "ar_no_harakat": "استشارة قانونية",
+   "arti": "Konsultasi hukum",
+   "suara": "3845a78e05bc.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Klien",
+    "ar": "وَصَلَنِي إِشْعَارٌ مِنَ الْمَحْكَمَةِ وَلَا أَعْرِفُ مَاذَا أَفْعَلُ.",
+    "ar_no_harakat": "وصلني إشعار من المحكمة ولا أعرف ماذا أفعل.",
+    "arti": "Saya menerima surat pemberitahuan dari pengadilan dan tidak tahu harus berbuat apa.",
+    "suara": "19494698a62e.mp3"
+   },
+   {
+    "siapa": "Pengacara",
+    "ar": "لَا تَقْلَقْ. هَلْ لَدَيْكَ نُسْخَةٌ مِنَ الْعَقْدِ؟",
+    "ar_no_harakat": "لا تقلق. هل لديك نسخة من العقد؟",
+    "arti": "Jangan khawatir. Apakah Anda punya salinan kontraknya?",
+    "suara": "3bb6fde3e8ea.mp3"
+   },
+   {
+    "siapa": "Klien",
+    "ar": "نَعَمْ، لَكِنَّ الطَّرَفَ الْآخَرَ يُنْكِرُ تَوْقِيعَهُ.",
+    "ar_no_harakat": "نعم، لكن الطرف الآخر ينكر توقيعه.",
+    "arti": "Punya, tetapi pihak lain menyangkal tanda tangannya.",
+    "suara": "52cd5666a8e1.mp3"
+   },
+   {
+    "siapa": "Pengacara",
+    "ar": "فِي هَذِهِ الْحَالَةِ سَنَطْلُبُ فَحْصَ التَّوْقِيعِ مِنْ خَبِيرٍ.",
+    "ar_no_harakat": "في هذه الحالة سنطلب فحص التوقيع من خبير.",
+    "arti": "Kalau begitu kita akan meminta pakar memeriksa tanda tangan itu.",
+    "suara": "4ff9cc65c309.mp3"
+   },
+   {
+    "siapa": "Klien",
+    "ar": "كَمْ سَتَسْتَغْرِقُ الْقَضِيَّةُ؟",
+    "ar_no_harakat": "كم ستستغرق القضية؟",
+    "arti": "Berapa lama perkaranya?",
+    "suara": "102313a860e8.mp3"
+   },
+   {
+    "siapa": "Pengacara",
+    "ar": "قَدْ تَسْتَغْرِقُ عِدَّةَ أَشْهُرٍ مَا لَمْ نَتَوَصَّلْ إِلَى تَسْوِيَةٍ.",
+    "ar_no_harakat": "قد تستغرق عدة أشهر ما لم نتوصل إلى تسوية.",
+    "arti": "Mungkin beberapa bulan, kecuali kalau kita mencapai jalan damai.",
+    "suara": "0e21f9d10105.mp3"
+   },
+   {
+    "siapa": "Klien",
+    "ar": "أُفَضِّلُ التَّسْوِيَةَ إِذَا كَانَتْ عَادِلَةً.",
+    "ar_no_harakat": "أفضل التسوية إذا كانت عادلة.",
+    "arti": "Saya lebih suka jalan damai kalau adil.",
+    "suara": "f96caf563d19.mp3"
+   },
+   {
+    "siapa": "Pengacara",
+    "ar": "سَأَتَوَاصَلُ مَعَ مُحَامِيهِمْ وَأُبْلِغُكَ بِالنَّتِيجَةِ.",
+    "ar_no_harakat": "سأتواصل مع محاميهم وأبلغك بالنتيجة.",
+    "arti": "Saya akan menghubungi pengacara mereka dan mengabari Anda hasilnya.",
+    "suara": "2a3777c1d2d6.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "إِشْعَارٌ",
+    "ar_no_harakat": "إشعار",
+    "arti": "pemberitahuan",
+    "akar": "شعر",
+    "suara": "cdd2e6ca43e4.mp3"
+   },
+   {
+    "ar": "أَنْكَرَ",
+    "ar_no_harakat": "أنكر",
+    "arti": "menyangkal",
+    "akar": "نكر",
+    "suara": "4347a2913f56.mp3"
+   },
+   {
+    "ar": "خَبِيرٌ",
+    "ar_no_harakat": "خبير",
+    "arti": "pakar, ahli",
+    "akar": "خبر",
+    "suara": "1cd9f31d727f.mp3"
+   },
+   {
+    "ar": "تَسْوِيَةٌ",
+    "ar_no_harakat": "تسوية",
+    "arti": "penyelesaian damai",
+    "akar": "سوي",
+    "suara": "8615db9303e8.mp3"
+   }
+  ]
+ },
+ {
+  "id": "bimbingan",
+  "level": "mahir",
+  "tema": "Bimbingan Skripsi",
+  "situasi": "Dosen membahas penelitian mahasiswi.",
+  "judul": {
+   "ar": "مَوْضُوعُ الْبَحْثِ",
+   "ar_no_harakat": "موضوع البحث",
+   "arti": "Topik penelitian",
+   "suara": "a70928943eb1.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Dosen",
+    "ar": "مَا مَوْضُوعُ بَحْثِكِ؟",
+    "ar_no_harakat": "ما موضوع بحثك؟",
+    "arti": "Apa topik penelitian Anda?",
+    "suara": "a700b027d9c0.mp3"
+   },
+   {
+    "siapa": "Mahasiswi",
+    "ar": "أُحَلِّلُ لُغَةَ الْعَنَاوِينِ فِي الصُّحُفِ الْعَرَبِيَّةِ.",
+    "ar_no_harakat": "أحلل لغة العناوين في الصحف العربية.",
+    "arti": "Saya menganalisis bahasa judul di koran-koran Arab.",
+    "suara": "1b7451976551.mp3"
+   },
+   {
+    "siapa": "Dosen",
+    "ar": "وَمَا الْمَنْهَجُ الَّذِي تَعْتَمِدِينَ عَلَيْهِ؟",
+    "ar_no_harakat": "وما المنهج الذي تعتمدين عليه؟",
+    "arti": "Metode apa yang Anda pakai?",
+    "suara": "58459e516a6c.mp3"
+   },
+   {
+    "siapa": "Mahasiswi",
+    "ar": "أُقَارِنُ مِائَةَ عُنْوَانٍ مِنْ خَمْسِ صُحُفٍ مُخْتَلِفَةٍ.",
+    "ar_no_harakat": "أقارن مائة عنوان من خمس صحف مختلفة.",
+    "arti": "Saya membandingkan seratus judul dari lima koran yang berbeda.",
+    "suara": "e23768b834bb.mp3"
+   },
+   {
+    "siapa": "Dosen",
+    "ar": "لِمَاذَا تَكْثُرُ الْأَفْعَالُ الْمُضَارِعَةُ فِي الْعَنَاوِينِ؟",
+    "ar_no_harakat": "لماذا تكثر الأفعال المضارعة في العناوين؟",
+    "arti": "Mengapa fi'il mudhari' banyak dipakai dalam judul?",
+    "suara": "92056b24478f.mp3"
+   },
+   {
+    "siapa": "Mahasiswi",
+    "ar": "لِأَنَّهَا تَجْعَلُ الْحَدَثَ يَبْدُو قَرِيبًا مِنَ الْقَارِئِ.",
+    "ar_no_harakat": "لأنها تجعل الحدث يبدو قريبا من القارئ.",
+    "arti": "Karena membuat peristiwanya terasa dekat dengan pembaca.",
+    "suara": "5c2454921e18.mp3"
+   },
+   {
+    "siapa": "Dosen",
+    "ar": "مُلَاحَظَةٌ دَقِيقَةٌ. أَضِيفِي أَمْثِلَةً أَكْثَرَ إِلَى الْفَصْلِ الثَّانِي.",
+    "ar_no_harakat": "ملاحظة دقيقة. أضيفي أمثلة أكثر إلى الفصل الثاني.",
+    "arti": "Pengamatan yang jeli. Tambahkan lebih banyak contoh ke bab dua.",
+    "suara": "7c1de2580703.mp3"
+   },
+   {
+    "siapa": "Mahasiswi",
+    "ar": "سَأَفْعَلُ، وَسَأُرْسِلُ إِلَيْكَ الْمُسَوَّدَةَ نِهَايَةَ الْأُسْبُوعِ.",
+    "ar_no_harakat": "سأفعل، وسأرسل إليك المسودة نهاية الأسبوع.",
+    "arti": "Baik, akan saya kirim drafnya kepada Bapak akhir pekan ini.",
+    "suara": "9c94d7f3237d.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "عُنْوَانٌ",
+    "ar_no_harakat": "عنوان",
+    "arti": "judul; alamat",
+    "akar": "عنون",
+    "suara": "d616cef2208b.mp3"
+   },
+   {
+    "ar": "حَلَّلَ",
+    "ar_no_harakat": "حلل",
+    "arti": "menganalisis",
+    "akar": "حلل",
+    "suara": "5a86a0803668.mp3"
+   },
+   {
+    "ar": "مَنْهَجٌ",
+    "ar_no_harakat": "منهج",
+    "arti": "metode; kurikulum",
+    "akar": "نهج",
+    "suara": "6e4ba45a63c3.mp3"
+   },
+   {
+    "ar": "مُسَوَّدَةٌ",
+    "ar_no_harakat": "مسودة",
+    "arti": "draf",
+    "akar": "سود",
+    "suara": "b710b0d63186.mp3"
+   }
+  ]
+ },
+ {
+  "id": "iklim",
+  "level": "mahir",
+  "tema": "Pakar Iklim di Radio",
+  "situasi": "Penyiar bertanya kepada Dr. Amal.",
+  "judul": {
+   "ar": "مَوْجَاتُ الْحَرِّ",
+   "ar_no_harakat": "موجات الحر",
+   "arti": "Gelombang panas",
+   "suara": "c8c74313f120.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Penyiar",
+    "ar": "لِمَاذَا أَصْبَحَتْ مَوْجَاتُ الْحَرِّ أَكْثَرَ تَكْرَارًا؟",
+    "ar_no_harakat": "لماذا أصبحت موجات الحر أكثر تكرارا؟",
+    "arti": "Mengapa gelombang panas makin sering terjadi?",
+    "suara": "32e555871694.mp3"
+   },
+   {
+    "siapa": "Dr. Amal",
+    "ar": "لِأَنَّ مُتَوَسِّطَ حَرَارَةِ الْأَرْضِ يَرْتَفِعُ عَامًا بَعْدَ عَامٍ.",
+    "ar_no_harakat": "لأن متوسط حرارة الأرض يرتفع عاما بعد عام.",
+    "arti": "Karena suhu rata-rata bumi naik dari tahun ke tahun.",
+    "suara": "cb0aa788c981.mp3"
+   },
+   {
+    "siapa": "Penyiar",
+    "ar": "وَمَنِ الْأَكْثَرُ تَضَرُّرًا مِنْ ذَلِكَ؟",
+    "ar_no_harakat": "ومن الأكثر تضررا من ذلك؟",
+    "arti": "Siapa yang paling terdampak?",
+    "suara": "fd4344f6cb4a.mp3"
+   },
+   {
+    "siapa": "Dr. Amal",
+    "ar": "كِبَارُ السِّنِّ وَالْعُمَّالُ الَّذِينَ يَعْمَلُونَ فِي الْعَرَاءِ.",
+    "ar_no_harakat": "كبار السن والعمال الذين يعملون في العراء.",
+    "arti": "Orang lanjut usia dan pekerja yang bekerja di tempat terbuka.",
+    "suara": "2825dfe12aa0.mp3"
+   },
+   {
+    "siapa": "Penyiar",
+    "ar": "بِمَاذَا تَنْصَحِينَ الْمُدُنَ الْكُبْرَى؟",
+    "ar_no_harakat": "بماذا تنصحين المدن الكبرى؟",
+    "arti": "Apa saran Anda bagi kota-kota besar?",
+    "suara": "ea669d66f803.mp3"
+   },
+   {
+    "siapa": "Dr. Amal",
+    "ar": "أَنْصَحُهَا بِزِيَادَةِ الْمِسَاحَاتِ الْخَضْرَاءِ وَتَحْسِينِ النَّقْلِ الْعَامِّ.",
+    "ar_no_harakat": "أنصحها بزيادة المساحات الخضراء وتحسين النقل العام.",
+    "arti": "Saya menyarankan agar ruang hijau ditambah dan transportasi umum diperbaiki.",
+    "suara": "39728ef49c7a.mp3"
+   },
+   {
+    "siapa": "Penyiar",
+    "ar": "هَلْ فَاتَ الْأَوَانُ؟",
+    "ar_no_harakat": "هل فات الأوان؟",
+    "arti": "Apakah sudah terlambat?",
+    "suara": "2cc95ff6417e.mp3"
+   },
+   {
+    "siapa": "Dr. Amal",
+    "ar": "لَمْ يَفُتِ الْأَوَانُ، وَلَكِنَّ كُلَّ تَأْخِيرٍ يَزِيدُ الثَّمَنَ.",
+    "ar_no_harakat": "لم يفت الأوان، ولكن كل تأخير يزيد الثمن.",
+    "arti": "Belum terlambat, tetapi setiap penundaan membuat harganya makin mahal.",
+    "suara": "2d19093bd3b3.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "مَوْجَةُ حَرٍّ",
+    "ar_no_harakat": "موجة حر",
+    "arti": "gelombang panas",
+    "suara": "bad1e3e0fe29.mp3"
+   },
+   {
+    "ar": "مُتَوَسِّطٌ",
+    "ar_no_harakat": "متوسط",
+    "arti": "rata-rata; sedang",
+    "akar": "وسط",
+    "suara": "4ff93b3adc58.mp3"
+   },
+   {
+    "ar": "مِسَاحَةٌ",
+    "ar_no_harakat": "مساحة",
+    "arti": "luas; area",
+    "akar": "مسح",
+    "suara": "befda8f57795.mp3"
+   },
+   {
+    "ar": "فَاتَ الْأَوَانُ",
+    "ar_no_harakat": "فات الأوان",
+    "arti": "sudah terlambat",
+    "akar": "فوت",
+    "suara": "af38af4dfac3.mp3"
+   }
+  ]
+ },
+ {
+  "id": "berita-palsu",
+  "level": "mahir",
+  "tema": "Memeriksa Berita Palsu",
+  "situasi": "Hana menerima pesan berantai.",
+  "judul": {
+   "ar": "هَلِ الْخَبَرُ صَحِيحٌ؟",
+   "ar_no_harakat": "هل الخبر صحيح؟",
+   "arti": "Benarkah berita itu?",
+   "suara": "d10460549ee5.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Hana",
+    "ar": "اُنْظُرْ إِلَى هَذَا الْخَبَرِ! يَقُولُ إِنَّ الْمَدَارِسَ سَتُغْلَقُ شَهْرًا.",
+    "ar_no_harakat": "انظر إلى هذا الخبر! يقول إن المدارس ستغلق شهرا.",
+    "arti": "Lihat berita ini! Katanya sekolah akan ditutup sebulan.",
+    "suara": "ea5b68300266.mp3"
+   },
+   {
+    "siapa": "Rami",
+    "ar": "مَا مَصْدَرُ الْخَبَرِ؟",
+    "ar_no_harakat": "ما مصدر الخبر؟",
+    "arti": "Apa sumber beritanya?",
+    "suara": "cad729d537e3.mp3"
+   },
+   {
+    "siapa": "Hana",
+    "ar": "أَرْسَلَهُ أَحَدُهُمْ فِي مَجْمُوعَةِ الْعَائِلَةِ.",
+    "ar_no_harakat": "أرسله أحدهم في مجموعة العائلة.",
+    "arti": "Seseorang mengirimnya di grup keluarga.",
+    "suara": "e8ba083bbeed.mp3"
+   },
+   {
+    "siapa": "Rami",
+    "ar": "لَا تُشَارِكِيهِ قَبْلَ أَنْ نَتَحَقَّقَ مِنْ صِحَّتِهِ.",
+    "ar_no_harakat": "لا تشاركيه قبل أن نتحقق من صحته.",
+    "arti": "Jangan bagikan sebelum kita memeriksa kebenarannya.",
+    "suara": "9965cc5ae219.mp3"
+   },
+   {
+    "siapa": "Hana",
+    "ar": "لَا أَجِدُهُ فِي مَوْقِعِ الْوِزَارَةِ.",
+    "ar_no_harakat": "لا أجده في موقع الوزارة.",
+    "arti": "Aku tidak menemukannya di situs kementerian.",
+    "suara": "0956a143fd14.mp3"
+   },
+   {
+    "siapa": "Rami",
+    "ar": "وَالصُّورَةُ قَدِيمَةٌ، نُشِرَتْ قَبْلَ خَمْسِ سَنَوَاتٍ.",
+    "ar_no_harakat": "والصورة قديمة، نشرت قبل خمس سنوات.",
+    "arti": "Fotonya juga lama, terbit lima tahun lalu.",
+    "suara": "f2cadf234132.mp3"
+   },
+   {
+    "siapa": "Hana",
+    "ar": "إِذَنْ فَهُوَ خَبَرٌ زَائِفٌ، سَأُخْبِرُ الْمَجْمُوعَةَ بِذَلِكَ.",
+    "ar_no_harakat": "إذن فهو خبر زائف، سأخبر المجموعة بذلك.",
+    "arti": "Berarti ini berita palsu, aku akan memberi tahu grup.",
+    "suara": "b5dc11c1e0e0.mp3"
+   },
+   {
+    "siapa": "Rami",
+    "ar": "أَحْسَنْتِ! التَّحَقُّقُ يَسْتَغْرِقُ دَقِيقَةً، وَالشَّائِعَةُ تَبْقَى طَوِيلًا.",
+    "ar_no_harakat": "أحسنت! التحقق يستغرق دقيقة، والشائعة تبقى طويلا.",
+    "arti": "Bagus! Memeriksa hanya butuh satu menit, sedangkan desas-desus bertahan lama.",
+    "suara": "cd9f0db0dceb.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "مَصْدَرٌ",
+    "ar_no_harakat": "مصدر",
+    "arti": "sumber",
+    "akar": "صدر",
+    "suara": "e394ef0c03fd.mp3"
+   },
+   {
+    "ar": "تَحَقَّقَ مِنْ",
+    "ar_no_harakat": "تحقق من",
+    "arti": "memeriksa, memastikan",
+    "akar": "حقق",
+    "suara": "61a5244a0e3d.mp3"
+   },
+   {
+    "ar": "زَائِفٌ",
+    "ar_no_harakat": "زائف",
+    "arti": "palsu",
+    "akar": "زيف",
+    "suara": "12c70b66d5b8.mp3"
+   },
+   {
+    "ar": "شَائِعَةٌ",
+    "ar_no_harakat": "شائعة",
+    "arti": "desas-desus",
+    "akar": "شيع",
+    "suara": "bda0bd631ed6.mp3"
+   }
+  ]
+ },
+ {
+  "id": "relawan",
+  "level": "mahir",
+  "tema": "Kisah Seorang Relawan",
+  "situasi": "Wartawati mewawancarai relawan di kamp pengungsi.",
+  "judul": {
+   "ar": "مُتَطَوِّعٌ فِي الْمُخَيَّمِ",
+   "ar_no_harakat": "متطوع في المخيم",
+   "arti": "Relawan di kamp pengungsi",
+   "suara": "253822761aba.mp3"
+  },
+  "baris": [
+   {
+    "siapa": "Wartawati",
+    "ar": "مَا الَّذِي دَفَعَكَ إِلَى التَّطَوُّعِ فِي الْمُخَيَّمِ؟",
+    "ar_no_harakat": "ما الذي دفعك إلى التطوع في المخيم؟",
+    "arti": "Apa yang mendorong Anda menjadi relawan di kamp ini?",
+    "suara": "e6babcfd63b3.mp3"
+   },
+   {
+    "siapa": "Relawan",
+    "ar": "رَأَيْتُ صُوَرَ الْأَطْفَالِ فِي الْأَخْبَارِ، فَلَمْ أَسْتَطِعِ الْبَقَاءَ فِي بَيْتِي.",
+    "ar_no_harakat": "رأيت صور الأطفال في الأخبار، فلم أستطع البقاء في بيتي.",
+    "arti": "Saya melihat foto anak-anak di berita, lalu saya tidak sanggup diam di rumah.",
+    "suara": "3d0539047fc3.mp3"
+   },
+   {
+    "siapa": "Wartawati",
+    "ar": "مَا أَكْثَرُ مَا يَحْتَاجُ إِلَيْهِ اللَّاجِئُونَ الْآنَ؟",
+    "ar_no_harakat": "ما أكثر ما يحتاج إليه اللاجئون الآن؟",
+    "arti": "Apa yang paling dibutuhkan para pengungsi sekarang?",
+    "suara": "1254bf833a32.mp3"
+   },
+   {
+    "siapa": "Relawan",
+    "ar": "الْمَاءُ النَّظِيفُ أَوَّلًا، ثُمَّ الْأَدْوِيَةُ وَالْأَغْطِيَةُ.",
+    "ar_no_harakat": "الماء النظيف أولا، ثم الأدوية والأغطية.",
+    "arti": "Pertama air bersih, lalu obat-obatan dan selimut.",
+    "suara": "09986d62166a.mp3"
+   },
+   {
+    "siapa": "Wartawati",
+    "ar": "هَلْ تَصِلُ الْمُسَاعَدَاتُ بِانْتِظَامٍ؟",
+    "ar_no_harakat": "هل تصل المساعدات بانتظام؟",
+    "arti": "Apakah bantuan datang secara teratur?",
+    "suara": "7d97eaeaa6d5.mp3"
+   },
+   {
+    "siapa": "Relawan",
+    "ar": "لَيْسَ دَائِمًا، فَالطَّرِيقُ الْوَحِيدُ يُغْلَقُ كُلَّمَا نَزَلَ الْمَطَرُ.",
+    "ar_no_harakat": "ليس دائما، فالطريق الوحيد يغلق كلما نزل المطر.",
+    "arti": "Tidak selalu, karena satu-satunya jalan ditutup setiap kali hujan turun.",
+    "suara": "7570ee31cb8c.mp3"
+   },
+   {
+    "siapa": "Wartawati",
+    "ar": "مَا الرِّسَالَةُ الَّتِي تَوَدُّ تَوْجِيهَهَا إِلَى الْمُشَاهِدِينَ؟",
+    "ar_no_harakat": "ما الرسالة التي تود توجيهها إلى المشاهدين؟",
+    "arti": "Pesan apa yang ingin Anda sampaikan kepada para pemirsa?",
+    "suara": "a4cd733c9793.mp3"
+   },
+   {
+    "siapa": "Relawan",
+    "ar": "لَا تَنْسَوْا هَؤُلَاءِ النَّاسَ بَعْدَ أَنْ تُطْفَأَ الْكَامِيرَاتُ.",
+    "ar_no_harakat": "لا تنسوا هؤلاء الناس بعد أن تطفأ الكاميرات.",
+    "arti": "Jangan lupakan orang-orang ini setelah kamera dimatikan.",
+    "suara": "3fe88b332203.mp3"
+   }
+  ],
+  "kosakata": [
+   {
+    "ar": "مُخَيَّمٌ",
+    "ar_no_harakat": "مخيم",
+    "arti": "kamp",
+    "akar": "خيم",
+    "suara": "23a1f9b03fdd.mp3"
+   },
+   {
+    "ar": "لَاجِئٌ",
+    "ar_no_harakat": "لاجئ",
+    "arti": "pengungsi (luar negeri)",
+    "akar": "لجأ",
+    "suara": "0a5fa3848abb.mp3"
+   },
+   {
+    "ar": "مُسَاعَدَةٌ",
+    "ar_no_harakat": "مساعدة",
+    "arti": "bantuan",
+    "akar": "سعد",
+    "suara": "20c0697176ca.mp3"
+   },
+   {
+    "ar": "كُلَّمَا",
+    "ar_no_harakat": "كلما",
+    "arti": "setiap kali",
+    "akar": "كلل",
+    "suara": "bba1e9b1ea81.mp3"
+   }
+  ]
+ }
+]

@@ -12,6 +12,8 @@ interface ArabicTextProps {
   as?: 'span' | 'p' | 'div' | 'h1' | 'h2' | 'h3';
   className?: string;
   speakable?: boolean;
+  /** Recording path under public/audio, when the text is not in the audio manifest. */
+  audioFile?: string;
 }
 
 const VARIANT_CLASSES: Record<ArabicVariant, string> = {
@@ -27,6 +29,7 @@ export function ArabicText({
   as: Component = 'span',
   className = '',
   speakable = false,
+  audioFile,
 }: ArabicTextProps) {
   const showHarakat = useSettingsStore((s) => s.showHarakat);
   const content = showHarakat ? text.ar : text.ar_no_harakat;
@@ -69,13 +72,18 @@ export function ArabicText({
     setSpeechError(null);
     speakingRef.current = true;
     setIsSpeaking(true);
-    speakArabic(text.ar, 0.85, {
-      onEnd: finish,
-      onError: (reason) => {
-        finish();
-        setSpeechError(speechErrorMessage(reason));
+    speakArabic(
+      text.ar,
+      0.85,
+      {
+        onEnd: finish,
+        onError: (reason) => {
+          finish();
+          setSpeechError(speechErrorMessage(reason));
+        },
       },
-    });
+      audioFile
+    );
   };
 
   return (

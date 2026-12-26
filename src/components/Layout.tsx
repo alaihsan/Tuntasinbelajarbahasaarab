@@ -1,6 +1,7 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import {
+  BookA,
   BookOpen,
   BarChart3,
   Languages,
@@ -24,6 +25,19 @@ export function Layout() {
   // next page's own effects, so they cannot cut off audio that page starts.
   const { pathname } = useLocation();
   useEffect(() => stopSpeaking, [pathname]);
+
+  // The header's height differs between phone and desktop. Pages with their own sticky bar
+  // or in-page jumps (the dictionary) read it from this variable.
+  const headerRef = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const header = headerRef.current;
+    if (!header) return;
+    const observer = new ResizeObserver(() => {
+      document.documentElement.style.setProperty('--header-height', `${header.offsetHeight}px`);
+    });
+    observer.observe(header);
+    return () => observer.disconnect();
+  }, []);
 
   // Sync theme class on <html> and react to prefers-color-scheme when user has not overridden
   useEffect(() => {
@@ -54,7 +68,10 @@ export function Layout() {
 
   return (
     <div className="flex min-h-screen flex-col bg-white text-[#1b1b32] dark:bg-[#0a0a23] dark:text-[#d0d0d5]">
-      <header className="sticky top-0 z-30 border-b border-[#d0d0d5] bg-white/95 backdrop-blur dark:border-[#3b3b4f] dark:bg-[#0a0a23]/95">
+      <header
+        ref={headerRef}
+        className="sticky top-0 z-30 border-b border-[#d0d0d5] bg-white/95 backdrop-blur dark:border-[#3b3b4f] dark:bg-[#0a0a23]/95"
+      >
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3">
           <div className="flex items-center gap-4">
             <Link
@@ -68,18 +85,22 @@ export function Layout() {
               <span className="text-lg">freearabcamp</span>
             </Link>
 
-            <nav aria-label="Navigasi utama" className="hidden items-center gap-1 md:flex">
+            <nav aria-label="Navigasi utama" className="hidden items-center gap-1 lg:flex">
               <NavLink to="/learn" className={navLinkClass}>
                 <BookOpen className="h-4 w-4" aria-hidden="true" />
                 Kurikulum
               </NavLink>
               <NavLink to="/berita" className={navLinkClass}>
                 <Newspaper className="h-4 w-4" aria-hidden="true" />
-                Contoh Berita
+                Berita
               </NavLink>
               <NavLink to="/progress" className={navLinkClass}>
                 <BarChart3 className="h-4 w-4" aria-hidden="true" />
                 Progres
+              </NavLink>
+              <NavLink to="/kamus" className={navLinkClass}>
+                <BookA className="h-4 w-4" aria-hidden="true" />
+                Kamus
               </NavLink>
               <NavLink to="/glossary" className={navLinkClass}>
                 <Languages className="h-4 w-4" aria-hidden="true" />
@@ -94,7 +115,7 @@ export function Layout() {
 
           <div className="flex items-center gap-2">
             {/* Global progress indicator on desktop */}
-            <div className="hidden w-36 lg:block">
+            <div className="hidden w-36 xl:block">
               <ProgressBar
                 value={overallPercent}
                 label="Progres global"
@@ -142,7 +163,7 @@ export function Layout() {
         {/* Mobile navigation bar */}
         <nav
           aria-label="Navigasi mobile"
-          className="flex flex-wrap items-center justify-around border-t border-[#d0d0d5] px-2 py-1.5 dark:border-[#3b3b4f] md:hidden"
+          className="flex flex-wrap items-center justify-around border-t border-[#d0d0d5] px-2 py-1.5 dark:border-[#3b3b4f] lg:hidden"
         >
           <NavLink to="/learn" className={navLinkClass}>
             <BookOpen className="h-4 w-4" aria-hidden="true" />
@@ -155,6 +176,10 @@ export function Layout() {
           <NavLink to="/progress" className={navLinkClass}>
             <BarChart3 className="h-4 w-4" aria-hidden="true" />
             Progres
+          </NavLink>
+          <NavLink to="/kamus" className={navLinkClass}>
+            <BookA className="h-4 w-4" aria-hidden="true" />
+            Kamus
           </NavLink>
           <NavLink to="/glossary" className={navLinkClass}>
             <Languages className="h-4 w-4" aria-hidden="true" />
