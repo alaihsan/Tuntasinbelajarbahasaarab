@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Square, Volume2 } from 'lucide-react';
 import { useSettingsStore } from '@/store/settingsStore';
 import { isSpeechSupported, speakArabic, stopSpeaking } from '@/lib/speech';
@@ -31,12 +31,15 @@ export function ArabicText({
   const showHarakat = useSettingsStore((s) => s.showHarakat);
   const content = showHarakat ? text.ar : text.ar_no_harakat;
   const [isSpeaking, setIsSpeaking] = useState(false);
+  const [speechError, setSpeechError] = useState<string | null>(null);
+  const speakingRef = useRef(false);
 
+  // Stop only the speech this word started, and only when it leaves the page.
   useEffect(() => {
     return () => {
-      if (isSpeaking) stopSpeaking();
+      if (speakingRef.current) stopSpeaking();
     };
-  }, [isSpeaking]);
+  }, []);
 
   if (!speakable) {
     return (
@@ -50,16 +53,32 @@ export function ArabicText({
     );
   }
 
+  const finish = () => {
+    speakingRef.current = false;
+    setIsSpeaking(false);
+  };
+
   const handleToggleSpeak = () => {
     if (isSpeaking) {
       stopSpeaking();
-      setIsSpeaking(false);
+      finish();
       return;
     }
+    setSpeechError(null);
+    speakingRef.current = true;
     setIsSpeaking(true);
     speakArabic(text.ar, 0.85, {
-      onEnd: () => setIsSpeaking(false),
-      onError: () => setIsSpeaking(false),
+      onEnd: finish,
+      onError: (reason) => {
+        finish();
+        setSpeechError(
+          reason === 'language-unavailable' || reason === 'voice-unavailable'
+            ? 'Perangkat ini belum punya suara bahasa Arab. Pasang paket bahasa Arab di pengaturan sistem, lalu muat ulang halaman.'
+            : reason === 'not-allowed'
+              ? 'Browser memblokir suara. Tekan tombol suara sekali lagi.'
+              : 'Suara gagal diputar. Coba lagi.'
+        );
+      },
     });
   };
 
@@ -99,6 +118,11 @@ export function ArabicText({
             <Volume2 className="h-4 w-4" aria-hidden="true" />
           )}
         </button>
+      )}
+      {speechError && (
+        <span role="alert" className="max-w-xs text-xs font-medium text-[#a41c1c] dark:text-[#f87171]">
+          {speechError}
+        </span>
       )}
     </span>
   );

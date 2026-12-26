@@ -72,6 +72,12 @@ netlify/functions/  endpoint umpan balik (stub)
 - Setiap paragraf berita memakai `id` (mis. `p1`) untuk identitas dan `translationId` untuk terjemahan Indonesia.
 - Latihan isian (`text-input`) dengan `requireHarakat: true` membandingkan jawaban **dengan harakat**. Dipakai di Modul 4 karena bentuk aktif dan pasif hanya berbeda pada harakat.
 
+## Jika tombol suara tidak berbunyi
+
+- Suara memakai fitur suara bawaan browser. Perangkat harus punya suara bahasa Arab (`ar`). Di Windows atau Android, pasang paket bahasa Arab di pengaturan bahasa atau suara sistem.
+- Jika perangkat belum punya suara Arab, aplikasi menampilkan pesan di samping tombol.
+- Setelah menekan Jeda di Contoh Berita atau Proyek, tombol suara per kata tetap berbunyi. Browser tidak lagi tertahan dalam status jeda.
+
 ## Pemeliharaan README
 
 **Setiap kali ada merge ke `main`, README ini ikut diperbarui** (bagian Riwayat perubahan di bawah, dan bagian lain yang terdampak).
@@ -80,6 +86,7 @@ netlify/functions/  endpoint umpan balik (stub)
 
 ### Sejak PR #3 (`8140736`)
 - Penilaian proyek akhir: pencocokan kata lebih ketat, minimal 40 kata, terjemahan acuan per paragraf, dan konfirmasi mandiri sebelum lencana diberikan.
+- Tombol suara: pengucapan tidak lagi diam setelah Jeda di halaman lain, pesan muncul jika perangkat tidak punya suara Arab, dan tombol per kata tidak lagi macet di status "sedang membaca" saat berpindah kata.
 
 ### PR #3 (`8140736`): perbaikan audit awal
 - Latihan m4: jawaban aktif tanpa harakat tidak lagi diterima.
