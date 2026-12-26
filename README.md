@@ -11,7 +11,7 @@ Tujuan aplikasi:
 
 - **Kurikulum 6 modul** dengan teori singkat, latihan interaktif, kuis penguasaan, dan proyek akhir (lihat daftar modul di bawah).
 - **Tombol Harakat ON/OFF** di header, untuk berlatih membaca teks gundul seperti di koran.
-- **Audio pelafalan** per kata dan per kalimat, serta pemutar otomatis untuk teks berita.
+- **Audio pelafalan** per kata dan per kalimat, serta pemutar otomatis untuk teks berita. Rekamannya ada di dalam aplikasi, jadi tidak perlu memasang suara Arab di perangkat. Suara berhenti saat pindah halaman.
 - **Glosarium** dengan akar kata. Mode *Per Akar* (default) mengelompokkan kata per akar dan menampilkan huruf intinya.
 - **Hafalan** (`/hafalan`): kartu kata dengan jadwal ulang. Kata yang lupa muncul lagi dalam sesi yang sama dan lebih sering di hari-hari berikutnya. Anda bisa memilih satu akar saja.
 - **Contoh Berita** 10 paragraf fiktif, dengan terjemahan Indonesia yang bisa ditampilkan.
@@ -64,6 +64,8 @@ src/
   store/            progres (Zustand + localStorage), pengaturan, kartu hafalan
   pages/            halaman: Landing, Dashboard, Theory, Exercise, Quiz, Project, ...
   components/       komponen bersama (latihan, layout, teks Arab, ...)
+public/audio/       rekaman pelafalan (MP3)
+scripts/            pembuat rekaman audio
 netlify/functions/  endpoint umpan balik (stub)
 ```
 
@@ -72,11 +74,24 @@ netlify/functions/  endpoint umpan balik (stub)
 - Setiap paragraf berita memakai `id` (mis. `p1`) untuk identitas dan `translationId` untuk terjemahan Indonesia.
 - Latihan isian (`text-input`) dengan `requireHarakat: true` membandingkan jawaban **dengan harakat**. Dipakai di Modul 4 karena bentuk aktif dan pasif hanya berbeda pada harakat.
 
-## Jika tombol suara tidak berbunyi
+## Audio
 
-- Suara memakai fitur suara bawaan browser. Perangkat harus punya suara bahasa Arab (`ar`). Di Windows atau Android, pasang paket bahasa Arab di pengaturan bahasa atau suara sistem.
-- Jika perangkat belum punya suara Arab, aplikasi menampilkan pesan di samping tombol.
-- Setelah menekan Jeda di Contoh Berita atau Proyek, tombol suara per kata tetap berbunyi. Browser tidak lagi tertahan dalam status jeda.
+- Setiap teks Arab yang punya tombol suara memiliki rekaman MP3 di `public/audio/`. Daftarnya ada di `src/data/audioManifest.json` (teks berharakat -> nama berkas).
+- Rekaman dibuat oleh mesin suara [Piper](https://huggingface.co/rhasspy/piper-voices), suara `ar_JO-kareem-medium`, **bukan penutur asli**. Lisensi data suaranya tidak disebut jelas di kartu modelnya; periksa dulu sebelum memakai aplikasi ini secara komersial.
+- Setelah menambah atau mengubah teks Arab, buat ulang rekamannya (butuh `ffmpeg` dan berkas model dari tautan di atas):
+
+  ```bash
+  pip install piper-tts
+  python scripts/generate_audio.py path/ke/ar_JO-kareem-medium.onnx
+  ```
+
+- Teks yang belum punya rekaman memakai suara Arab perangkat. Jika itu juga tidak ada, muncul pesan di samping tombol.
+
+### Jika suara tidak terdengar
+
+1. Periksa volume perangkat dan pastikan tab browser tidak dibisukan.
+2. Baca pesan merah di samping tombol. Browser menahan putar otomatis sampai Anda menekan sesuatu di halaman.
+3. Muat ulang halaman untuk memastikan versi terbaru yang terbuka.
 
 ## Pemeliharaan README
 
@@ -84,7 +99,13 @@ netlify/functions/  endpoint umpan balik (stub)
 
 ## Riwayat perubahan
 
-### Sejak PR #3 (`8140736`)
+### PR #5: suara dari rekaman
+- Tombol suara memakai rekaman di dalam aplikasi, tidak lagi bergantung pada suara Arab di perangkat.
+- Suara berhenti saat pindah halaman, dan saat kartu hafalan atau soal kuis berganti.
+- "Putar dari sini" saat audio berjalan tidak lagi menghilangkan tombol Jeda dan Stop.
+- Pesan muncul di Contoh Berita dan Proyek jika suara gagal diputar.
+
+### PR #4 (`a312f9e`)
 - Penilaian proyek akhir: pencocokan kata lebih ketat, minimal 40 kata, terjemahan acuan per paragraf, dan konfirmasi mandiri sebelum lencana diberikan.
 - Tombol suara: pengucapan tidak lagi diam setelah Jeda di halaman lain, pesan muncul jika perangkat tidak punya suara Arab, dan tombol per kata tidak lagi macet di status "sedang membaca" saat berpindah kata.
 

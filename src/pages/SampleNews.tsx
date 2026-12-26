@@ -9,6 +9,7 @@ import {
   pauseSpeaking,
   resumeSpeaking,
   speakQueue,
+  speechErrorMessage,
   splitArabicSentences,
   stopSpeaking,
   type SpeechItem,
@@ -24,7 +25,7 @@ export default function SampleNews() {
   const [activeItemId, setActiveItemId] = useState<string | null>(null);
   const [activeLabel, setActiveLabel] = useState<string>('');
   const [rate, setRate] = useState<number>(0.85);
-  const [autoplayBlocked, setAutoplayBlocked] = useState(false);
+  const [speechError, setSpeechError] = useState<string | null>(null);
 
   const sectionRefs = useRef<Record<string, HTMLElement | null>>({});
 
@@ -54,10 +55,10 @@ export default function SampleNews() {
 
   const startFromIndex = (index: number, customRate = rate) => {
     if (!isSpeechSupported()) return;
-    setAutoplayBlocked(false);
-    setPlaybackState('playing');
+    setSpeechError(null);
     speakQueue(speechItems, index, customRate, {
       onStart: (item) => {
+        setPlaybackState('playing');
         setActiveItemId(item.id);
         setActiveLabel(item.label ?? '');
         const paraKey = item.id === 'title' ? 'title' : item.id.split('-s')[0];
@@ -72,9 +73,7 @@ export default function SampleNews() {
         setActiveLabel('');
       },
       onError: (err) => {
-        if (err === 'not-allowed') {
-          setAutoplayBlocked(true);
-        }
+        setSpeechError(speechErrorMessage(err));
         setPlaybackState('idle');
         setActiveItemId(null);
         setActiveLabel('');
@@ -202,9 +201,12 @@ export default function SampleNews() {
                 <Volume2 className="h-3.5 w-3.5 animate-pulse" aria-hidden="true" />
                 Sedang dibaca: {activeLabel}
               </span>
-            ) : autoplayBlocked ? (
-              <span className="text-xs text-[#66667a] dark:text-[#9898aa]">
-                Browser menahan putar otomatis. Klik &ldquo;Putar Semua&rdquo; untuk mulai.
+            ) : speechError ? (
+              <span
+                role="alert"
+                className="text-xs font-medium text-[#a41c1c] dark:text-[#f87171]"
+              >
+                {speechError}
               </span>
             ) : (
               <span className="text-xs text-[#66667a] dark:text-[#9898aa]">
