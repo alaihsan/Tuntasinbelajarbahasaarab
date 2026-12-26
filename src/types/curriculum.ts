@@ -109,6 +109,8 @@ export interface CurriculumModule {
 export interface GlossaryEntry extends ArabicPair {
   id: string;
   meaning: string;
+  /** Three-letter root (akar kata) in Arabic letters, e.g. 'كتب'. null for particles. */
+  root?: string | null;
   category: 'Isim' | "Fi'il" | 'Harf' | 'Frasa Berita';
   example?: TheoryExample;
 }
