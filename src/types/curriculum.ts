@@ -35,6 +35,11 @@ export interface ExerciseItem {
   answer: QuizOption;
   /** Accepted alternative answers for text-input */
   acceptedAnswers?: string[];
+  /**
+   * For text-input exercises where harakat carries the meaning (e.g. active vs passive).
+   * The answer is then compared WITH harakat, so the unchanged active form is rejected.
+   */
+  requireHarakat?: boolean;
   explanation: string;
 }
 
@@ -69,6 +74,11 @@ export interface ModuleProject {
   badgeName: string;
 }
 
+export interface NewsParagraph extends TheoryExample {
+  /** Indonesian translation of this paragraph (kept separate from the paragraph id) */
+  translationId: string;
+}
+
 export interface SampleNewsArticle {
   id: string;
   disclaimer: string;
@@ -76,7 +86,7 @@ export interface SampleNewsArticle {
   dateline: ArabicPair;
   title: ArabicPair;
   titleId: string;
-  paragraphs: TheoryExample[];
+  paragraphs: NewsParagraph[];
   keyConcepts: string[];
 }
 

@@ -362,7 +362,7 @@ export default function SampleNews() {
 
                 {showTranslations && (
                   <p className="rounded-[4px] bg-[#f5f6f7] p-3 text-sm leading-relaxed text-[#3b3b4f] dark:bg-[#0a0a23] dark:text-[#c8c8d4]">
-                    {para.id}
+                    {para.translationId}
                   </p>
                 )}
               </section>

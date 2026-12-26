@@ -35,3 +35,13 @@ export function normalizeArabic(
 export function compareArabicInput(userInput: string, expected: string): boolean {
   return normalizeArabic(userInput) === normalizeArabic(expected);
 }
+
+/**
+ * Strict comparison for exercises where harakat changes the meaning
+ * (e.g. كَتَبَ active vs كُتِبَ passive). Keeps harakat; only unifies
+ * tatweel and whitespace so typing differences do not cause false negatives.
+ */
+export function compareArabicInputWithHarakat(userInput: string, expected: string): boolean {
+  const clean = (s: string) => s.replace(/ـ/g, '').trim().replace(/\s+/g, ' ');
+  return clean(userInput) === clean(expected);
+}

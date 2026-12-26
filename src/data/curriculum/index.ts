@@ -28,7 +28,7 @@ const module6: CurriculumModule = {
       ar_no_harakat: sampleNews.paragraphs.map((p) => p.ar_no_harakat).join('\n\n'),
     },
     articleParagraphs: sampleNews.paragraphs,
-    referenceTranslation: sampleNews.paragraphs.map((p) => p.id).join(' '),
+    referenceTranslation: sampleNews.paragraphs.map((p) => p.translationId).join(' '),
     keyConcepts: sampleNews.keyConcepts,
     passThreshold: 0.5,
     badgeName: 'Pembaca Berita',

@@ -68,81 +68,81 @@
     {
       "id": "m4-e1",
       "type": "text-input",
+      "requireHarakat": true,
       "question": "Ubah fi'il madhi aktif berikut menjadi bentuk pasif (fi'il majhul):",
       "word": { "ar": "كَتَبَ", "ar_no_harakat": "كتب" },
       "hint": "Dhammahkan huruf pertama, kasrahkan huruf sebelum akhir (كُتِبَ).",
       "answer": "كُتِبَ",
-      "acceptedAnswers": ["كتب"],
       "explanation": "كَتَبَ (menulis) → كُتِبَ (ditulis): huruf awal didhammahkan, huruf sebelum akhir dikasrahkan."
     },
     {
       "id": "m4-e2",
       "type": "text-input",
+      "requireHarakat": true,
       "question": "Ubah fi'il madhi aktif berikut menjadi bentuk pasif (fi'il majhul):",
       "word": { "ar": "نَشَرَ", "ar_no_harakat": "نشر" },
       "hint": "Ubah menjadi pola فُعِلَ (نُشِرَ).",
       "answer": "نُشِرَ",
-      "acceptedAnswers": ["نشر"],
       "explanation": "نَشَرَ (menerbitkan) → نُشِرَ (diterbitkan)."
     },
     {
       "id": "m4-e3",
       "type": "text-input",
+      "requireHarakat": true,
       "question": "Ubah fi'il madhi aktif berikut menjadi bentuk pasif (fi'il majhul):",
       "word": { "ar": "فَتَحَ", "ar_no_harakat": "فتح" },
       "hint": "Ubah menjadi pola فُعِلَ (فُتِحَ).",
       "answer": "فُتِحَ",
-      "acceptedAnswers": ["فتح"],
       "explanation": "فَتَحَ (membuka) → فُتِحَ (dibuka)."
     },
     {
       "id": "m4-e4",
       "type": "text-input",
+      "requireHarakat": true,
       "question": "Ubah fi'il mudhari' aktif berikut menjadi bentuk pasif (fi'il majhul):",
       "word": { "ar": "يَكْتُبُ", "ar_no_harakat": "يكتب" },
       "hint": "Dhammahkan huruf pertama, fathahkan huruf sebelum akhir (يُكْتَبُ).",
       "answer": "يُكْتَبُ",
-      "acceptedAnswers": ["يكتب"],
       "explanation": "يَكْتُبُ (sedang menulis) → يُكْتَبُ (sedang ditulis)."
     },
     {
       "id": "m4-e5",
       "type": "text-input",
+      "requireHarakat": true,
       "question": "Ubah fi'il madhi aktif berikut menjadi bentuk pasif (fi'il majhul):",
       "word": { "ar": "أَعْلَنَ", "ar_no_harakat": "أعلن" },
       "hint": "Pola pasif dari أَفْعَلَ adalah أُفْعِلَ (أُعْلِنَ).",
       "answer": "أُعْلِنَ",
-      "acceptedAnswers": ["اعلن", "أعلن"],
       "explanation": "أَعْلَنَ (mengumumkan) → أُعْلِنَ (diumumkan)."
     },
     {
       "id": "m4-e6",
       "type": "text-input",
+      "requireHarakat": true,
       "question": "Ubah fi'il madhi aktif berikut menjadi bentuk pasif (fi'il majhul):",
       "word": { "ar": "عَقَدَ", "ar_no_harakat": "عقد" },
       "hint": "Pola فُعِلَ untuk 'digelar / diadakan' (عُقِدَ).",
       "answer": "عُقِدَ",
-      "acceptedAnswers": ["عقد"],
       "explanation": "عَقَدَ (menggelar) → عُقِدَ (digelar), sangat sering dipakai pada عُقِدَ الِاجْتِمَاعُ."
     },
     {
       "id": "m4-e7",
       "type": "text-input",
+      "requireHarakat": true,
       "question": "Ubah fi'il madhi aktif berikut menjadi bentuk pasif (fi'il majhul):",
       "word": { "ar": "قَرَّرَ", "ar_no_harakat": "قرر" },
       "hint": "Dhammahkan huruf pertama dan kasrahkan huruf bertasydid (قُرِّرَ).",
       "answer": "قُرِّرَ",
-      "acceptedAnswers": ["قرر"],
       "explanation": "قَرَّرَ (memutuskan) → قُرِّرَ (diputuskan)."
     },
     {
       "id": "m4-e8",
       "type": "text-input",
+      "requireHarakat": true,
       "question": "Ubah fi'il mudhari' aktif berikut menjadi bentuk pasif (fi'il majhul):",
       "word": { "ar": "يُنَاقِشُ", "ar_no_harakat": "يناقش" },
       "hint": "Dhammahkan awal, fathahkan sebelum akhir (يُنَاقَشُ).",
       "answer": "يُنَاقَشُ",
-      "acceptedAnswers": ["يناقش"],
       "explanation": "يُنَاقِشُ (membahas) → يُنَاقَشُ (dibahas)."
     },
     {
