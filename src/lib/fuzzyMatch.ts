@@ -3,7 +3,14 @@ export interface FuzzyMatchResult {
   matchedConcepts: string[];
   missingConcepts: string[];
   tokenOverlap: number;
+  /** Number of Indonesian words the learner wrote. */
+  wordCount: number;
+  /** True when the text is long enough to count as a summary. */
+  enoughWords: boolean;
 }
+
+/** Minimum words for a summary/translation to be considered complete. */
+export const MIN_SUMMARY_WORDS = 40;
 
 const STOPWORDS = new Set([
   'yang',
@@ -56,22 +63,28 @@ function levenshtein(a: string, b: string): number {
   return dp[m][n];
 }
 
-function fuzzyIncludes(inputLower: string, inputTokens: string[], concept: string): boolean {
-  const cLower = concept.toLowerCase().trim();
-  if (inputLower.includes(cLower)) return true;
+/**
+ * Strict word match. Short words must match exactly, so 'an' never counts as
+ * 'anggaran'. Longer words may differ by one or two letters (typos, affixes).
+ */
+export function tokenMatches(input: string, target: string): boolean {
+  if (input === target) return true;
+  const minLen = Math.min(input.length, target.length);
+  if (minLen < 4) return false;
+  // Affix case: 'transport' inside 'transportasi'. Requires a long shared part.
+  if (minLen >= 6 && (input.includes(target) || target.includes(input))) return true;
+  const maxDist = Math.max(input.length, target.length) >= 7 ? 2 : 1;
+  return levenshtein(input, target) <= maxDist;
+}
 
-  const conceptTokens = cLower.split(/\s+/);
-  return conceptTokens.every((ct) =>
-    inputTokens.some((it) => {
-      if (it.includes(ct) || ct.includes(it)) return true;
-      const maxDist = ct.length >= 6 ? 2 : 1;
-      return levenshtein(it, ct) <= maxDist;
-    })
-  );
+function conceptMatched(conceptTokens: string[], inputTokens: string[]): boolean {
+  return conceptTokens.every((ct) => inputTokens.some((it) => tokenMatches(it, ct)));
 }
 
 /**
- * Evaluates a free-text Indonesian translation against reference text and key concepts.
+ * Evaluates a free-text Indonesian summary against reference text and key concepts.
+ * This is a keyword aid, not a proof of understanding: the learner must still
+ * compare the text with the reference translation.
  */
 export function evaluateTranslation(
   userTranslation: string,
@@ -79,16 +92,18 @@ export function evaluateTranslation(
   keyConcepts: string[]
 ): FuzzyMatchResult {
   const cleaned = userTranslation.trim();
+  const wordCount = cleaned ? cleaned.split(/\s+/).filter((w) => /[a-z]/i.test(w)).length : 0;
   if (!cleaned) {
     return {
       score: 0,
       matchedConcepts: [],
       missingConcepts: keyConcepts,
       tokenOverlap: 0,
+      wordCount: 0,
+      enoughWords: false,
     };
   }
 
-  const inputLower = cleaned.toLowerCase();
   const inputTokens = tokenize(cleaned);
   const refTokens = Array.from(new Set(tokenize(referenceTranslation)));
 
@@ -96,7 +111,8 @@ export function evaluateTranslation(
   const missingConcepts: string[] = [];
 
   for (const concept of keyConcepts) {
-    if (fuzzyIncludes(inputLower, inputTokens, concept)) {
+    const conceptTokens = tokenize(concept);
+    if (conceptTokens.length > 0 && conceptMatched(conceptTokens, inputTokens)) {
       matchedConcepts.push(concept);
     } else {
       missingConcepts.push(concept);
@@ -107,7 +123,7 @@ export function evaluateTranslation(
     keyConcepts.length > 0 ? matchedConcepts.length / keyConcepts.length : 0;
 
   const matchedRefTokens = refTokens.filter((rt) =>
-    inputTokens.some((it) => it === rt || levenshtein(it, rt) <= 1)
+    inputTokens.some((it) => tokenMatches(it, rt))
   );
   const tokenOverlap =
     refTokens.length > 0 ? matchedRefTokens.length / refTokens.length : 0;
@@ -119,5 +135,7 @@ export function evaluateTranslation(
     matchedConcepts,
     missingConcepts,
     tokenOverlap,
+    wordCount,
+    enoughWords: wordCount >= MIN_SUMMARY_WORDS,
   };
 }

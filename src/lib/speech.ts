@@ -12,9 +12,22 @@ export interface SpeechCallbacks {
 }
 
 let activeQueueToken = 0;
+/** Tells the UI that the current speech was stopped by something else (another word, Stop, unmount). */
+let interruptActive: (() => void) | null = null;
 
 export function isSpeechSupported(): boolean {
   return typeof window !== 'undefined' && 'speechSynthesis' in window;
+}
+
+/**
+ * True when the device has an Arabic voice, false when it has none,
+ * null when the browser has not loaded its voice list yet.
+ */
+export function hasArabicVoice(): boolean | null {
+  if (!isSpeechSupported()) return false;
+  const voices = window.speechSynthesis.getVoices();
+  if (voices.length === 0) return null;
+  return voices.some((v) => v.lang.toLowerCase().startsWith('ar'));
 }
 
 function getArabicVoice(): SpeechSynthesisVoice | undefined {
@@ -26,11 +39,27 @@ function getArabicVoice(): SpeechSynthesisVoice | undefined {
   );
 }
 
+/**
+ * Clears previous speech before starting new speech.
+ * In Chrome, cancel() does not clear a pause, so a later utterance stays silent
+ * until resume() is called. Both are needed.
+ */
+function resetSynth(): void {
+  const synth = window.speechSynthesis;
+  synth.cancel();
+  if (synth.paused) synth.resume();
+}
+
+function notifyInterrupted(): void {
+  const notify = interruptActive;
+  interruptActive = null;
+  notify?.();
+}
+
 export function stopSpeaking(): void {
   activeQueueToken += 1;
-  if (isSpeechSupported()) {
-    window.speechSynthesis.cancel();
-  }
+  if (isSpeechSupported()) resetSynth();
+  notifyInterrupted();
 }
 
 export function pauseSpeaking(): void {
@@ -48,14 +77,18 @@ export function resumeSpeaking(): void {
 export function speakArabic(
   text: string,
   rate = 0.85,
-  callbacks?: { onStart?: () => void; onEnd?: () => void; onError?: () => void }
+  callbacks?: { onStart?: () => void; onEnd?: () => void; onError?: (reason: string) => void }
 ): boolean {
-  if (!isSpeechSupported()) return false;
+  if (!isSpeechSupported()) {
+    callbacks?.onError?.('unsupported');
+    return false;
+  }
 
   try {
     activeQueueToken += 1;
     const token = activeQueueToken;
-    window.speechSynthesis.cancel();
+    resetSynth();
+    notifyInterrupted();
 
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = 'ar-SA';
@@ -67,16 +100,26 @@ export function speakArabic(
       if (token === activeQueueToken) callbacks?.onStart?.();
     };
     utterance.onend = () => {
-      if (token === activeQueueToken) callbacks?.onEnd?.();
+      if (token !== activeQueueToken) return;
+      interruptActive = null;
+      callbacks?.onEnd?.();
     };
-    utterance.onerror = () => {
-      if (token === activeQueueToken) callbacks?.onError?.();
+    utterance.onerror = (event) => {
+      if (token !== activeQueueToken) return;
+      interruptActive = null;
+      const err = event.error || 'unknown';
+      if (err === 'canceled' || err === 'interrupted') {
+        callbacks?.onEnd?.();
+        return;
+      }
+      callbacks?.onError?.(err);
     };
 
+    interruptActive = () => callbacks?.onEnd?.();
     window.speechSynthesis.speak(utterance);
     return true;
   } catch {
-    callbacks?.onError?.();
+    callbacks?.onError?.('failed');
     return false;
   }
 }
@@ -95,11 +138,14 @@ export function speakQueue(
 
   activeQueueToken += 1;
   const token = activeQueueToken;
-  window.speechSynthesis.cancel();
+  resetSynth();
+  notifyInterrupted();
+  interruptActive = () => callbacks?.onEnd?.();
 
   const speakAt = (idx: number) => {
     if (token !== activeQueueToken) return;
     if (idx >= items.length) {
+      interruptActive = null;
       callbacks?.onEnd?.();
       return;
     }
@@ -130,6 +176,7 @@ export function speakQueue(
       if (token !== activeQueueToken) return;
       const err = event.error || 'unknown';
       if (err === 'canceled' || err === 'interrupted') return;
+      interruptActive = null;
       callbacks?.onError?.(err);
     };
 
@@ -140,6 +187,7 @@ export function speakQueue(
     speakAt(Math.max(0, startIndex));
     return true;
   } catch {
+    interruptActive = null;
     callbacks?.onError?.('failed');
     return false;
   }

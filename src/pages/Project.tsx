@@ -14,7 +14,11 @@ import {
 import { getModuleById } from '@/data/curriculum';
 import { useProgressStore } from '@/store/progressStore';
 import { useSettingsStore } from '@/store/settingsStore';
-import { evaluateTranslation, type FuzzyMatchResult } from '@/lib/fuzzyMatch';
+import {
+  evaluateTranslation,
+  MIN_SUMMARY_WORDS,
+  type FuzzyMatchResult,
+} from '@/lib/fuzzyMatch';
 import {
   isSpeechSupported,
   pauseSpeaking,
@@ -36,6 +40,7 @@ export default function Project() {
 
   const [translation, setTranslation] = useState('');
   const [result, setResult] = useState<FuzzyMatchResult | null>(null);
+  const [confirmed, setConfirmed] = useState(false);
   const [playbackState, setPlaybackState] = useState<'idle' | 'playing' | 'paused'>('idle');
   const [activeItemId, setActiveItemId] = useState<string | null>(null);
   const [activeLabel, setActiveLabel] = useState<string>('');
@@ -101,6 +106,10 @@ export default function Project() {
     });
   };
 
+  // Keyword check is only an aid: it needs enough words and a good score.
+  const keywordsOk = (r: FuzzyMatchResult | null) =>
+    r !== null && r.enoughWords && r.score >= project.passThreshold;
+
   const handleEvaluate = () => {
     const evaluation = evaluateTranslation(
       translation,
@@ -108,12 +117,19 @@ export default function Project() {
       project.keyConcepts
     );
     setResult(evaluation);
-    if (evaluation.score >= project.passThreshold) {
+    setConfirmed(false);
+  };
+
+  // The badge needs the learner's own confirmation after comparing with the reference.
+  const handleConfirm = (checked: boolean) => {
+    setConfirmed(checked);
+    if (checked && keywordsOk(result)) {
       recordProjectPass(module.id, project.badgeName);
     }
   };
 
-  const passed = result !== null && result.score >= project.passThreshold;
+  const passed = result !== null && keywordsOk(result) && confirmed;
+  const referenceParagraphs = project.referenceParagraphs ?? [project.referenceTranslation];
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-6">
@@ -329,6 +345,10 @@ export default function Project() {
               />
             </div>
 
+            <p className="text-xs text-[#66667a] dark:text-[#9898aa]">
+              Pemeriksaan kata kunci hanya alat bantu. Lencana diberikan setelah Anda
+              membandingkan tulisan dengan terjemahan acuan dan mengonfirmasinya sendiri.
+            </p>
             <button
               type="button"
               disabled={!translation.trim()}
@@ -364,20 +384,55 @@ export default function Project() {
                 </div>
 
                 <p className="mt-2 text-sm">
-                  Kecocokan makna: <strong>{Math.round(result.score * 100)}%</strong>
+                  Kata Anda: <strong>{result.wordCount}</strong> (minimal {MIN_SUMMARY_WORDS}).
+                  Kata kunci yang tercakup:{' '}
+                  <strong>
+                    {result.matchedConcepts.length} dari {project.keyConcepts.length}
+                  </strong>
+                  .
                 </p>
 
-                {result.missingConcepts.length > 0 && (
-                  <p className="mt-2 text-xs text-[#4a4a60] dark:text-[#d0d0d5]">
-                    Bagian yang belum tercakup:{' '}
-                    <strong>{result.missingConcepts.join(', ')}</strong>
+                {!result.enoughWords && (
+                  <p className="mt-2 text-sm">
+                    Tulisan masih terlalu pendek. Ringkas setiap paragraf dalam satu atau dua
+                    kalimat.
                   </p>
                 )}
 
+                {result.missingConcepts.length > 0 && (
+                  <p className="mt-2 text-xs text-[#4a4a60] dark:text-[#d0d0d5]">
+                    Coba perjelas bagian: <strong>{result.missingConcepts.join(', ')}</strong>
+                  </p>
+                )}
+
+                <div className="mt-4 space-y-2 border-t border-[#d0d0d5] pt-3 text-sm dark:border-[#3b3b4f]">
+                  <p className="font-semibold">
+                    Terjemahan Acuan (bandingkan dengan tulisan Anda per paragraf):
+                  </p>
+                  {referenceParagraphs.map((p, i) => (
+                    <p key={i} className="leading-relaxed">
+                      <span className="font-semibold">Paragraf {i + 1}.</span> {p}
+                    </p>
+                  ))}
+                </div>
+
+                {keywordsOk(result) && (
+                  <label className="mt-4 flex items-start gap-2 text-sm font-semibold">
+                    <input
+                      type="checkbox"
+                      checked={confirmed}
+                      onChange={(e) => handleConfirm(e.target.checked)}
+                      className="mt-1 h-4 w-4 accent-[#f1be32]"
+                    />
+                    <span>
+                      Saya sudah membandingkan tulisan saya dengan terjemahan acuan dan memahami
+                      isi setiap paragraf.
+                    </span>
+                  </label>
+                )}
+
                 {passed && (
-                  <div className="mt-3 space-y-2 border-t border-[#1b7f3b]/30 pt-3 text-sm">
-                    <p className="font-semibold">Terjemahan Acuan:</p>
-                    <p className="leading-relaxed">{project.referenceTranslation}</p>
+                  <div className="mt-3">
                     <Link to="/progress" className="btn-fcc-primary mt-2">
                       <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
                       Lihat Lencana di Progres
