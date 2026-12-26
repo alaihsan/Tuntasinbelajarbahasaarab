@@ -6,6 +6,7 @@ import {
   BarChart3,
   Languages,
   Layers,
+  Library,
   Moon,
   Sun,
   GraduationCap,
@@ -15,6 +16,16 @@ import { useSettingsStore } from '@/store/settingsStore';
 import { useProgressStore } from '@/store/progressStore';
 import { stopSpeaking } from '@/lib/speech';
 import { ProgressBar } from './ProgressBar';
+
+const NAV = [
+  { to: '/learn', label: 'Kurikulum', icon: BookOpen },
+  { to: '/materi', label: 'Materi', icon: Library },
+  { to: '/berita', label: 'Berita', icon: Newspaper },
+  { to: '/kamus', label: 'Kamus', icon: BookA },
+  { to: '/glossary', label: 'Glosarium', icon: Languages },
+  { to: '/hafalan', label: 'Hafalan', icon: Layers },
+  { to: '/progress', label: 'Progres', icon: BarChart3 },
+];
 
 export function Layout() {
   const { showHarakat, toggleHarakat, theme, toggleTheme, hasManualTheme } =
@@ -66,6 +77,13 @@ export function Layout() {
         : 'text-[#1b1b32] hover:bg-[#e5e6e8] dark:text-[#d0d0d5] dark:hover:bg-[#2a2a40]'
     }`;
 
+  const navLinks = NAV.map(({ to, label, icon: Icon }) => (
+    <NavLink key={to} to={to} className={navLinkClass}>
+      <Icon className="h-4 w-4 max-sm:hidden" aria-hidden="true" />
+      {label}
+    </NavLink>
+  ));
+
   return (
     <div className="flex min-h-screen flex-col bg-white text-[#1b1b32] dark:bg-[#0a0a23] dark:text-[#d0d0d5]">
       <header
@@ -85,31 +103,8 @@ export function Layout() {
               <span className="text-lg">freearabcamp</span>
             </Link>
 
-            <nav aria-label="Navigasi utama" className="hidden items-center gap-1 lg:flex">
-              <NavLink to="/learn" className={navLinkClass}>
-                <BookOpen className="h-4 w-4" aria-hidden="true" />
-                Kurikulum
-              </NavLink>
-              <NavLink to="/berita" className={navLinkClass}>
-                <Newspaper className="h-4 w-4" aria-hidden="true" />
-                Berita
-              </NavLink>
-              <NavLink to="/progress" className={navLinkClass}>
-                <BarChart3 className="h-4 w-4" aria-hidden="true" />
-                Progres
-              </NavLink>
-              <NavLink to="/kamus" className={navLinkClass}>
-                <BookA className="h-4 w-4" aria-hidden="true" />
-                Kamus
-              </NavLink>
-              <NavLink to="/glossary" className={navLinkClass}>
-                <Languages className="h-4 w-4" aria-hidden="true" />
-                Glosarium
-              </NavLink>
-              <NavLink to="/hafalan" className={navLinkClass}>
-                <Layers className="h-4 w-4" aria-hidden="true" />
-                Hafalan
-              </NavLink>
+            <nav aria-label="Navigasi utama" className="hidden items-center gap-1 xl:flex">
+              {navLinks}
             </nav>
           </div>
 
@@ -163,32 +158,9 @@ export function Layout() {
         {/* Mobile navigation bar */}
         <nav
           aria-label="Navigasi mobile"
-          className="flex flex-wrap items-center justify-around border-t border-[#d0d0d5] px-2 py-1.5 dark:border-[#3b3b4f] lg:hidden"
+          className="flex flex-wrap items-center justify-around border-t border-[#d0d0d5] px-2 py-1.5 dark:border-[#3b3b4f] xl:hidden"
         >
-          <NavLink to="/learn" className={navLinkClass}>
-            <BookOpen className="h-4 w-4" aria-hidden="true" />
-            Kurikulum
-          </NavLink>
-          <NavLink to="/berita" className={navLinkClass}>
-            <Newspaper className="h-4 w-4" aria-hidden="true" />
-            Berita
-          </NavLink>
-          <NavLink to="/progress" className={navLinkClass}>
-            <BarChart3 className="h-4 w-4" aria-hidden="true" />
-            Progres
-          </NavLink>
-          <NavLink to="/kamus" className={navLinkClass}>
-            <BookA className="h-4 w-4" aria-hidden="true" />
-            Kamus
-          </NavLink>
-          <NavLink to="/glossary" className={navLinkClass}>
-            <Languages className="h-4 w-4" aria-hidden="true" />
-            Glosarium
-          </NavLink>
-          <NavLink to="/hafalan" className={navLinkClass}>
-            <Layers className="h-4 w-4" aria-hidden="true" />
-            Hafalan
-          </NavLink>
+          {navLinks}
         </nav>
 
         {/* Thin global progress bar */}

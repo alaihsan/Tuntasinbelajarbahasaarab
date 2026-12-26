@@ -10,6 +10,7 @@ Tujuan aplikasi:
 ## Fitur
 
 - **Kurikulum 6 modul** dengan teori singkat, latihan interaktif, kuis penguasaan, dan proyek akhir (lihat daftar modul di bawah).
+- **Materi Lengkap** (`/materi`): 70 bab teori dalam 8 bagian, dari huruf hijaiyah, kalimat, i'rab, dan sharaf sampai bilangan, balaghah, dan bahasa berita. Setiap bab berisi inti satu kalimat, perumpamaan sehari-hari, tabel dan contoh bersuara, kesalahan umum, dan cek paham (211 soal). Bab yang sudah dipahami bisa ditandai.
 - **Tombol Harakat ON/OFF** di header, untuk berlatih membaca teks gundul seperti di koran.
 - **Audio pelafalan** per kata dan per kalimat, serta pemutar otomatis untuk teks berita. Rekamannya ada di dalam aplikasi, jadi tidak perlu memasang suara Arab di perangkat. Suara berhenti saat pindah halaman.
 - **Kamus Arab–Indonesia** (`/kamus`): 7.516 kata dari alif sampai ya, tersusun seperti direktori. Pilih huruf, lompat ke dua huruf pertama, saring menurut jenis kata, atau cari lewat arti, kata Arab (dengan atau tanpa harakat), dan akar. Setiap kata punya tombol suara.
@@ -77,26 +78,28 @@ src/
     curriculum/     modul 1-6 (JSON) dan penggabung di index.ts
     glossary.json   kosakata, kategori, dan akar kata
     kamus/          kamus: satu berkas per huruf, index.json = daftar huruf
+    materi/         materi.json: 8 bagian, 70 bab teori
     berita/         berita.json (20 berita pendek) dan dialog.json (30 dialog)
     sampleNews.json berita panjang 10 paragraf + terjemahan (translationId)
   lib/              normalisasi Arab, pencocokan kata kunci, audio, jadwal hafalan, pencarian kamus
   store/            progres (Zustand + localStorage), pengaturan, kartu hafalan
   pages/            halaman: Landing, Dashboard, Theory, Exercise, Quiz, Project, ...
   components/       komponen bersama (latihan, layout, teks Arab, ...)
-public/audio/       rekaman pelafalan (MP3); kamus/ untuk kata kamus, berita/ untuk berita dan dialog
+public/audio/       rekaman pelafalan (MP3); kamus/ untuk kata kamus, berita/ untuk berita dan dialog, materi/ untuk teori
 scripts/            pembuat rekaman audio
 netlify/functions/  endpoint umpan balik (stub)
 ```
 
 ## Catatan data
 
+- Materi (`src/data/materi/materi.json`): setiap bab punya `inti`, `ibarat`, `bagian` (isi berjenis `teks`, `langkah`, `contoh`, atau `tabel`), `awas`, dan `soal`. **Ditulis AI dan belum diperiksa ahli**; cocokkan dengan kitab nahwu dan sharaf untuk hal yang penting.
 - Berita pendek dan dialog: `level` berisi `dasar`, `menengah`, atau `mahir`; setiap kalimat punya `ar`, `ar_no_harakat`, `arti`, dan `suara`. Untuk menambah bacaan, tambahkan entri baru, lalu jalankan pembuat rekaman; kolom `suara` diisi otomatis.
 - Setiap paragraf berita panjang memakai `id` (mis. `p1`) untuk identitas dan `translationId` untuk terjemahan Indonesia.
 - Latihan isian (`text-input`) dengan `requireHarakat: true` membandingkan jawaban **dengan harakat**. Dipakai di Modul 4 karena bentuk aktif dan pasif hanya berbeda pada harakat.
 
 ## Audio
 
-- Setiap teks Arab yang punya tombol suara memiliki rekaman MP3 di `public/audio/`. Daftarnya ada di `src/data/audioManifest.json` (teks berharakat -> nama berkas). Rekaman kamus ada di `public/audio/kamus/` (sekitar 32 MB, diunduh satu per satu saat tombolnya ditekan), dan nama berkasnya ada di kolom `suara` setiap kata. Berita pendek dan dialog memakai cara yang sama, di `public/audio/berita/`.
+- Setiap teks Arab yang punya tombol suara memiliki rekaman MP3 di `public/audio/`. Daftarnya ada di `src/data/audioManifest.json` (teks berharakat -> nama berkas). Rekaman kamus ada di `public/audio/kamus/` (sekitar 32 MB, diunduh satu per satu saat tombolnya ditekan), dan nama berkasnya ada di kolom `suara` setiap kata. Berita pendek dan dialog memakai cara yang sama, di `public/audio/berita/`, dan materi di `public/audio/materi/`. Teks dengan `"suara": null` sengaja tidak direkam (huruf lepas dan akar).
 - Rekaman dibuat oleh mesin suara [Piper](https://huggingface.co/rhasspy/piper-voices), suara `ar_JO-kareem-medium`, **bukan penutur asli**. Lisensi data suaranya tidak disebut jelas di kartu modelnya; periksa dulu sebelum memakai aplikasi ini secara komersial.
 - Setelah menambah atau mengubah teks Arab, buat ulang rekamannya (butuh `ffmpeg` dan berkas model dari tautan di atas):
 
@@ -118,6 +121,11 @@ netlify/functions/  endpoint umpan balik (stub)
 **Setiap kali ada merge ke `main`, README ini ikut diperbarui** (bagian Riwayat perubahan di bawah, dan bagian lain yang terdampak).
 
 ## Riwayat perubahan
+
+### Materi teori lengkap
+- Menu baru **Materi** (`/materi`): 70 bab dari alif sampai balaghah, dengan pencarian bab dan tanda sudah paham.
+- Halaman teori setiap modul kini punya tautan *Pelajari lebih dalam* ke bab yang sesuai.
+- Rekaman kata lebih jelas, terutama kata berawalan ش dan ز.
 
 ### Berita dan dialog per level
 - Menu **Berita** kini berupa daftar: 20 jenis berita dan 30 dialog, dengan pilihan level. Berita 10 paragraf yang lama pindah ke `/berita/panjang`.

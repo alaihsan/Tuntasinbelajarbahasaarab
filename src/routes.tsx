@@ -13,6 +13,8 @@ const Progress = lazy(() => import('@/pages/Progress'));
 const Glossary = lazy(() => import('@/pages/Glossary'));
 const Kamus = lazy(() => import('@/pages/Kamus'));
 const Hafalan = lazy(() => import('@/pages/Hafalan'));
+const Materi = lazy(() => import('@/pages/Materi'));
+const MateriBab = lazy(() => import('@/pages/MateriBab'));
 const Berita = lazy(() => import('@/pages/Berita'));
 const BeritaBaca = lazy(() =>
   import('@/pages/BeritaBaca').then((m) => ({ default: m.BeritaBaca }))
@@ -39,6 +41,8 @@ export const router = createBrowserRouter([
       },
       { path: 'learn/:moduleId/quiz', element: withSuspense(<Quiz />) },
       { path: 'learn/:moduleId/project', element: withSuspense(<Project />) },
+      { path: 'materi', element: withSuspense(<Materi />) },
+      { path: 'materi/:id', element: withSuspense(<MateriBab />) },
       { path: 'berita', element: withSuspense(<Berita />) },
       { path: 'berita/:id', element: withSuspense(<BeritaBaca />) },
       { path: 'berita/dialog/:id', element: withSuspense(<DialogBaca />) },

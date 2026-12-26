@@ -2,8 +2,9 @@
 """Generate the Arabic recordings for the lessons, the news and the dictionary.
 
 - Lessons, long news text, glossary: public/audio/*.mp3, listed in src/data/audioManifest.json.
-- Short news and dialogues (src/data/berita): public/audio/berita/*.mp3. The file name is written
-  next to each text as "suara".
+- Short news, dialogues and the theory book (src/data/berita, src/data/materi):
+  public/audio/berita/*.mp3 and public/audio/materi/*.mp3. The file name is written next to each
+  text as "suara"; a text with "suara": null is not recorded.
 - Dictionary (src/data/kamus): public/audio/kamus/*.mp3. The file name is written into each
   entry as "suara", so the main bundle does not have to carry a list of 7,000 recordings.
 
@@ -32,8 +33,8 @@ OUT = ROOT / "public" / "audio"
 MANIFEST = ROOT / "src" / "data" / "audioManifest.json"
 KAMUS_OUT = OUT / "kamus"
 KAMUS_DATA = ROOT / "src" / "data" / "kamus"
-BERITA_OUT = OUT / "berita"
-BERITA_DATA = ROOT / "src" / "data" / "berita"
+# Folders whose texts carry the file name of their own recording.
+READING = ("berita", "materi")
 CARRIER = "اِسْتَمِعْ إِلَى الْكَلِمَةِ التَّالِيَةِ، "
 ONE_LETTER = {
     "لِ": "li", "لَ": "la", "سَ": "sa", "بِ": "bi", "كَ": "ka", "فَ": "fa", "وَ": "wa", "تَ": "ta",
@@ -60,7 +61,7 @@ def collect(node, texts):
 def all_texts():
     texts = set()
     for path in (ROOT / "src" / "data").rglob("*.json"):
-        if path != MANIFEST and BERITA_DATA not in path.parents:
+        if path != MANIFEST and path.parent.name not in READING:
             collect(json.loads(path.read_text(encoding="utf-8")), texts)
     for path in (ROOT / "src").rglob("*.tsx"):
         texts.update(re.findall(r"\bar: '([^']+)'", path.read_text(encoding="utf-8")))
@@ -175,7 +176,7 @@ def dictionary_words():
 
 def name_recordings(node, texts):
     if isinstance(node, dict):
-        if "ar" in node:
+        if "ar" in node and node.get("suara", "") is not None:
             node["suara"] = file_name(node["ar"])
             texts.add(node["ar"])
         node = list(node.values())
@@ -184,10 +185,10 @@ def name_recordings(node, texts):
             name_recordings(value, texts)
 
 
-def news_texts():
-    """Add the recording's file name to every news sentence, dialogue line and word; return them."""
+def reading_texts(folder):
+    """Add the recording's file name to every text in src/data/<folder> and return the texts."""
     texts = set()
-    for path in sorted(BERITA_DATA.glob("*.json")):
+    for path in sorted((ROOT / "src" / "data" / folder).glob("*.json")):
         data = json.loads(path.read_text(encoding="utf-8"))
         name_recordings(data, texts)
         path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -198,10 +199,14 @@ def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     KAMUS_OUT.mkdir(parents=True, exist_ok=True)
-    BERITA_OUT.mkdir(exist_ok=True)
-    texts, news, words = all_texts(), sorted(news_texts()), sorted(dictionary_words())
+    texts, words = all_texts(), sorted(dictionary_words())
     jobs = [(t, OUT / file_name(t), "48k") for t in texts]
-    jobs += [(t, BERITA_OUT / file_name(t), "48k") for t in news]
+    readings = 0
+    for folder in READING:
+        (OUT / folder).mkdir(exist_ok=True)
+        found = sorted(reading_texts(folder))
+        readings += len(found)
+        jobs += [(t, OUT / folder / file_name(t), "48k") for t in found]
     jobs += [(w, KAMUS_OUT / file_name(w), "32k") for w in words]
     wanted = {path for _, path, _ in jobs}
     with Pool(os.cpu_count(), start_worker, sys.argv[1:]) as pool:
@@ -216,7 +221,7 @@ def main():
         json.dumps({t: file_name(t) for t in texts}, ensure_ascii=False, indent=0) + "\n", encoding="utf-8"
     )
     size = sum(path.stat().st_size for path in wanted) / 1e6
-    print(f"{len(texts)} lesson, {len(news)} news and {len(words)} dictionary recordings, {size:.1f} MB")
+    print(f"{len(texts)} lesson, {readings} reading and {len(words)} dictionary recordings, {size:.1f} MB")
 
 
 if __name__ == "__main__":
